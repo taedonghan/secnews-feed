@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Fri, 18 Dec 2026 20:39:30 +0900</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 22:40:29 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇺🇸 🏴‍☠️ AI 데이터 기업 VAST Data, 개인정보 31만 행 유출 주장(미확인)</title>
+<link>https://www.ransomware.live/id/VkFTVCBEYXRhQEhhbmRzb21lIEJveSBIYWNraW5nIENsdWI</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/VkFTVCBEYXRhQEhhbmRzb21lIEJveSBIYWNraW5nIENsdWI</guid>
+<pubDate>Fri, 18 Dec 2026 22:40:29 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[신생 해킹 그룹 Handsome Boy Hacking Club이 AI 인프라 기업 VAST Data의 개인정보 약 31.6만 행을 탈취해 공개했다고 주장했습니다.]]></description>
+</item>
 <item>
 <title>🌐 🛡️ Barracuda ESG 제로데이 취약점(CVE-2026-151754) 실제 악용 경고</title>
 <link>https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/</link>
@@ -93,14 +101,6 @@
 <pubDate>Fri, 18 Dec 2026 15:54:29 +0900</pubDate>
 <category>The Hacker News</category>
 <description><![CDATA[Acronis Backup cPanel·WHM 플러그인의 고위험 권한 상승 취약점(CVSS 8.8) 2건이 실제 공격에 악용돼 1.9.3.1039 업데이트가 필요합니다.]]></description>
-</item>
-<item>
-<title>🌐 🔐 1Password 해킹 전말 공개…가짜 구직 코딩테스트로 고객 계정 유출</title>
-<link>https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html</link>
-<guid isPermaLink="false">https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html</guid>
-<pubDate>Fri, 18 Dec 2026 15:54:28 +0900</pubDate>
-<category>The Hacker News</category>
-<description><![CDATA[가짜 채용 코딩테스트로 개발자 GitHub 토큰을 탈취해 미국 고객 이름·이메일·인증 메타데이터가 유출됐습니다. 금고(볼트)는 안전합니다.]]></description>
 </item>
 </channel>
 </rss>
