@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Sat, 19 Dec 2026 02:57:19 +0900</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 03:09:35 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🌐 🛡️ Mitel MiCollab·MiVoice 취약점 8종 실제 공격 악용 확인</title>
+<link>https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html</guid>
+<pubDate>Sat, 19 Dec 2026 03:09:35 +0900</pubDate>
+<category>The Hacker News</category>
+<description><![CDATA[Mitel이 CVSS 9.9 원격코드실행(CVE-2026-146868) 등 MiCollab·MiVoice 취약점 8종이 실제 공격에 악용되고 있다며 보안 강화를 당부했습니다.]]></description>
+</item>
 <item>
 <title>🇰🇷 🎮 웹젠 ‘뮤 모나크’ 운영 서버 해킹 정황…계정·캐릭터 정보 유출 조사</title>
 <link>https://mumonarch.webzen.co.kr/board/538/detail/453109</link>
@@ -93,14 +101,6 @@
 <pubDate>Fri, 18 Dec 2026 20:24:58 +0900</pubDate>
 <category>The Hacker News</category>
 <description><![CDATA[요청 스머글링(CVE-2026-150577)·IP 접근제어 우회(CVE-2026-150543) 등 치명적 취약점이 수정된 9.2.17·10.2.2 업데이트가 배포됐습니다.]]></description>
-</item>
-<item>
-<title>🇰🇷 🏫 경희대, 학사포털 ‘인포21’ 해킹…주민번호 등 개인정보 유출</title>
-<link>https://www.asiae.co.kr/article/2026121819421553056</link>
-<guid isPermaLink="false">https://www.asiae.co.kr/article/2026121819421553056</guid>
-<pubDate>Fri, 18 Dec 2026 19:56:11 +0900</pubDate>
-<category>아시아경제</category>
-<description><![CDATA[지난 11일 비정상 접근으로 재학생·졸업생·유학생의 주민번호·연락처·ID·이메일 등이 유출돼 사고 일주일 만에 통지했습니다.]]></description>
 </item>
 </channel>
 </rss>
