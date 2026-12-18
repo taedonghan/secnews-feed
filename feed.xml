@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Fri, 18 Dec 2026 20:24:58 +0900</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 20:39:30 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🌐 🛡️ Barracuda ESG 제로데이 취약점(CVE-2026-151754) 실제 악용 경고</title>
+<link>https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/</link>
+<guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/</guid>
+<pubDate>Fri, 18 Dec 2026 20:39:30 +0900</pubDate>
+<category>BleepingComputer</category>
+<description><![CDATA[비인증 명령어 주입으로 루트 권한 탈취 및 악성코드 설치가 확인돼 CISA KEV에 등재됐으며 9.4.0.033 패치 적용이 필요합니다.]]></description>
+</item>
 <item>
 <title>🌐 🛡️ Apache Traffic Server, CVSS 10.0 포함 취약점 39건 패치</title>
 <link>https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html</link>
@@ -93,14 +101,6 @@
 <pubDate>Fri, 18 Dec 2026 15:54:28 +0900</pubDate>
 <category>The Hacker News</category>
 <description><![CDATA[가짜 채용 코딩테스트로 개발자 GitHub 토큰을 탈취해 미국 고객 이름·이메일·인증 메타데이터가 유출됐습니다. 금고(볼트)는 안전합니다.]]></description>
-</item>
-<item>
-<title>🇰🇷 🏢 포스코이앤씨 ‘더샵’ 개인정보 유출, 홈페이지 접속 중단</title>
-<link>https://www.boannews.com/news/articleView.html?idxno=148090</link>
-<guid isPermaLink="false">https://www.boannews.com/news/articleView.html?idxno=148090</guid>
-<pubDate>Fri, 18 Dec 2026 15:39:53 +0900</pubDate>
-<category>보안뉴스</category>
-<description><![CDATA[포스코이앤씨 더샵 홈페이지에서 ID·이름·생년월일·연락처·암호화 비밀번호가 유출돼 개인정보위·KISA에 신고하고 조사 중입니다.]]></description>
 </item>
 </channel>
 </rss>
