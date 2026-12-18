@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Fri, 18 Dec 2026 15:54:28 +0900</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 16:24:14 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🏭 킬린 랜섬웨어, 코스닥 반도체 장비사 ‘피에스케이홀딩스’ 해킹 주장</title>
+<link>https://www.dailysecu.com/news/articleView.html?idxno=210353</link>
+<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210353</guid>
+<pubDate>Fri, 18 Dec 2026 16:24:14 +0900</pubDate>
+<category>데일리시큐</category>
+<description><![CDATA[랜섬웨어 조직 킬린이 피에스케이홀딩스(pskholding.com)를 피해 목록에 올리고 20일 데이터 공개를 예고했습니다. 진위는 확인 전입니다.]]></description>
+</item>
 <item>
 <title>🌐 🔓 Acronis Backup cPanel 플러그인 권한 상승 2건 실제 악용</title>
 <link>https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html</link>
@@ -93,14 +101,6 @@
 <pubDate>Fri, 18 Dec 2026 12:56:23 +0900</pubDate>
 <category>보안뉴스</category>
 <description><![CDATA[16일 고객 개인신용정보 외부 유출을 확인해 성명·사용자ID·계좌번호와 4자리 통장비밀번호 포함 가능성이 있어 즉시 변경을 당부했습니다.]]></description>
-</item>
-<item>
-<title>🌐 💻 🇰🇷 🏛️ 국립항공박물관, 내부 직원 권한 외 개인정보 열람·유출</title>
-<link>https://www.boannews.com/news/articleView.html?idxno=148098</link>
-<guid isPermaLink="false">https://www.boannews.com/news/articleView.html?idxno=148098</guid>
-<pubDate>Fri, 18 Dec 2026 12:39:47 +0900</pubDate>
-<category>보안뉴스</category>
-<description><![CDATA[14일 권한 없는 내부 직원이 그룹웨어에 접근해 임직원 성명·직급·연봉·성과급 지급액 등을 열람한 사실이 확인돼 18일 정보주체에게 통지됐습니다.]]></description>
 </item>
 </channel>
 </rss>
