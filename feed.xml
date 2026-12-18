@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Sat, 19 Dec 2026 01:09:36 +0900</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 01:26:43 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 💊 맞춤형 영양제 ‘핏타민’ 해킹…카드번호 16자리·약사상담 유출</title>
+<link>https://www.nbntv.co.kr/news/articleView.html?idxno=4029381</link>
+<guid isPermaLink="false">https://www.nbntv.co.kr/news/articleView.html?idxno=4029381</guid>
+<pubDate>Sat, 19 Dec 2026 01:26:43 +0900</pubDate>
+<category>내외경제TV</category>
+<description><![CDATA[킥더허들이 운영하는 ‘핏타민’이 관리자 계정·취약점 해킹을 당해 회원 개인정보와 복호화된 카드번호 16자리, 병력·약사 상담 내용 등이 유출됐습니다.]]></description>
+</item>
 <item>
 <title>🇰🇷 🛒 농협경제지주 ‘농협몰(NH싱씽몰)’ 해킹…고객·결제 정보 유출</title>
 <link>https://www.nbntv.co.kr/news/articleView.html?idxno=4029380</link>
@@ -93,14 +101,6 @@
 <pubDate>Fri, 18 Dec 2026 18:25:04 +0900</pubDate>
 <category>이데일리</category>
 <description><![CDATA[지난달 28일 외부 공격자가 광고심의시스템 회원 계정을 해킹해 소속 저축은행·성명·직함·ID·이메일·연락처 등이 유출됐습니다.]]></description>
-</item>
-<item>
-<title>🇯🇵 🎮 코나미 쇼핑몰 해킹, 고객정보 최대 224만 건 유출</title>
-<link>https://www.gamemeca.com/mv.php?inflow=naver&amp;gid=1785968</link>
-<guid isPermaLink="false">https://www.gamemeca.com/mv.php?inflow=naver&amp;gid=1785968</guid>
-<pubDate>Fri, 18 Dec 2026 16:54:16 +0900</pubDate>
-<category>게임메카</category>
-<description><![CDATA[코나미 스타일 쇼핑몰 부정 접속으로 2003년 이후 고객정보 최대 224만 건과 배송내역 600만 건, 게임 디지털 코드 유출이 확인됐습니다.]]></description>
 </item>
 </channel>
 </rss>
