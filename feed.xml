@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Fri, 18 Dec 2026 12:56:23 +0900</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 13:24:47 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🌐 💻 🇦🇺 🏦 호주 금융사 AMP, 협력사 침해로 4,950명 대출·신분증 정보 노출</title>
+<link>https://www.channelnewsasia.com/business/amp-says-third-party-breach-exposed-data-nearly-4950-individuals-6724826</link>
+<guid isPermaLink="false">https://www.channelnewsasia.com/business/amp-says-third-party-breach-exposed-data-nearly-4950-individuals-6724826</guid>
+<pubDate>Fri, 18 Dec 2026 13:24:47 +0900</pubDate>
+<category>CNA</category>
+<description><![CDATA[주택담보대출 기술 협력사 Simpology 침해로 약 4,950명의 신분증·개인정보·대출 신청 기록이 노출됐으며 예금 계좌는 무관하다고 밝혔습니다.]]></description>
+</item>
 <item>
 <title>🌐 💻 🇰🇷 🏦 상상인플러스저축은행, 계좌번호·통장 비밀번호 유출</title>
 <link>https://www.boannews.com/news/articleView.html?idxno=148100</link>
@@ -93,14 +101,6 @@
 <pubDate>Fri, 18 Dec 2026 07:41:36 +0900</pubDate>
 <category>Ransomware.live</category>
 <description><![CDATA[Emperador가 베인캐피탈의 CRM 2종 연락처(BDC 4,435건·유럽 6,596건 등)와 커뮤니티 사용자 DB 등 768KB 유출을 주장했다.]]></description>
-</item>
-<item>
-<title>🌐 💻 Emperador, 체인스택 인프라·구 API 키 유출 주장</title>
-<link>https://www.ransomware.live/id/Q2hhaW5zdGFja0BlbXBlcmFkb3I</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/Q2hhaW5zdGFja0BlbXBlcmFkb3I</guid>
-<pubDate>Fri, 18 Dec 2026 07:41:35 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[Emperador가 체인스택의 인프라 맵과 퇴역 API 키 14개(20.5KB) 탈취를 주장했다. 해당 키와 자격증명은 만료돼 작동하지 않는다.]]></description>
 </item>
 </channel>
 </rss>
