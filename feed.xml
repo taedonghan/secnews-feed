@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Fri, 18 Dec 2026 23:24:20 +0900</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 00:54:43 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 💊 동성제약, 랜섬웨어 감염 조사 중 8개월 전 고객 개인정보 유출 확인</title>
+<link>https://www.boannews.com/news/articleView.html?idxno=148110</link>
+<guid isPermaLink="false">https://www.boannews.com/news/articleView.html?idxno=148110</guid>
+<pubDate>Sat, 19 Dec 2026 00:54:43 +0900</pubDate>
+<category>보안뉴스</category>
+<description><![CDATA[동성제약이 14일 파일서버 랜섬웨어 감염을 조사하던 중 지난 4월 외부 침입으로 고객 이름·전화번호·주소·이메일 등 5개 항목이 유출된 사실을 확인해 신고했습니다.]]></description>
+</item>
 <item>
 <title>🇺🇸 🏴‍☠️ 글로벌 헬스케어 기업 IQVIA, 직원 5.6만 명·제약사 자료 유출 주장(미확인)</title>
 <link>https://www.ransomware.live/id/aXF2aWEuY29tQDIwMjcgRGF0YWxlYWtz</link>
@@ -93,14 +101,6 @@
 <pubDate>Fri, 18 Dec 2026 16:39:24 +0900</pubDate>
 <category>Ransomware.live</category>
 <description><![CDATA[랜섬웨어 조직 Medusalocker가 스페인 Ibercaja Banco의 계좌 송금·재무제표·행정 문서를 탈취했다고 주장했습니다.]]></description>
-</item>
-<item>
-<title>🇰🇷 🛍️ LF, 고객 개인정보 추가 유출 확인…이름·연락처 등 7개 항목</title>
-<link>https://www.yna.co.kr/view/AKR20261218132600030</link>
-<guid isPermaLink="false">https://www.yna.co.kr/view/AKR20261218132600030</guid>
-<pubDate>Fri, 18 Dec 2026 16:39:23 +0900</pubDate>
-<category>연합뉴스</category>
-<description><![CDATA[지난 4일 비인가 접근 사고 조사 중 15일 일부 고객의 ID·암호화 비밀번호·이름·생년월일·휴대전화·성별·이메일 유출이 추가 확인됐습니다.]]></description>
 </item>
 </channel>
 </rss>
