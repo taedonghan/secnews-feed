@@ -4,8 +4,24 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Sat, 19 Dec 2026 03:09:35 +0900</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 04:39:39 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🏛️ 한국수자원공사 전산시스템 3곳 해킹…1만6,602명 정보 유출</title>
+<link>https://www.globale.co.kr/news/articleView.html?idxno=42353</link>
+<guid isPermaLink="false">https://www.globale.co.kr/news/articleView.html?idxno=42353</guid>
+<pubDate>Sat, 19 Dec 2026 04:39:40 +0900</pubDate>
+<category>글로벌E</category>
+<description><![CDATA[전자조달·지방상수도·인사시스템에서 1만6,602명(주민번호 85명 포함) 정보가 유출됐습니다. 공사는 외부 IP 차단·긴급 조치 후 개보위에 신고할 예정입니다.]]></description>
+</item>
+<item>
+<title>🇰🇷 🏥 명지병원, 모바일 프로그램서 환자 검사목록·예약일시 유출</title>
+<link>https://www.globale.co.kr/news/articleView.html?idxno=42350</link>
+<guid isPermaLink="false">https://www.globale.co.kr/news/articleView.html?idxno=42350</guid>
+<pubDate>Sat, 19 Dec 2026 04:39:39 +0900</pubDate>
+<category>글로벌E</category>
+<description><![CDATA[모바일 프로그램에서 일부 환자의 검사목록(결과 제외)과 예약일시 등이 유출됐습니다. 병원은 즉시 접근을 차단하고 관계기관에 신고·조사 중입니다.]]></description>
+</item>
 <item>
 <title>🌐 🛡️ Mitel MiCollab·MiVoice 취약점 8종 실제 공격 악용 확인</title>
 <link>https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html</link>
@@ -85,22 +101,6 @@
 <pubDate>Fri, 18 Dec 2026 22:40:29 +0900</pubDate>
 <category>Ransomware.live</category>
 <description><![CDATA[신생 해킹 그룹 Handsome Boy Hacking Club이 AI 인프라 기업 VAST Data의 개인정보 약 31.6만 행을 탈취해 공개했다고 주장했습니다.]]></description>
-</item>
-<item>
-<title>🌐 🛡️ Barracuda ESG 제로데이 취약점(CVE-2026-151754) 실제 악용 경고</title>
-<link>https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/</link>
-<guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/</guid>
-<pubDate>Fri, 18 Dec 2026 20:39:30 +0900</pubDate>
-<category>BleepingComputer</category>
-<description><![CDATA[비인증 명령어 주입으로 루트 권한 탈취 및 악성코드 설치가 확인돼 CISA KEV에 등재됐으며 9.4.0.033 패치 적용이 필요합니다.]]></description>
-</item>
-<item>
-<title>🌐 🛡️ Apache Traffic Server, CVSS 10.0 포함 취약점 39건 패치</title>
-<link>https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html</link>
-<guid isPermaLink="false">https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html</guid>
-<pubDate>Fri, 18 Dec 2026 20:24:58 +0900</pubDate>
-<category>The Hacker News</category>
-<description><![CDATA[요청 스머글링(CVE-2026-150577)·IP 접근제어 우회(CVE-2026-150543) 등 치명적 취약점이 수정된 9.2.17·10.2.2 업데이트가 배포됐습니다.]]></description>
 </item>
 </channel>
 </rss>
