@@ -4,8 +4,24 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Sat, 19 Dec 2026 06:09:38 +0900</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 06:24:23 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇨🇦 🏭 캐나다 ‘Levitt-Safety’, Rhysida 랜섬웨어 1TB(직원 의료·금융 포함) 유출 주장(미확인)</title>
+<link>https://www.ransomware.live/id/TGV2aXR0LVNhZmV0eUByaHlzaWRh</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/TGV2aXR0LVNhZmV0eUByaHlzaWRh</guid>
+<pubDate>Sat, 19 Dec 2026 06:24:24 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[Rhysida가 내부 1,030GB(21.8만 파일) 및 IT 비밀번호, 직원 약 500명의 SIN·계좌·의료기록 탈취를 주장했습니다(공식 확인 전).]]></description>
+</item>
+<item>
+<title>🇺🇸 🏥 美 복지 플랫폼 ‘AidKit’, Rhysida 랜섬웨어로 3.8만 명 의료·카드정보 유출 주장(미확인)</title>
+<link>https://www.ransomware.live/id/QWlkS2l0QHJoeXNpZGE</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/QWlkS2l0QHJoeXNpZGE</guid>
+<pubDate>Sat, 19 Dec 2026 06:24:23 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[Rhysida가 신청자 38,704명 신상·임산부 의료문서 1,949건·US Bank 카드내역 9.6만 건·AI 상담기록 유출을 주장했습니다(공식 확인 전).]]></description>
+</item>
 <item>
 <title>🇵🇱 🏭 칼스버그 폴란드 법인, B2B 고객정보 22.2만 건 유출 주장(미확인)</title>
 <link>https://www.ransomware.live/id/Q2FybHNiZXJnIFBvbHNrYUBBbGR1aW4</link>
@@ -85,22 +101,6 @@
 <pubDate>Sat, 19 Dec 2026 01:09:36 +0900</pubDate>
 <category>내외경제TV</category>
 <description><![CDATA[농협몰에서 지난 10일 외부 침입으로 이름·주소·연락처와 암호화된 비밀번호·카드번호·CVC·계좌번호 등 유출이 확인돼 KISA·개인정보위에 신고했습니다.]]></description>
-</item>
-<item>
-<title>🇰🇷 💊 동성제약, 랜섬웨어 감염 조사 중 8개월 전 고객 개인정보 유출 확인</title>
-<link>https://www.boannews.com/news/articleView.html?idxno=148110</link>
-<guid isPermaLink="false">https://www.boannews.com/news/articleView.html?idxno=148110</guid>
-<pubDate>Sat, 19 Dec 2026 00:54:43 +0900</pubDate>
-<category>보안뉴스</category>
-<description><![CDATA[동성제약이 14일 파일서버 랜섬웨어 감염을 조사하던 중 지난 4월 외부 침입으로 고객 이름·전화번호·주소·이메일 등 5개 항목이 유출된 사실을 확인해 신고했습니다.]]></description>
-</item>
-<item>
-<title>🇺🇸 🏴‍☠️ 글로벌 헬스케어 기업 IQVIA, 직원 5.6만 명·제약사 자료 유출 주장(미확인)</title>
-<link>https://www.ransomware.live/id/aXF2aWEuY29tQDIwMjcgRGF0YWxlYWtz</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/aXF2aWEuY29tQDIwMjcgRGF0YWxlYWtz</guid>
-<pubDate>Fri, 18 Dec 2026 23:24:20 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[신생 해킹 그룹 2027 Dataleaks가 미국 임상시험 대기업 IQVIA의 직원 5.6만여 명 정보와 재무 기록, 제약사 스폰서 계약 문서를 탈취했다고 주장했습니다.]]></description>
 </item>
 </channel>
 </rss>
