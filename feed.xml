@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Fri, 18 Dec 2026 14:40:05 +0900</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 14:55:59 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🏢 골프존카운티·골프존클라우드 잇따라 해킹, 고객 정보 유출 우려</title>
+<link>https://www.dailysecu.com/news/articleView.html?idxno=210350</link>
+<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210350</guid>
+<pubDate>Fri, 18 Dec 2026 14:55:59 +0900</pubDate>
+<category>데일리시큐</category>
+<description><![CDATA[골프존카운티와 골프존클라우드 서버 침해로 고객 연락처·라운딩 일정·동반자·스코어 유출 우려가 확인돼 KISA 등에 신고됐습니다.]]></description>
+</item>
 <item>
 <title>🇺🇸 💻 SonicWall SMA 1000 인증 우회 취약점 악용 시도 경고</title>
 <link>https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html</link>
@@ -93,14 +101,6 @@
 <pubDate>Fri, 18 Dec 2026 10:39:37 +0900</pubDate>
 <category>Ransomware.live</category>
 <description><![CDATA[랜섬웨어 조직 SoulGroup이 연매출 8억 달러·직원 5,000명 규모의 필리핀 펩시콜라 제조·유통 대기업 PCPPI를 피해 목록에 등재했습니다.]]></description>
-</item>
-<item>
-<title>🌐 💻 Node.js JSON.parse() 치명적 RCE 긴급 패치</title>
-<link>https://socket.dev/blog/nodejs-json-parse-rce?utm_medium=feed</link>
-<guid isPermaLink="false">https://socket.dev/blog/nodejs-json-parse-rce?utm_medium=feed</guid>
-<pubDate>Fri, 18 Dec 2026 08:54:20 +0900</pubDate>
-<category>Socket</category>
-<description><![CDATA[Node.js가 일반 JSON 요청 처리에도 노출되는 V8 메모리 손상 기반 원격코드실행(RCE) 취약점을 긴급 업데이트로 패치했습니다.]]></description>
 </item>
 </channel>
 </rss>
