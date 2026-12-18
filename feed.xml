@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Fri, 18 Dec 2026 23:09:20 +0900</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 23:24:20 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇺🇸 🏴‍☠️ 글로벌 헬스케어 기업 IQVIA, 직원 5.6만 명·제약사 자료 유출 주장(미확인)</title>
+<link>https://www.ransomware.live/id/aXF2aWEuY29tQDIwMjcgRGF0YWxlYWtz</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/aXF2aWEuY29tQDIwMjcgRGF0YWxlYWtz</guid>
+<pubDate>Fri, 18 Dec 2026 23:24:20 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[신생 해킹 그룹 2027 Dataleaks가 미국 임상시험 대기업 IQVIA의 직원 5.6만여 명 정보와 재무 기록, 제약사 스폰서 계약 문서를 탈취했다고 주장했습니다.]]></description>
+</item>
 <item>
 <title>🇪🇸 🏛️ 스페인 내무부 산하·세무당국·공항공사 등 연쇄 해킹 피해</title>
 <link>https://www.yna.co.kr/view/AKR20261218178000085</link>
@@ -93,14 +101,6 @@
 <pubDate>Fri, 18 Dec 2026 16:39:23 +0900</pubDate>
 <category>연합뉴스</category>
 <description><![CDATA[지난 4일 비인가 접근 사고 조사 중 15일 일부 고객의 ID·암호화 비밀번호·이름·생년월일·휴대전화·성별·이메일 유출이 추가 확인됐습니다.]]></description>
-</item>
-<item>
-<title>🇰🇷 🏭 킬린 랜섬웨어, 코스닥 반도체 장비사 ‘피에스케이홀딩스’ 해킹 주장</title>
-<link>https://www.dailysecu.com/news/articleView.html?idxno=210353</link>
-<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210353</guid>
-<pubDate>Fri, 18 Dec 2026 16:24:14 +0900</pubDate>
-<category>데일리시큐</category>
-<description><![CDATA[랜섬웨어 조직 킬린이 피에스케이홀딩스(pskholding.com)를 피해 목록에 올리고 20일 데이터 공개를 예고했습니다. 진위는 확인 전입니다.]]></description>
 </item>
 </channel>
 </rss>
