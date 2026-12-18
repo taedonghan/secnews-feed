@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Fri, 18 Dec 2026 15:25:07 +0900</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 15:39:53 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🏢 포스코이앤씨 ‘더샵’ 개인정보 유출, 홈페이지 접속 중단</title>
+<link>https://www.boannews.com/news/articleView.html?idxno=148090</link>
+<guid isPermaLink="false">https://www.boannews.com/news/articleView.html?idxno=148090</guid>
+<pubDate>Fri, 18 Dec 2026 15:39:53 +0900</pubDate>
+<category>보안뉴스</category>
+<description><![CDATA[포스코이앤씨 더샵 홈페이지에서 ID·이름·생년월일·연락처·암호화 비밀번호가 유출돼 개인정보위·KISA에 신고하고 조사 중입니다.]]></description>
+</item>
 <item>
 <title>🇰🇷 🛒 다우기술 ‘사방넷’ API 키 탈취로 주문·개인정보 유출</title>
 <link>https://biz.chosun.com/en/en-it/2026/12/18/M3CZKJOXDVDBXINMR4X2G3VPSU/</link>
@@ -93,14 +101,6 @@
 <pubDate>Fri, 18 Dec 2026 11:39:36 +0900</pubDate>
 <category>내외경제TV</category>
 <description><![CDATA[e강의실 연계 CMS 코드 취약점 공격으로 DB 사본이 반출돼 성명·아이디·이메일이 유출됐습니다. 비밀번호는 미저장으로 안전하며 접근 경로는 차단됐습니다.]]></description>
-</item>
-<item>
-<title>🇰🇷 🛒 아몬드영, 효성FMS 사고로 정기결제 회원 정보 유출 공지</title>
-<link>https://www.nbntv.co.kr/news/articleView.html?idxno=4029319</link>
-<guid isPermaLink="false">https://www.nbntv.co.kr/news/articleView.html?idxno=4029319</guid>
-<pubDate>Fri, 18 Dec 2026 11:24:41 +0900</pubDate>
-<category>내외경제TV</category>
-<description><![CDATA[초기 자사 미유출 안내를 번복하고 정기결제 회원 성명·연락처·마스킹 계좌/카드번호 유출을 공식 인정했습니다. 관계기관 신고 및 자체 피해 접수를 시작했습니다.]]></description>
 </item>
 </channel>
 </rss>
