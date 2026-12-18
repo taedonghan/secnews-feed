@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Sat, 19 Dec 2026 00:54:43 +0900</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 01:09:36 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🛒 농협경제지주 ‘농협몰(NH싱씽몰)’ 해킹…고객·결제 정보 유출</title>
+<link>https://www.nbntv.co.kr/news/articleView.html?idxno=4029380</link>
+<guid isPermaLink="false">https://www.nbntv.co.kr/news/articleView.html?idxno=4029380</guid>
+<pubDate>Sat, 19 Dec 2026 01:09:36 +0900</pubDate>
+<category>내외경제TV</category>
+<description><![CDATA[농협몰에서 지난 10일 외부 침입으로 이름·주소·연락처와 암호화된 비밀번호·카드번호·CVC·계좌번호 등 유출이 확인돼 KISA·개인정보위에 신고했습니다.]]></description>
+</item>
 <item>
 <title>🇰🇷 💊 동성제약, 랜섬웨어 감염 조사 중 8개월 전 고객 개인정보 유출 확인</title>
 <link>https://www.boannews.com/news/articleView.html?idxno=148110</link>
@@ -93,14 +101,6 @@
 <pubDate>Fri, 18 Dec 2026 16:54:16 +0900</pubDate>
 <category>게임메카</category>
 <description><![CDATA[코나미 스타일 쇼핑몰 부정 접속으로 2003년 이후 고객정보 최대 224만 건과 배송내역 600만 건, 게임 디지털 코드 유출이 확인됐습니다.]]></description>
-</item>
-<item>
-<title>🇪🇸 🏦 스페인 이베르카하 은행, Medusalocker 랜섬웨어 피해 등재</title>
-<link>https://www.ransomware.live/id/SWJlcmNhamEgQmFuY28gUy5BQG1lZHVzYWxvY2tlcg</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/SWJlcmNhamEgQmFuY28gUy5BQG1lZHVzYWxvY2tlcg</guid>
-<pubDate>Fri, 18 Dec 2026 16:39:24 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[랜섬웨어 조직 Medusalocker가 스페인 Ibercaja Banco의 계좌 송금·재무제표·행정 문서를 탈취했다고 주장했습니다.]]></description>
 </item>
 </channel>
 </rss>
