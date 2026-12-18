@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Sat, 19 Dec 2026 05:10:09 +0900</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 06:09:38 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇵🇱 🏭 칼스버그 폴란드 법인, B2B 고객정보 22.2만 건 유출 주장(미확인)</title>
+<link>https://www.ransomware.live/id/Q2FybHNiZXJnIFBvbHNrYUBBbGR1aW4</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/Q2FybHNiZXJnIFBvbHNrYUBBbGR1aW4</guid>
+<pubDate>Sat, 19 Dec 2026 06:09:38 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[신생 그룹 Alduin이 칼스버그 폴란드의 B2B 고객 22.2만 건(성명·연락처·사업자번호·주소 등) 유출을 주장했습니다. 공식 확인 전이며 공개 대기 상태입니다.]]></description>
+</item>
 <item>
 <title>🌐 💻 1Password 브라우저 확장, 사이드채널 공격으로 볼트 정보 유출 취약점</title>
 <link>https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/</link>
@@ -93,14 +101,6 @@
 <pubDate>Fri, 18 Dec 2026 23:24:20 +0900</pubDate>
 <category>Ransomware.live</category>
 <description><![CDATA[신생 해킹 그룹 2027 Dataleaks가 미국 임상시험 대기업 IQVIA의 직원 5.6만여 명 정보와 재무 기록, 제약사 스폰서 계약 문서를 탈취했다고 주장했습니다.]]></description>
-</item>
-<item>
-<title>🇪🇸 🏛️ 스페인 내무부 산하·세무당국·공항공사 등 연쇄 해킹 피해</title>
-<link>https://www.yna.co.kr/view/AKR20261218178000085</link>
-<guid isPermaLink="false">https://www.yna.co.kr/view/AKR20261218178000085</guid>
-<pubDate>Fri, 18 Dec 2026 23:09:20 +0900</pubDate>
-<category>연합뉴스</category>
-<description><![CDATA[스페인 내무부 산하 기관과 세무당국, 국가장기기증원, 공항 공기업 AENA 등이 최근 잇따라 무단 접속 및 데이터 유출 피해를 입었으며, AI 에이전트 악용 가능성도 제기됐습니다.]]></description>
 </item>
 </channel>
 </rss>
