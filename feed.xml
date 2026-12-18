@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Sat, 19 Dec 2026 07:54:27 +0900</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 08:39:30 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🏦 금융보안원 ‘상시평가 지원시스템’ 해킹…평가·이용자 정보 유출</title>
+<link>https://www.mk.co.kr/article/12238293</link>
+<guid isPermaLink="false">https://www.mk.co.kr/article/12238293</guid>
+<pubDate>Sat, 19 Dec 2026 08:39:30 +0900</pubDate>
+<category>매일경제</category>
+<description><![CDATA[지난달 9일 외부 해킹으로 금융사 제출 서식 200여 건·개인정보 300여 건·이용자 정보 350여 건이 유출됐습니다. 금보원은 내부 보안 인력을 6명에서 10명으로 확충할 계획입니다.]]></description>
+</item>
 <item>
 <title>🇺🇸 🏥 美 퀘스트 다이애그노스틱스, 환자 245만 명 의료·신상 정보 유출</title>
 <link>https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/</link>
@@ -93,14 +101,6 @@
 <pubDate>Sat, 19 Dec 2026 03:09:35 +0900</pubDate>
 <category>The Hacker News</category>
 <description><![CDATA[Mitel이 CVSS 9.9 원격코드실행(CVE-2026-146868) 등 MiCollab·MiVoice 취약점 8종이 실제 공격에 악용되고 있다며 보안 강화를 당부했습니다.]]></description>
-</item>
-<item>
-<title>🇰🇷 🎮 웹젠 ‘뮤 모나크’ 운영 서버 해킹 정황…계정·캐릭터 정보 유출 조사</title>
-<link>https://mumonarch.webzen.co.kr/board/538/detail/453109</link>
-<guid isPermaLink="false">https://mumonarch.webzen.co.kr/board/538/detail/453109</guid>
-<pubDate>Sat, 19 Dec 2026 02:57:19 +0900</pubDate>
-<category>웹젠 뮤 모나크 공지</category>
-<description><![CDATA[웹젠이 수탁사 관리 ‘뮤 모나크’ 운영 관리 서버에서 외부 불법 접근과 계정번호·캐릭터·접속·구매내역 등 유출 정황을 확인해 KISA에 신고했습니다.]]></description>
 </item>
 </channel>
 </rss>
