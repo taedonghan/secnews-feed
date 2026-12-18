@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Fri, 18 Dec 2026 19:56:11 +0900</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 20:24:58 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🌐 🛡️ Apache Traffic Server, CVSS 10.0 포함 취약점 39건 패치</title>
+<link>https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html</guid>
+<pubDate>Fri, 18 Dec 2026 20:24:58 +0900</pubDate>
+<category>The Hacker News</category>
+<description><![CDATA[요청 스머글링(CVE-2026-150577)·IP 접근제어 우회(CVE-2026-150543) 등 치명적 취약점이 수정된 9.2.17·10.2.2 업데이트가 배포됐습니다.]]></description>
+</item>
 <item>
 <title>🇰🇷 🏫 경희대, 학사포털 ‘인포21’ 해킹…주민번호 등 개인정보 유출</title>
 <link>https://www.asiae.co.kr/article/2026121819421553056</link>
@@ -93,14 +101,6 @@
 <pubDate>Fri, 18 Dec 2026 15:39:53 +0900</pubDate>
 <category>보안뉴스</category>
 <description><![CDATA[포스코이앤씨 더샵 홈페이지에서 ID·이름·생년월일·연락처·암호화 비밀번호가 유출돼 개인정보위·KISA에 신고하고 조사 중입니다.]]></description>
-</item>
-<item>
-<title>🇰🇷 🛒 다우기술 ‘사방넷’ API 키 탈취로 주문·개인정보 유출</title>
-<link>https://biz.chosun.com/en/en-it/2026/12/18/M3CZKJOXDVDBXINMR4X2G3VPSU/</link>
-<guid isPermaLink="false">https://biz.chosun.com/en/en-it/2026/12/18/M3CZKJOXDVDBXINMR4X2G3VPSU/</guid>
-<pubDate>Fri, 18 Dec 2026 15:25:07 +0900</pubDate>
-<category>조선비즈</category>
-<description><![CDATA[사방넷 API 1.0 인증키 탈취로 수령인 이름·연락처·주소·주문정보가 유출됐으며, 회사는 30시간 뒤 인지해 API를 폐기했습니다.]]></description>
 </item>
 </channel>
 </rss>
