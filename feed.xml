@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Fri, 18 Dec 2026 15:10:41 +0900</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 15:25:07 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🛒 다우기술 ‘사방넷’ API 키 탈취로 주문·개인정보 유출</title>
+<link>https://biz.chosun.com/en/en-it/2026/12/18/M3CZKJOXDVDBXINMR4X2G3VPSU/</link>
+<guid isPermaLink="false">https://biz.chosun.com/en/en-it/2026/12/18/M3CZKJOXDVDBXINMR4X2G3VPSU/</guid>
+<pubDate>Fri, 18 Dec 2026 15:25:07 +0900</pubDate>
+<category>조선비즈</category>
+<description><![CDATA[사방넷 API 1.0 인증키 탈취로 수령인 이름·연락처·주소·주문정보가 유출됐으며, 회사는 30시간 뒤 인지해 API를 폐기했습니다.]]></description>
+</item>
 <item>
 <title>🇰🇷 🏢 행사장비 플랫폼 ‘한칸’ 해킹, 고객정보·정산계좌 유출</title>
 <link>https://www.dailysecu.com/news/articleView.html?idxno=210351</link>
@@ -93,14 +101,6 @@
 <pubDate>Fri, 18 Dec 2026 11:24:41 +0900</pubDate>
 <category>내외경제TV</category>
 <description><![CDATA[초기 자사 미유출 안내를 번복하고 정기결제 회원 성명·연락처·마스킹 계좌/카드번호 유출을 공식 인정했습니다. 관계기관 신고 및 자체 피해 접수를 시작했습니다.]]></description>
-</item>
-<item>
-<title>🌐 💻 PHP mod_php 치명적 취약점 2건 수정</title>
-<link>https://www.dailysecu.com/news/articleView.html?idxno=210338</link>
-<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210338</guid>
-<pubDate>Fri, 18 Dec 2026 11:11:13 +0900</pubDate>
-<category>데일리시큐</category>
-<description><![CDATA[아파치 mod_php에서 원격 코드 실행이 가능한 취약점 2건(CVSS 9.2)이 수정됐습니다. 외부 공개 서버는 PHP-FPM 전환 또는 최신 버전 패치가 필요합니다.]]></description>
 </item>
 </channel>
 </rss>
