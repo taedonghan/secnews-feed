@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Sat, 19 Dec 2026 01:39:33 +0900</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 02:09:36 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🏫 유원대 학습관리시스템 해킹…이름·교번·휴대전화 등 유출</title>
+<link>https://www.nbntv.co.kr/news/articleView.html?idxno=4029383</link>
+<guid isPermaLink="false">https://www.nbntv.co.kr/news/articleView.html?idxno=4029383</guid>
+<pubDate>Sat, 19 Dec 2026 02:09:36 +0900</pubDate>
+<category>내외경제TV</category>
+<description><![CDATA[유원대학교 LMS가 외부 침해를 겪은 뒤 아이디·교번(학번)·이름·휴대전화번호 등이 실제 조회·유출된 사실이 확인돼 추가 조사 중입니다.]]></description>
+</item>
 <item>
 <title>🇰🇷 ⚡ 전력중개 ‘해줌·쿠루’ 해킹…개인·사업자·한전 로그인 정보 유출</title>
 <link>https://www.nbntv.co.kr/news/articleView.html?idxno=4029382</link>
@@ -93,14 +101,6 @@
 <pubDate>Fri, 18 Dec 2026 19:40:07 +0900</pubDate>
 <category>글로벌E</category>
 <description><![CDATA[지난달 14일 비정상 접근으로 협력사 대표·담당자 연락처·배송지와 사용자 계정 정보가 유출돼 KISA·개인정보위에 신고했습니다.]]></description>
-</item>
-<item>
-<title>🇺🇸 🏛️ 美 인디애나주 셸비 카운티, Rhysida 랜섬웨어 978GB 유출 주장</title>
-<link>https://www.ransomware.live/id/U2hlbGJ5IENvdW50eSwgSW5kaWFuYUByaHlzaWRh</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/U2hlbGJ5IENvdW50eSwgSW5kaWFuYUByaHlzaWRh</guid>
-<pubDate>Fri, 18 Dec 2026 18:25:05 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[랜섬웨어 조직 Rhysida가 법원·검찰·보안관실·911센터 등 셸비 카운티 정부 서버 83만여 파일(978GB) 탈취를 주장했습니다.]]></description>
 </item>
 </channel>
 </rss>
