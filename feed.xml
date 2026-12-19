@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Sat, 19 Dec 2026 13:09:30 +0900</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 14:09:17 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇵🇱 ⛽ 폴란드 ‘오를렌’ 랜섬웨어 후속…중부유럽 4개국 주유소 마비 뒤 복구</title>
+<link>https://www.jemin.com/news/articleView.html?idxno=853229</link>
+<guid isPermaLink="false">https://www.jemin.com/news/articleView.html?idxno=853229</guid>
+<pubDate>Sat, 19 Dec 2026 14:09:17 +0900</pubDate>
+<category>제민일보</category>
+<description><![CDATA[폴란드 부총리가 랜섬웨어 공격을 공식 확인했습니다. 리투아니아·슬로바키아·체코 주유소와 바르샤바 쇼팽공항 급유가 차질을 빚었고, 저유소·카드결제는 복구됐습니다.]]></description>
+</item>
 <item>
 <title>🇰🇷 🛒 농협몰(NH싱씽몰) 해킹…암호화된 카드번호·CVC·계좌번호 등 유출</title>
 <link>https://www.dailysecu.com/news/articleView.html?idxno=210360</link>
@@ -93,14 +101,6 @@
 <pubDate>Sat, 19 Dec 2026 06:24:24 +0900</pubDate>
 <category>Ransomware.live</category>
 <description><![CDATA[Rhysida가 내부 1,030GB(21.8만 파일) 및 IT 비밀번호, 직원 약 500명의 SIN·계좌·의료기록 탈취를 주장했습니다(공식 확인 전).]]></description>
-</item>
-<item>
-<title>🇺🇸 🏥 美 복지 플랫폼 ‘AidKit’, Rhysida 랜섬웨어로 3.8만 명 의료·카드정보 유출 주장(미확인)</title>
-<link>https://www.ransomware.live/id/QWlkS2l0QHJoeXNpZGE</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/QWlkS2l0QHJoeXNpZGE</guid>
-<pubDate>Sat, 19 Dec 2026 06:24:23 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[Rhysida가 신청자 38,704명 신상·임산부 의료문서 1,949건·US Bank 카드내역 9.6만 건·AI 상담기록 유출을 주장했습니다(공식 확인 전).]]></description>
 </item>
 </channel>
 </rss>
