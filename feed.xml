@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Sat, 19 Dec 2026 11:09:28 +0900</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 11:24:21 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 💻 한컴위드 해킹, 이메일 백업·홈페이지 서버 침해로 2만5,903건 유출</title>
+<link>https://www.dailysecu.com/news/articleView.html?idxno=210358</link>
+<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210358</guid>
+<pubDate>Sat, 19 Dec 2026 11:24:21 +0900</pubDate>
+<category>데일리시큐</category>
+<description><![CDATA[미사용 외부 이메일 백업 서버에서 개인정보 2만5,903건(통지 기준 2만5,072명), 홈페이지 서버에서 158건이 유출됐습니다. 공격 경로 차단·서버 격리 후 관계기관 신고를 마쳤습니다.]]></description>
+</item>
 <item>
 <title>🇰🇷 💻 AI 비서 ‘피클’, 금융거래 문서 파일 단위 평문 저장 의혹 제기</title>
 <link>https://www.dailysecu.com/news/articleView.html?idxno=210357</link>
@@ -93,14 +101,6 @@
 <pubDate>Sat, 19 Dec 2026 04:39:40 +0900</pubDate>
 <category>글로벌E</category>
 <description><![CDATA[전자조달·지방상수도·인사시스템에서 1만6,602명(주민번호 85명 포함) 정보가 유출됐습니다. 공사는 외부 IP 차단·긴급 조치 후 개보위에 신고할 예정입니다.]]></description>
-</item>
-<item>
-<title>🇰🇷 🏥 명지병원, 모바일 프로그램서 환자 검사목록·예약일시 유출</title>
-<link>https://www.globale.co.kr/news/articleView.html?idxno=42350</link>
-<guid isPermaLink="false">https://www.globale.co.kr/news/articleView.html?idxno=42350</guid>
-<pubDate>Sat, 19 Dec 2026 04:39:39 +0900</pubDate>
-<category>글로벌E</category>
-<description><![CDATA[모바일 프로그램에서 일부 환자의 검사목록(결과 제외)과 예약일시 등이 유출됐습니다. 병원은 즉시 접근을 차단하고 관계기관에 신고·조사 중입니다.]]></description>
 </item>
 </channel>
 </rss>
