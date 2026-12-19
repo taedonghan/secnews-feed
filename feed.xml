@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Sun, 20 Dec 2026 08:39:41 +0900</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 08:54:14 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇫🇷 💳 렛저(Ledger), 리뷰 업체 요트포 해킹으로 이름·주문번호 유출</title>
+<link>https://www.jemin.com/news/articleView.html?idxno=853451</link>
+<guid isPermaLink="false">https://www.jemin.com/news/articleView.html?idxno=853451</guid>
+<pubDate>Sun, 20 Dec 2026 08:54:14 +0900</pubDate>
+<category>제민일보</category>
+<description><![CDATA[결제·복구문구는 안전하나 이름·이메일·주문·기기정보가 노출돼 지원팀 사칭 피싱 주의 필요. 렛저는 연동 차단 후 CNIL 신고.]]></description>
+</item>
 <item>
 <title>🇪🇸 🏢 Sanguis, 스페인 게이밍 그룹 ‘CIRSA’ 임직원 4,790명 정보 유출 주장(미확인)</title>
 <link>https://www.ransomware.live/id/Q0lSU0FAU2FuZ3Vpcw</link>
@@ -93,14 +101,6 @@
 <pubDate>Sat, 19 Dec 2026 22:24:59 +0900</pubDate>
 <category>데일리시큐</category>
 <description><![CDATA[텍사스주 신고로 미공개였던 전체 규모 확인(텍사스 3만7천명). 이름·SSN·급여계좌 등 포함 가능성, 고객 시스템은 무관.]]></description>
-</item>
-<item>
-<title>🌐 💻 소닉월 원격접속 ‘SMA 1000’ 인증 우회 취약점(CVSS 9.8)…패치 권고</title>
-<link>https://www.dailysecu.com/news/articleView.html?idxno=210369</link>
-<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210369</guid>
-<pubDate>Sat, 19 Dec 2026 22:24:58 +0900</pubDate>
-<category>데일리시큐</category>
-<description><![CDATA[SMA 6210·7210·8200v 관리 API 결함(CVE-2026-152654)으로 OS 장악 우려. 악용 의심 시도 인지에 KISA도 12.4.3-04052 이상 핫픽스 권고.]]></description>
 </item>
 </channel>
 </rss>
