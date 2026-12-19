@@ -4,8 +4,32 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Sat, 19 Dec 2026 21:39:30 +0900</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 22:24:58 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇺🇸 🏭 Barracuda 랜섬웨어, 제조사 ‘Industrial Louvers’ 61만 파일 유출 주장(미확인)</title>
+<link>https://www.ransomware.live/id/SW5kdXN0cmlhbCBMb3V2ZXJzLCBJbmMuQEJhcnJhY3VkYQ</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/SW5kdXN0cmlhbCBMb3V2ZXJzLCBJbmMuQEJhcnJhY3VkYQ</guid>
+<pubDate>Sat, 19 Dec 2026 22:25:00 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[미 건축 금속 제조사 파일 615,557개 유출 주장하며 20만 달러 판매 게시. 실제 침해·개인정보 포함 여부는 미확인.]]></description>
+</item>
+<item>
+<title>🇺🇸 🏢 딜로이트 미국 급여 침해 후속…38만9,450명 영향 확인</title>
+<link>https://www.dailysecu.com/news/articleView.html?idxno=210370</link>
+<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210370</guid>
+<pubDate>Sat, 19 Dec 2026 22:24:59 +0900</pubDate>
+<category>데일리시큐</category>
+<description><![CDATA[텍사스주 신고로 미공개였던 전체 규모 확인(텍사스 3만7천명). 이름·SSN·급여계좌 등 포함 가능성, 고객 시스템은 무관.]]></description>
+</item>
+<item>
+<title>🌐 💻 소닉월 원격접속 ‘SMA 1000’ 인증 우회 취약점(CVSS 9.8)…패치 권고</title>
+<link>https://www.dailysecu.com/news/articleView.html?idxno=210369</link>
+<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210369</guid>
+<pubDate>Sat, 19 Dec 2026 22:24:58 +0900</pubDate>
+<category>데일리시큐</category>
+<description><![CDATA[SMA 6210·7210·8200v 관리 API 결함(CVE-2026-152654)으로 OS 장악 우려. 악용 의심 시도 인지에 KISA도 12.4.3-04052 이상 핫픽스 권고.]]></description>
+</item>
 <item>
 <title>🇬🇧 🏢 Metaencryptor 랜섬웨어, 글로벌 부동산 기업 ‘Savills’ 231GB 탈취 주장(미확인)</title>
 <link>https://www.ransomware.live/id/U2F2aWxscyBQTENAbWV0YWVuY3J5cHRvcg</link>
@@ -77,30 +101,6 @@
 <pubDate>Sat, 19 Dec 2026 14:09:17 +0900</pubDate>
 <category>제민일보</category>
 <description><![CDATA[폴란드 부총리가 랜섬웨어 공격을 공식 확인했습니다. 리투아니아·슬로바키아·체코 주유소와 바르샤바 쇼팽공항 급유가 차질을 빚었고, 저유소·카드결제는 복구됐습니다.]]></description>
-</item>
-<item>
-<title>🇰🇷 🛒 농협몰(NH싱씽몰) 해킹…암호화된 카드번호·CVC·계좌번호 등 유출</title>
-<link>https://www.dailysecu.com/news/articleView.html?idxno=210360</link>
-<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210360</guid>
-<pubDate>Sat, 19 Dec 2026 13:09:30 +0900</pubDate>
-<category>데일리시큐</category>
-<description><![CDATA[12월 10일 외부 침해로 농협몰에서 회원정보와 암호화된 카드번호·유효기간·CVC·계좌번호 등 20개 항목이 유출됐거나 가능성이 있으며(암호화 키 미유출), KISA 신고·비밀번호 초기화를 마쳤습니다.]]></description>
-</item>
-<item>
-<title>🇵🇭 🏦 보험사 ‘UCA General Insurance’, 250GB 탈취·암호화 주장(미확인)</title>
-<link>https://www.ransomware.live/id/VUNBIEdlbmVyYWwgSW5zdXJhbmNlIFNlcnZpY2VzLCBJbmMuQEVuZFpvbmU</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/VUNBIEdlbmVyYWwgSW5zdXJhbmNlIFNlcnZpY2VzLCBJbmMuQEVuZFpvbmU</guid>
-<pubDate>Sat, 19 Dec 2026 12:10:16 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[랜섬웨어 그룹 Endzone이 필리핀 지역 상업보험 관리사(MGA)의 민감 정보 250GB 이상을 탈취하고 네트워크를 암호화했다고 주장했습니다(미확인 주장).]]></description>
-</item>
-<item>
-<title>🇰🇷 🎓 영어시험 ‘텝스(TEPS)’ 홈페이지 해킹…회원 개인정보 유출</title>
-<link>https://www.yna.co.kr/view/AKR20261219036000004</link>
-<guid isPermaLink="false">https://www.yna.co.kr/view/AKR20261219036000004</guid>
-<pubDate>Sat, 19 Dec 2026 11:54:23 +0900</pubDate>
-<category>연합뉴스</category>
-<description><![CDATA[14~16일 외부 공격으로 아이디·성명·생년월일·휴대전화번호·가입일시·내부 고유번호가 유출(규모 미공개)됐습니다. 홈페이지 폐쇄·KISA 신고 후 정기 접수를 27일까지 연장했습니다.]]></description>
 </item>
 </channel>
 </rss>
