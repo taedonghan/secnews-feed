@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Sat, 19 Dec 2026 18:39:35 +0900</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 19:24:25 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 💧 한국수자원공사, 다크웹서 “조달·설계 파일 20만여 개 보유” 주장(미확인)</title>
+<link>https://www.dailysecu.com/news/articleView.html?idxno=210365</link>
+<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210365</guid>
+<pubDate>Sat, 19 Dec 2026 19:24:24 +0900</pubDate>
+<category>데일리시큐</category>
+<description><![CDATA[유출 발표 하루 뒤인 19일 다크포럼스에 ‘Noiem’ 계정이 전자조달 문서·설계도면 등 20만3,335개 보유를 주장. 실제 보유 여부와 기존 사고 연관성은 미확인.]]></description>
+</item>
 <item>
 <title>🌐 🏭 Falcon 랜섬웨어, 글로벌 에너지 기업 ‘Transocean·Hilcorp’ 동시 등재(미확인)</title>
 <link>https://www.ransomware.live/id/VHJhbnNvY2VhbiBMdGRARmFsY29u</link>
@@ -93,14 +101,6 @@
 <pubDate>Sat, 19 Dec 2026 11:09:28 +0900</pubDate>
 <category>데일리시큐</category>
 <description><![CDATA[개인 워크스페이스에 카드 명세서 등 금융 문서가 파일별 암호화 없이 저장됐다는 제보가 접수됐습니다. 금융사 해킹이나 실제 제3자 접근 증거는 없습니다.]]></description>
-</item>
-<item>
-<title>🇰🇷 🏦 금융보안원 ‘상시평가 지원시스템’ 해킹…평가·이용자 정보 유출</title>
-<link>https://www.mk.co.kr/article/12238293</link>
-<guid isPermaLink="false">https://www.mk.co.kr/article/12238293</guid>
-<pubDate>Sat, 19 Dec 2026 08:39:30 +0900</pubDate>
-<category>매일경제</category>
-<description><![CDATA[지난달 9일 외부 해킹으로 금융사 제출 서식 200여 건·개인정보 300여 건·이용자 정보 350여 건이 유출됐습니다. 금보원은 내부 보안 인력을 6명에서 10명으로 확충할 계획입니다.]]></description>
 </item>
 </channel>
 </rss>
