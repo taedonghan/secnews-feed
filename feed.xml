@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Sat, 19 Dec 2026 20:39:49 +0900</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 21:39:30 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇬🇧 🏢 Metaencryptor 랜섬웨어, 글로벌 부동산 기업 ‘Savills’ 231GB 탈취 주장(미확인)</title>
+<link>https://www.ransomware.live/id/U2F2aWxscyBQTENAbWV0YWVuY3J5cHRvcg</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/U2F2aWxscyBQTENAbWV0YWVuY3J5cHRvcg</guid>
+<pubDate>Sat, 19 Dec 2026 21:39:30 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[영국 기반 글로벌 부동산 서비스 기업 Savills PLC(연매출 34억 달러)가 피해 명단에 등재. 231GB 탈취 주장 및 25일 공개 예고(실제 유출 미확인).]]></description>
+</item>
 <item>
 <title>🇰🇷 🏢 호반 ‘H1 클럽’ 홈페이지 불법 접근…일부 회원 개인정보 유출</title>
 <link>https://www.etnews.com/20261219000064</link>
@@ -93,14 +101,6 @@
 <pubDate>Sat, 19 Dec 2026 11:54:23 +0900</pubDate>
 <category>연합뉴스</category>
 <description><![CDATA[14~16일 외부 공격으로 아이디·성명·생년월일·휴대전화번호·가입일시·내부 고유번호가 유출(규모 미공개)됐습니다. 홈페이지 폐쇄·KISA 신고 후 정기 접수를 27일까지 연장했습니다.]]></description>
-</item>
-<item>
-<title>🇰🇷 💻 한컴위드 해킹, 이메일 백업·홈페이지 서버 침해로 2만5,903건 유출</title>
-<link>https://www.dailysecu.com/news/articleView.html?idxno=210358</link>
-<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210358</guid>
-<pubDate>Sat, 19 Dec 2026 11:24:21 +0900</pubDate>
-<category>데일리시큐</category>
-<description><![CDATA[미사용 외부 이메일 백업 서버에서 개인정보 2만5,903건(통지 기준 2만5,072명), 홈페이지 서버에서 158건이 유출됐습니다. 공격 경로 차단·서버 격리 후 관계기관 신고를 마쳤습니다.]]></description>
 </item>
 </channel>
 </rss>
