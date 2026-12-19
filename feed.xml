@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Sat, 19 Dec 2026 19:24:25 +0900</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 20:39:49 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🏢 호반 ‘H1 클럽’ 홈페이지 불법 접근…일부 회원 개인정보 유출</title>
+<link>https://www.etnews.com/20261219000064</link>
+<guid isPermaLink="false">https://www.etnews.com/20261219000064</guid>
+<pubDate>Sat, 19 Dec 2026 20:39:49 +0900</pubDate>
+<category>전자신문</category>
+<description><![CDATA[호반써밋 운영 골프장 H1클럽 홈페이지에 13~14일 불법 접근이 발생해 회원번호 등(고객별 상이)이 유출. 17일 인지·18일 개보위 신고 완료, 경로 조사 중.]]></description>
+</item>
 <item>
 <title>🇰🇷 💧 한국수자원공사, 다크웹서 “조달·설계 파일 20만여 개 보유” 주장(미확인)</title>
 <link>https://www.dailysecu.com/news/articleView.html?idxno=210365</link>
@@ -93,14 +101,6 @@
 <pubDate>Sat, 19 Dec 2026 11:24:21 +0900</pubDate>
 <category>데일리시큐</category>
 <description><![CDATA[미사용 외부 이메일 백업 서버에서 개인정보 2만5,903건(통지 기준 2만5,072명), 홈페이지 서버에서 158건이 유출됐습니다. 공격 경로 차단·서버 격리 후 관계기관 신고를 마쳤습니다.]]></description>
-</item>
-<item>
-<title>🇰🇷 💻 AI 비서 ‘피클’, 금융거래 문서 파일 단위 평문 저장 의혹 제기</title>
-<link>https://www.dailysecu.com/news/articleView.html?idxno=210357</link>
-<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210357</guid>
-<pubDate>Sat, 19 Dec 2026 11:09:28 +0900</pubDate>
-<category>데일리시큐</category>
-<description><![CDATA[개인 워크스페이스에 카드 명세서 등 금융 문서가 파일별 암호화 없이 저장됐다는 제보가 접수됐습니다. 금융사 해킹이나 실제 제3자 접근 증거는 없습니다.]]></description>
 </item>
 </channel>
 </rss>
