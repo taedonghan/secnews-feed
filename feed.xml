@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Sat, 19 Dec 2026 16:24:21 +0900</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 18:39:35 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🌐 🏭 Falcon 랜섬웨어, 글로벌 에너지 기업 ‘Transocean·Hilcorp’ 동시 등재(미확인)</title>
+<link>https://www.ransomware.live/id/VHJhbnNvY2VhbiBMdGRARmFsY29u</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/VHJhbnNvY2VhbiBMdGRARmFsY29u</guid>
+<pubDate>Sat, 19 Dec 2026 18:39:35 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[스위스 해상시추 기업 Transocean(NYSE: RIG)과 미국 Hilcorp Energy가 19일 Falcon 유출 사이트에 동시 등재(공개 시한 22일). 세부 유출 규모는 미공개(미확인).]]></description>
+</item>
 <item>
 <title>🇺🇸 💻 Acronis 백업 플러그인 고위험 취약점 2종 실제 악용…CISA KEV 등재</title>
 <link>https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html</link>
@@ -93,14 +101,6 @@
 <pubDate>Sat, 19 Dec 2026 08:39:30 +0900</pubDate>
 <category>매일경제</category>
 <description><![CDATA[지난달 9일 외부 해킹으로 금융사 제출 서식 200여 건·개인정보 300여 건·이용자 정보 350여 건이 유출됐습니다. 금보원은 내부 보안 인력을 6명에서 10명으로 확충할 계획입니다.]]></description>
-</item>
-<item>
-<title>🇺🇸 🏥 美 퀘스트 다이애그노스틱스, 환자 245만 명 의료·신상 정보 유출</title>
-<link>https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/</link>
-<guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/</guid>
-<pubDate>Sat, 19 Dec 2026 07:54:28 +0900</pubDate>
-<category>BleepingComputer</category>
-<description><![CDATA[미국 대형 임상검사 기업이 10월 Quanum LSM 시스템 무단 접근 조사 결과 약 245만 명의 성명·생년월일·사회보장번호·검사결과·보험정보가 노출됐다고 18일 공식 통지했습니다.]]></description>
 </item>
 </channel>
 </rss>
