@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Sun, 20 Dec 2026 00:39:24 +0900</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 03:54:18 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇺🇸 🏥 미국 ‘네바다 헬스링크’ 해킹…가입자 약 4만1,000명 영향</title>
+<link>https://nevadahealthlink.com/protecting-your-personal-information/</link>
+<guid isPermaLink="false">https://nevadahealthlink.com/protecting-your-personal-information/</guid>
+<pubDate>Sun, 20 Dec 2026 03:54:18 +0900</pubDate>
+<category>Nevada Health Link</category>
+<description><![CDATA[기술업체 Vimo 플랫폼에서 10일 비인가 접근이 확인돼 가입자 약 4만1,000명이 영향을 받았다. 유출 항목은 조사 중이며 무료 신용모니터링 제공을 준비 중이다.]]></description>
+</item>
 <item>
 <title>🌐 💻 GitHub의 OpenAI Codex·Claude Code 이슈에 악성 ‘해결책’ 댓글 유포</title>
 <link>https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/</link>
@@ -93,14 +101,6 @@
 <pubDate>Sat, 19 Dec 2026 16:09:16 +0900</pubDate>
 <category>CNA</category>
 <description><![CDATA[15일 비인가 접근으로 이름·연락처와 구 지출추적 이용자 일부의 계좌·잔액·거래내역·마스킹 카드정보가 노출됐다. 연동 차단 및 PDPC 신고를 마쳤다.]]></description>
-</item>
-<item>
-<title>🇰🇷 🎓 교보문고 학회 서비스 해킹…학회·연구소 42곳 회원정보 유출</title>
-<link>https://www.nbntv.co.kr/news/articleView.html?idxno=4029391</link>
-<guid isPermaLink="false">https://www.nbntv.co.kr/news/articleView.html?idxno=4029391</guid>
-<pubDate>Sat, 19 Dec 2026 15:39:45 +0900</pubDate>
-<category>내외경제TV</category>
-<description><![CDATA[교보문고 학회·학술지 홈페이지 회원 DB 비인가 접근(12/16 확인)으로 학회·연구소 42곳에서 ID·비밀번호 등이 유출됐습니다. 일반 교보문고·교보생명과는 별개입니다.]]></description>
 </item>
 </channel>
 </rss>
