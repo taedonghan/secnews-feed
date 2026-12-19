@@ -4,8 +4,24 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Sun, 20 Dec 2026 03:54:18 +0900</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 05:24:24 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇭🇰 🏢 Blacknevas 랜섬웨어, 홍콩 ‘BP 인터내셔널 호텔’ 투숙객 정보 탈취 주장(미확인)</title>
+<link>https://www.ransomware.live/id/QiBQIEludGVybmF0aW9uYWxAYmxhY2tuZXZhcw</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/QiBQIEludGVybmF0aW9uYWxAYmxhY2tuZXZhcw</guid>
+<pubDate>Sun, 20 Dec 2026 05:24:25 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[홍콩 대형 호텔 BP 인터내셔널이 19일 등재됐다. Blacknevas 측은 투숙객 수천 명의 성명·여권정보·전화번호·예약 기록 탈취를 주장했다(미확인).]]></description>
+</item>
+<item>
+<title>🇯🇵 🏭 Blacknevas 랜섬웨어, 히타치 파트너 ‘Towa Elex’ 20만 파일 유출 주장(미확인)</title>
+<link>https://www.ransomware.live/id/VG93YSBFbGV4IENvLiwgTHRkLkBibGFja25ldmFz</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/VG93YSBFbGV4IENvLiwgTHRkLkBibGFja25ldmFz</guid>
+<pubDate>Sun, 20 Dec 2026 05:24:24 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[일본 히타치 그룹의 원자력·화력 발전 설비 기술 파트너사가 19일 등재됐다. 문서·PDF·도면·PST 등 20만 건 이상 유출 주장이 제기됐다(미확인).]]></description>
+</item>
 <item>
 <title>🇺🇸 🏥 미국 ‘네바다 헬스링크’ 해킹…가입자 약 4만1,000명 영향</title>
 <link>https://nevadahealthlink.com/protecting-your-personal-information/</link>
@@ -85,22 +101,6 @@
 <pubDate>Sat, 19 Dec 2026 16:24:22 +0900</pubDate>
 <category>The Hacker News</category>
 <description><![CDATA[리눅스 cPanel·WHM용 Acronis 백업 취약점 2종(CVSS 8.8)이 실제 악용돼 KEV에 등재됐다. 권한 상승 위험이 있어 1.9.3 HF5 이상 패치가 필요하다.]]></description>
-</item>
-<item>
-<title>🌐 💻 애플 앱스토어에 ‘Meta Muse’ 사칭 가짜 앱 5종…2FA 우회 계정 탈취</title>
-<link>https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html</link>
-<guid isPermaLink="false">https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html</guid>
-<pubDate>Sat, 19 Dec 2026 16:24:21 +0900</pubDate>
-<category>The Hacker News</category>
-<description><![CDATA[심사 통과 뒤 원격으로 페이스북 로그인 창을 띄워 세션을 탈취, 2FA 없이 광고·인스타·왓츠앱 계정까지 장악한다. 현재 5종 모두 삭제됐다.]]></description>
-</item>
-<item>
-<title>🇸🇬 💳 싱가포르 개인금융 플랫폼 ‘Seedly’ 해킹…은행 계좌·거래내역 유출</title>
-<link>https://www.channelnewsasia.com/singapore/seedly-data-breach-cyberattack-banking-finance-6726886</link>
-<guid isPermaLink="false">https://www.channelnewsasia.com/singapore/seedly-data-breach-cyberattack-banking-finance-6726886</guid>
-<pubDate>Sat, 19 Dec 2026 16:09:16 +0900</pubDate>
-<category>CNA</category>
-<description><![CDATA[15일 비인가 접근으로 이름·연락처와 구 지출추적 이용자 일부의 계좌·잔액·거래내역·마스킹 카드정보가 노출됐다. 연동 차단 및 PDPC 신고를 마쳤다.]]></description>
 </item>
 </channel>
 </rss>
