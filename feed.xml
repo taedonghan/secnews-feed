@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Sun, 20 Dec 2026 06:09:22 +0900</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 06:24:21 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇧🇪 🏛️ 벨기에 세무당국 해킹…국민 약 60만 명 개인정보 유출</title>
+<link>https://www.wikitree.co.kr/articles/1184715</link>
+<guid isPermaLink="false">https://www.wikitree.co.kr/articles/1184715</guid>
+<pubDate>Sun, 20 Dec 2026 06:24:21 +0900</pubDate>
+<category>위키트리</category>
+<description><![CDATA[벨기에 연방공공서비스 재무(FPS Finance)는 18일(현지시간) 사이버 공격으로 국민 약 60만 명(전체 인구의 약 5%)의 이름·우편번호가 유출됐다고 확인했다. 이 중 약 2만7,000명은 주소·은행 계좌번호까지 포함됐으며 21일부터 개별 통지한다.]]></description>
+</item>
 <item>
 <title>🇰🇷 🏛️ 행안부 ‘AI 정부 실험실’ 공공 깃랩 해킹…개발과제 69개 유출</title>
 <link>https://www.ddaily.co.kr/page/view/2026121815383968574</link>
@@ -93,14 +101,6 @@
 <pubDate>Sat, 19 Dec 2026 19:24:24 +0900</pubDate>
 <category>데일리시큐</category>
 <description><![CDATA[유출 발표 하루 뒤인 19일 다크포럼스에 ‘Noiem’ 계정이 전자조달 문서·설계도면 등 20만3,335개 보유를 주장. 실제 보유 여부와 기존 사고 연관성은 미확인.]]></description>
-</item>
-<item>
-<title>🌐 🏭 Falcon 랜섬웨어, 글로벌 에너지 기업 ‘Transocean·Hilcorp’ 동시 등재(미확인)</title>
-<link>https://www.ransomware.live/id/VHJhbnNvY2VhbiBMdGRARmFsY29u</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/VHJhbnNvY2VhbiBMdGRARmFsY29u</guid>
-<pubDate>Sat, 19 Dec 2026 18:39:35 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[스위스 해상시추 기업 Transocean(NYSE: RIG)과 미국 Hilcorp Energy가 19일 Falcon 유출 사이트에 동시 등재(공개 시한 22일). 세부 유출 규모는 미공개(미확인).]]></description>
 </item>
 </channel>
 </rss>
