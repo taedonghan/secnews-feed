@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Sat, 19 Dec 2026 11:24:21 +0900</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 11:54:23 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🎓 영어시험 ‘텝스(TEPS)’ 홈페이지 해킹…회원 개인정보 유출</title>
+<link>https://www.yna.co.kr/view/AKR20261219036000004</link>
+<guid isPermaLink="false">https://www.yna.co.kr/view/AKR20261219036000004</guid>
+<pubDate>Sat, 19 Dec 2026 11:54:23 +0900</pubDate>
+<category>연합뉴스</category>
+<description><![CDATA[14~16일 외부 공격으로 아이디·성명·생년월일·휴대전화번호·가입일시·내부 고유번호가 유출(규모 미공개)됐습니다. 홈페이지 폐쇄·KISA 신고 후 정기 접수를 27일까지 연장했습니다.]]></description>
+</item>
 <item>
 <title>🇰🇷 💻 한컴위드 해킹, 이메일 백업·홈페이지 서버 침해로 2만5,903건 유출</title>
 <link>https://www.dailysecu.com/news/articleView.html?idxno=210358</link>
@@ -93,14 +101,6 @@
 <pubDate>Sat, 19 Dec 2026 05:10:09 +0900</pubDate>
 <category>BleepingComputer</category>
 <description><![CDATA[자동완성 메뉴 높이 변화로 이름·카드 앞뒤 4자리·이메일을 추론하는 취약점이 공개됐습니다. 카드·이름은 패치됐으나 이메일은 기본 설정에서 여전히 노출돼 설정 해제가 권고됩니다.]]></description>
-</item>
-<item>
-<title>🇰🇷 🏛️ 한국수자원공사 전산시스템 3곳 해킹…1만6,602명 정보 유출</title>
-<link>https://www.globale.co.kr/news/articleView.html?idxno=42353</link>
-<guid isPermaLink="false">https://www.globale.co.kr/news/articleView.html?idxno=42353</guid>
-<pubDate>Sat, 19 Dec 2026 04:39:40 +0900</pubDate>
-<category>글로벌E</category>
-<description><![CDATA[전자조달·지방상수도·인사시스템에서 1만6,602명(주민번호 85명 포함) 정보가 유출됐습니다. 공사는 외부 IP 차단·긴급 조치 후 개보위에 신고할 예정입니다.]]></description>
 </item>
 </channel>
 </rss>
