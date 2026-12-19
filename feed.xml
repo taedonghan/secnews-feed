@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Sat, 19 Dec 2026 08:39:30 +0900</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 11:09:28 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 💻 AI 비서 ‘피클’, 금융거래 문서 파일 단위 평문 저장 의혹 제기</title>
+<link>https://www.dailysecu.com/news/articleView.html?idxno=210357</link>
+<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210357</guid>
+<pubDate>Sat, 19 Dec 2026 11:09:28 +0900</pubDate>
+<category>데일리시큐</category>
+<description><![CDATA[개인 워크스페이스에 카드 명세서 등 금융 문서가 파일별 암호화 없이 저장됐다는 제보가 접수됐습니다. 금융사 해킹이나 실제 제3자 접근 증거는 없습니다.]]></description>
+</item>
 <item>
 <title>🇰🇷 🏦 금융보안원 ‘상시평가 지원시스템’ 해킹…평가·이용자 정보 유출</title>
 <link>https://www.mk.co.kr/article/12238293</link>
@@ -93,14 +101,6 @@
 <pubDate>Sat, 19 Dec 2026 04:39:39 +0900</pubDate>
 <category>글로벌E</category>
 <description><![CDATA[모바일 프로그램에서 일부 환자의 검사목록(결과 제외)과 예약일시 등이 유출됐습니다. 병원은 즉시 접근을 차단하고 관계기관에 신고·조사 중입니다.]]></description>
-</item>
-<item>
-<title>🌐 🛡️ Mitel MiCollab·MiVoice 취약점 8종 실제 공격 악용 확인</title>
-<link>https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html</link>
-<guid isPermaLink="false">https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html</guid>
-<pubDate>Sat, 19 Dec 2026 03:09:35 +0900</pubDate>
-<category>The Hacker News</category>
-<description><![CDATA[Mitel이 CVSS 9.9 원격코드실행(CVE-2026-146868) 등 MiCollab·MiVoice 취약점 8종이 실제 공격에 악용되고 있다며 보안 강화를 당부했습니다.]]></description>
 </item>
 </channel>
 </rss>
