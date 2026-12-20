@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Sun, 20 Dec 2026 14:24:26 +0900</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 15:09:46 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🌐 💻 🌐 💻 라이트LLM 프록시 취약점 5건 공개…AI 접속 키 노출 위험</title>
+<link>https://www.dailysecu.com/news/articleView.html?idxno=210384</link>
+<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210384</guid>
+<pubDate>Sun, 20 Dec 2026 15:09:45 +0900</pubDate>
+<category>데일리시큐</category>
+<description><![CDATA[CVSS 9.9·9.8 치명적 결함 2건을 포함해 제한된 가상 키로 AI 공급자 API 키·마스터 키 노출 위험이 확인됐다. 일부 구버전은 관리자 권한 탈취도 가능해 패치(1.108.33·1.112.9·1.113.7·1.114.1)가 권고됐다.]]></description>
+</item>
 <item>
 <title>🇯🇵 🛒 日 가전유통 노지마 해킹…최대 1,848만건 유출</title>
 <link>https://www.dailysecu.com/news/articleView.html?idxno=210380</link>
@@ -93,14 +101,6 @@
 <pubDate>Sun, 20 Dec 2026 12:54:18 +0900</pubDate>
 <category>데일리시큐</category>
 <description><![CDATA[클라우드 서버 악성코드 설치로 회원 4,699명·구독자 4만4,293명 정보(이름·이메일·소속·직책 등) 유출. 비번·카드 미유출, KISA 신고.]]></description>
-</item>
-<item>
-<title>🇺🇸 🛒 Emperador, 美 물류사 ‘Jitsu’ 배송기록 337만 건 유출 주장(미확인)</title>
-<link>https://www.ransomware.live/id/R29KaXRzdUBlbXBlcmFkb3I</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/R29KaXRzdUBlbXBlcmFkb3I</guid>
-<pubDate>Sun, 20 Dec 2026 11:24:35 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[HelloFresh 등을 배송하는 미국 물류사 Jitsu에서 2.4GB DB(상세 주소·휴대전화 116만 건 포함)를 탈취했다고 주장했다.]]></description>
 </item>
 </channel>
 </rss>
