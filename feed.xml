@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Sun, 20 Dec 2026 23:39:22 +0900</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 00:24:21 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇳🇱 🏭 Rhysida, ‘Neptune Marine’ 867GB 유출 주장(미확인)</title>
+<link>https://www.ransomware.live/id/TmVwdHVuZSBNYXJpbmVAcmh5c2lkYQ</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/TmVwdHVuZSBNYXJpbmVAcmh5c2lkYQ</guid>
+<pubDate>Mon, 21 Dec 2026 00:24:21 +0900</pubDate>
+<category>Ransomware.live (Rhysida)</category>
+<description><![CDATA[네덜란드 해양기업 인사폴더·신분증 스캔 900건·계좌·CEO 메일 등 31만 파일(867GB) 탈취 주장. 실제 피해 미확인.]]></description>
+</item>
 <item>
 <title>🇰🇷 🏛️ 서울시 ‘바로녹색결제’ 결제 정보 252건 유출(티머니 해킹 여파)</title>
 <link>https://www.nbntv.co.kr/news/articleView.html?idxno=4029402</link>
@@ -93,14 +101,6 @@
 <pubDate>Sun, 20 Dec 2026 16:24:30 +0900</pubDate>
 <category>Ransomware.live</category>
 <description><![CDATA[미국 항공·방산·자동차 치공구 제조사 scigage가 랜섬웨어 조직 Incransom에 등재. 고객 도면·계약서 등 100GB 유출 주장(공개 시한 27/1/5, 미확인).]]></description>
-</item>
-<item>
-<title>🌐 💻 🇸🇬 🏦 Syntax, 인슈어테크 ‘Bolttech’ 45만 건+ 유출 주장(미확인)</title>
-<link>https://www.ransomware.live/id/Qm9sdHRlY2hAU3ludGF4</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/Qm9sdHRlY2hAU3ludGF4</guid>
-<pubDate>Sun, 20 Dec 2026 15:39:18 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[랜섬웨어 그룹 Syntax가 20일 싱가포르 기반 글로벌 인슈어테크 기업 Bolttech를 피해 목록에 올리며 45만 건 이상의 데이터 보유를 주장했다(국내 영향 및 실제 유출 여부 미확인).]]></description>
 </item>
 </channel>
 </rss>
