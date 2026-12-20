@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Sun, 20 Dec 2026 19:54:24 +0900</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 21:24:35 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🏛️ 산업인력공단 NCS 해킹…8만839명 개인정보 유출</title>
+<link>https://www.yna.co.kr/view/AKR20261220054800530</link>
+<guid isPermaLink="false">https://www.yna.co.kr/view/AKR20261220054800530</guid>
+<pubDate>Sun, 20 Dec 2026 21:24:35 +0900</pubDate>
+<category>연합뉴스</category>
+<description><![CDATA[18일 비정상 접근 공격으로 NCS·직무능력은행 고객 8만839명의 이름·주소·전화번호·생년월일 등이 유출됐다. 주민번호·민감정보는 제외됐으며 개별 통지를 마쳤다.]]></description>
+</item>
 <item>
 <title>🇦🇺 🏛️ 호주 연방 내무부 해킹 피해…일부 포털 일시 중단</title>
 <link>https://www.jemin.com/news/articleView.html?idxno=853687</link>
@@ -93,14 +101,6 @@
 <pubDate>Sun, 20 Dec 2026 14:24:26 +0900</pubDate>
 <category>데일리시큐</category>
 <description><![CDATA[14일 무단 접근으로 이름·주소·전화·생년월일·이메일·로그인 비밀번호 유출 우려. 서비스 중단 후 조사·당국 보고(암호화 여부 미확인).]]></description>
-</item>
-<item>
-<title>🇯🇵 💳 돈키호테 전자결제 ‘마지카’ 해킹…약 75만건 유출</title>
-<link>https://www.dailysecu.com/news/articleView.html?idxno=210379</link>
-<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210379</guid>
-<pubDate>Sun, 20 Dec 2026 14:09:20 +0900</pubDate>
-<category>데일리시큐</category>
-<description><![CDATA[16일 비인가 접근으로 상담기록 74만8,515건 유출. 전화번호·이름 외 여권번호 169·신용카드 547·계좌 582건 포함(한국인 피해 미확인).]]></description>
 </item>
 </channel>
 </rss>
