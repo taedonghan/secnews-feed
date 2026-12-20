@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Sun, 20 Dec 2026 12:54:18 +0900</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 13:09:16 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🎓 탈잉, 믹스패널 해킹 여파로 회원 101명 개인정보 유출</title>
+<link>https://www.dailysecu.com/news/articleView.html?idxno=210375</link>
+<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210375</guid>
+<pubDate>Sun, 20 Dec 2026 13:09:16 +0900</pubDate>
+<category>데일리시큐</category>
+<description><![CDATA[외부 분석 서비스 믹스패널 침해로 이름·이메일·전화번호·생년월일 등 유출(85명→101명 확대). 비번·결제 미유출, 개보위 신고.]]></description>
+</item>
 <item>
 <title>🇰🇷 🏢 한국경제신문 ‘KED Global’ 해킹…약 4만9천건 유출</title>
 <link>https://www.dailysecu.com/news/articleView.html?idxno=210373</link>
@@ -93,14 +101,6 @@
 <pubDate>Sun, 20 Dec 2026 05:24:25 +0900</pubDate>
 <category>Ransomware.live</category>
 <description><![CDATA[홍콩 대형 호텔 BP 인터내셔널이 19일 등재됐다. Blacknevas 측은 투숙객 수천 명의 성명·여권정보·전화번호·예약 기록 탈취를 주장했다(미확인).]]></description>
-</item>
-<item>
-<title>🇯🇵 🏭 Blacknevas 랜섬웨어, 히타치 파트너 ‘Towa Elex’ 20만 파일 유출 주장(미확인)</title>
-<link>https://www.ransomware.live/id/VG93YSBFbGV4IENvLiwgTHRkLkBibGFja25ldmFz</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/VG93YSBFbGV4IENvLiwgTHRkLkBibGFja25ldmFz</guid>
-<pubDate>Sun, 20 Dec 2026 05:24:24 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[일본 히타치 그룹의 원자력·화력 발전 설비 기술 파트너사가 19일 등재됐다. 문서·PDF·도면·PST 등 20만 건 이상 유출 주장이 제기됐다(미확인).]]></description>
 </item>
 </channel>
 </rss>
