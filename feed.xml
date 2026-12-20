@@ -4,8 +4,32 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Sun, 20 Dec 2026 14:09:20 +0900</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 14:24:26 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇯🇵 🛒 日 가전유통 노지마 해킹…최대 1,848만건 유출</title>
+<link>https://www.dailysecu.com/news/articleView.html?idxno=210380</link>
+<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210380</guid>
+<pubDate>Sun, 20 Dec 2026 14:24:28 +0900</pubDate>
+<category>데일리시큐</category>
+<description><![CDATA[16일 데이터 분석 시스템 침해로 이메일·생년월일·성별·포인트카드 번호 등 최대 1,848만건 및 직원 398명 정보 유출(비번·카드 제외).]]></description>
+</item>
+<item>
+<title>🇯🇵 🏢 日 도쿄전력 위탁 로펌 해킹…핵물질 방호 조사자 유출</title>
+<link>https://www.dailysecu.com/news/articleView.html?idxno=210381</link>
+<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210381</guid>
+<pubDate>Sun, 20 Dec 2026 14:24:27 +0900</pubDate>
+<category>데일리시큐</category>
+<description><![CDATA[위탁 법률사무소 4개 시스템 침해로 2021년 핵물질 방호 독립검증위 설문 대상자 이름·이메일 유출(원전 시스템·응답내용 제외).]]></description>
+</item>
+<item>
+<title>🇯🇵 🛒 日 온라인 서점 ‘e-hon’ 해킹…300만명 유출 가능성</title>
+<link>https://www.dailysecu.com/news/articleView.html?idxno=210382</link>
+<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210382</guid>
+<pubDate>Sun, 20 Dec 2026 14:24:26 +0900</pubDate>
+<category>데일리시큐</category>
+<description><![CDATA[14일 무단 접근으로 이름·주소·전화·생년월일·이메일·로그인 비밀번호 유출 우려. 서비스 중단 후 조사·당국 보고(암호화 여부 미확인).]]></description>
+</item>
 <item>
 <title>🇯🇵 💳 돈키호테 전자결제 ‘마지카’ 해킹…약 75만건 유출</title>
 <link>https://www.dailysecu.com/news/articleView.html?idxno=210379</link>
@@ -77,30 +101,6 @@
 <pubDate>Sun, 20 Dec 2026 11:24:35 +0900</pubDate>
 <category>Ransomware.live</category>
 <description><![CDATA[HelloFresh 등을 배송하는 미국 물류사 Jitsu에서 2.4GB DB(상세 주소·휴대전화 116만 건 포함)를 탈취했다고 주장했다.]]></description>
-</item>
-<item>
-<title>🇰🇷 🏢 준오헤어 공식 홈페이지 해킹…고객 개인정보 12개 항목 유출</title>
-<link>https://www.edaily.co.kr/News/Read?mediaCodeNo=257&amp;newsId=01449766645680488</link>
-<guid isPermaLink="false">https://www.edaily.co.kr/News/Read?mediaCodeNo=257&amp;newsId=01449766645680488</guid>
-<pubDate>Sun, 20 Dec 2026 11:24:34 +0900</pubDate>
-<category>이데일리</category>
-<description><![CDATA[16일 외부 불법 접근으로 이름·ID·휴대전화·이메일·생년월일 등 12개 항목이 유출됐다. 주민번호·카드·앱은 제외됐고 규모는 미공개다.]]></description>
-</item>
-<item>
-<title>🇰🇷 🎓 웅진씽크빅, 16개 서비스로 유출 확대…주민번호·아동정보 포함</title>
-<link>https://www.yna.co.kr/view/AKR20261220021900030</link>
-<guid isPermaLink="false">https://www.yna.co.kr/view/AKR20261220021900030</guid>
-<pubDate>Sun, 20 Dec 2026 11:24:33 +0900</pubDate>
-<category>연합뉴스</category>
-<description><![CDATA[보름새 6차례 공지로 대상이 16개로 확대됐다. 암호화된 주민번호·계좌정보와 웅진주니어 아동 정보가 추가 유출됐으나 규모는 비공개 상태다.]]></description>
-</item>
-<item>
-<title>🇫🇷 💳 렛저(Ledger), 리뷰 업체 요트포 해킹으로 이름·주문번호 유출</title>
-<link>https://www.jemin.com/news/articleView.html?idxno=853451</link>
-<guid isPermaLink="false">https://www.jemin.com/news/articleView.html?idxno=853451</guid>
-<pubDate>Sun, 20 Dec 2026 08:54:14 +0900</pubDate>
-<category>제민일보</category>
-<description><![CDATA[결제·복구문구는 안전하나 이름·이메일·주문·기기정보가 노출돼 지원팀 사칭 피싱 주의 필요. 렛저는 연동 차단 후 CNIL 신고.]]></description>
 </item>
 </channel>
 </rss>
