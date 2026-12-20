@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Sun, 20 Dec 2026 15:39:18 +0900</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 16:24:30 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇺🇸 🏭 Incransom, 방산·항공 제조사 ‘scigage’ 100GB 유출 주장(미확인)</title>
+<link>https://www.ransomware.live/id/c2NpZ2FnZUBpbmNyYW5zb20</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/c2NpZ2FnZUBpbmNyYW5zb20</guid>
+<pubDate>Sun, 20 Dec 2026 16:24:30 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[미국 항공·방산·자동차 치공구 제조사 scigage가 랜섬웨어 조직 Incransom에 등재. 고객 도면·계약서 등 100GB 유출 주장(공개 시한 27/1/5, 미확인).]]></description>
+</item>
 <item>
 <title>🌐 💻 🇸🇬 🏦 Syntax, 인슈어테크 ‘Bolttech’ 45만 건+ 유출 주장(미확인)</title>
 <link>https://www.ransomware.live/id/Qm9sdHRlY2hAU3ludGF4</link>
@@ -93,14 +101,6 @@
 <pubDate>Sun, 20 Dec 2026 13:24:41 +0900</pubDate>
 <category>노는법 공지</category>
 <description><![CDATA[관리자 계정 탈취로 16~17일 회원·예약·환불계좌 및 2025년 4~9월 일부 예약자 주민번호 유출(비번·카드 제외). 개보위·KISA 신고.]]></description>
-</item>
-<item>
-<title>🇰🇷 🎮 님블바이츠 ‘슈퍼비’ 게임 서버 해킹…지갑 주소·채팅·결제 유출</title>
-<link>https://www.dailysecu.com/news/articleView.html?idxno=210376</link>
-<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210376</guid>
-<pubDate>Sun, 20 Dec 2026 13:24:40 +0900</pubDate>
-<category>데일리시큐</category>
-<description><![CDATA[12~16일 침해로 스팀·에픽 ID, IP, 암호화폐 지갑 주소, 채팅·결제 기록 등 유출(비번·카드 제외). KISA 신고.]]></description>
 </item>
 </channel>
 </rss>
