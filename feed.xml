@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Sun, 20 Dec 2026 16:24:30 +0900</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 17:24:27 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🏭 한수원 해킹으로 임직원 약 1만7천명 정보 유출</title>
+<link>https://www.yna.co.kr/view/AKR20261220043700003</link>
+<guid isPermaLink="false">https://www.yna.co.kr/view/AKR20261220043700003</guid>
+<pubDate>Sun, 20 Dec 2026 17:24:27 +0900</pubDate>
+<category>연합뉴스</category>
+<description><![CDATA[17일 웹페이지 인증 취약점으로 임직원 약 1만7천명 정보가 유출됐다. 원전 제어망은 물리 분리로 피해 없으며 IP 차단·전수조사 중이다.]]></description>
+</item>
 <item>
 <title>🇺🇸 🏭 Incransom, 방산·항공 제조사 ‘scigage’ 100GB 유출 주장(미확인)</title>
 <link>https://www.ransomware.live/id/c2NpZ2FnZUBpbmNyYW5zb20</link>
@@ -93,14 +101,6 @@
 <pubDate>Sun, 20 Dec 2026 13:24:42 +0900</pubDate>
 <category>내외경제TV</category>
 <description><![CDATA[예약시스템 비인가 접근으로 성명·연락처·예약내역 등 일부 고객 개인정보 유출 가능성 제기. 인지 즉시 추가 유출 방지 조치.]]></description>
-</item>
-<item>
-<title>🇰🇷 🏨 바바그라운드 ‘노는법’ 해킹…일부 주민등록번호·회원정보 유출</title>
-<link>https://nonunbub.com/notice/privacy-incident-2026-12</link>
-<guid isPermaLink="false">https://nonunbub.com/notice/privacy-incident-2026-12</guid>
-<pubDate>Sun, 20 Dec 2026 13:24:41 +0900</pubDate>
-<category>노는법 공지</category>
-<description><![CDATA[관리자 계정 탈취로 16~17일 회원·예약·환불계좌 및 2025년 4~9월 일부 예약자 주민번호 유출(비번·카드 제외). 개보위·KISA 신고.]]></description>
 </item>
 </channel>
 </rss>
