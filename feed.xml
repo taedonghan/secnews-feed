@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Mon, 21 Dec 2026 07:09:27 +0900</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 07:24:23 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇪🇺 🚆 유로스타 공급사 해킹…승객 여행정보 유출 가능성</title>
+<link>https://www.news1.kr/world/europe/6393025</link>
+<guid isPermaLink="false">https://www.news1.kr/world/europe/6393025</guid>
+<pubDate>Mon, 21 Dec 2026 07:24:23 +0900</pubDate>
+<category>뉴스1 / AFP</category>
+<description><![CDATA[17일 공급사 IT 앱 침해로 이름·연락처·생년월일·예약번호·좌석 등 노출 우려. 결제·여권·비번은 무사.]]></description>
+</item>
 <item>
 <title>🇺🇸 🎓 Rhysida, 美 차터스쿨 1.9TB 유출 주장(미확인)</title>
 <link>https://www.ransomware.live/id/U29tZXJzZXQgQWNhZGVteSBvZiBMYXMgVmVnYXMsIExhcyBWZWdhcywgTmV2YWRhQHJoeXNpZGE</link>
@@ -93,14 +101,6 @@
 <pubDate>Sun, 20 Dec 2026 19:24:24 +0900</pubDate>
 <category>Ransomware.live</category>
 <description><![CDATA[투숙객 19,504건·2011년 이후 신용카드 번호·가족/직원 여권·약 60개 서비스 비밀번호 탈취를 주장했다. 공개 예고 시한은 27일(UTC)이다.]]></description>
-</item>
-<item>
-<title>🇸🇬 🛒 이케아 싱가포르, 요트포 해킹으로 고객정보 유출</title>
-<link>https://www.channelnewsasia.com/singapore/ikea-singapore-customer-data-exposed-data-breach-yotpo-6727826</link>
-<guid isPermaLink="false">https://www.channelnewsasia.com/singapore/ikea-singapore-customer-data-exposed-data-breach-yotpo-6727826</guid>
-<pubDate>Sun, 20 Dec 2026 18:09:18 +0900</pubDate>
-<category>CNA</category>
-<description><![CDATA[리뷰 위탁사 요트포 침해(14일 통보)로 이름·이메일·국가·주문번호·리뷰가 유출됐다. 결제정보·비번은 무사하며 봉쇄를 마쳤다.]]></description>
 </item>
 </channel>
 </rss>
