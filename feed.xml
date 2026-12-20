@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Sun, 20 Dec 2026 19:24:24 +0900</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 19:54:24 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇦🇺 🏛️ 호주 연방 내무부 해킹 피해…일부 포털 일시 중단</title>
+<link>https://www.jemin.com/news/articleView.html?idxno=853687</link>
+<guid isPermaLink="false">https://www.jemin.com/news/articleView.html?idxno=853687</guid>
+<pubDate>Sun, 20 Dec 2026 19:54:24 +0900</pubDate>
+<category>제민일보</category>
+<description><![CDATA[비핵심 온라인 서비스 사고(20일 발표)로 일부 전자 신청 양식과 포털을 중단했다. 공격 방식·유출 여부·핵심 시스템 영향은 조사 중이다.]]></description>
+</item>
 <item>
 <title>🇦🇹 🏨 Rhysida, 오스트리아 ‘Hotel Central’ 유출 주장(미확인)</title>
 <link>https://www.ransomware.live/id/SG90ZWwgQ2VudHJhbCBHbWJIQHJoeXNpZGE</link>
@@ -93,14 +101,6 @@
 <pubDate>Sun, 20 Dec 2026 14:09:20 +0900</pubDate>
 <category>데일리시큐</category>
 <description><![CDATA[16일 비인가 접근으로 상담기록 74만8,515건 유출. 전화번호·이름 외 여권번호 169·신용카드 547·계좌 582건 포함(한국인 피해 미확인).]]></description>
-</item>
-<item>
-<title>🇰🇷 💻 NHN클라우드, 공지 정정…GPU 취약점 삭제·유출 확인</title>
-<link>https://www.dailysecu.com/news/articleView.html?idxno=210377</link>
-<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210377</guid>
-<pubDate>Sun, 20 Dec 2026 13:39:28 +0900</pubDate>
-<category>데일리시큐</category>
-<description><![CDATA[19일 공지 수정으로 엔비디아 GPU 취약점 설명 삭제, 인증정보 노출·악성 스크립트 실행으로 변경. 일부 고객사 개인정보 유출 사실 확인.]]></description>
 </item>
 </channel>
 </rss>
