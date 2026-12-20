@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Mon, 21 Dec 2026 04:09:59 +0900</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 07:09:27 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇺🇸 🎓 Rhysida, 美 차터스쿨 1.9TB 유출 주장(미확인)</title>
+<link>https://www.ransomware.live/id/U29tZXJzZXQgQWNhZGVteSBvZiBMYXMgVmVnYXMsIExhcyBWZWdhcywgTmV2YWRhQHJoeXNpZGE</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/U29tZXJzZXQgQWNhZGVteSBvZiBMYXMgVmVnYXMsIExhcyBWZWdhcywgTmV2YWRhQHJoeXNpZGE</guid>
+<pubDate>Mon, 21 Dec 2026 07:09:27 +0900</pubDate>
+<category>Ransomware.live (Rhysida)</category>
+<description><![CDATA[라스베이거스 Somerset Academy 7개 캠퍼스 파일 117만개(1,906GB)·학생 기록·급여·메일 등 탈취 주장.]]></description>
+</item>
 <item>
 <title>🇫🇷 🚗 Alduin, 佛 차량검사소 67만건 유출 주장(미확인)</title>
 <link>https://www.ransomware.live/id/QXV0byBDb250csO0bGUgU2F2b3lhcmRAQWxkdWlu</link>
@@ -93,14 +101,6 @@
 <pubDate>Sun, 20 Dec 2026 18:09:18 +0900</pubDate>
 <category>CNA</category>
 <description><![CDATA[리뷰 위탁사 요트포 침해(14일 통보)로 이름·이메일·국가·주문번호·리뷰가 유출됐다. 결제정보·비번은 무사하며 봉쇄를 마쳤다.]]></description>
-</item>
-<item>
-<title>🇰🇷 🏭 한수원 해킹으로 임직원 약 1만7천명 정보 유출</title>
-<link>https://www.yna.co.kr/view/AKR20261220043700003</link>
-<guid isPermaLink="false">https://www.yna.co.kr/view/AKR20261220043700003</guid>
-<pubDate>Sun, 20 Dec 2026 17:24:27 +0900</pubDate>
-<category>연합뉴스</category>
-<description><![CDATA[17일 웹페이지 인증 취약점으로 임직원 약 1만7천명 정보가 유출됐다. 원전 제어망은 물리 분리로 피해 없으며 IP 차단·전수조사 중이다.]]></description>
 </item>
 </channel>
 </rss>
