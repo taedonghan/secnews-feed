@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Sun, 20 Dec 2026 13:39:27 +0900</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 14:09:20 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇯🇵 💳 돈키호테 전자결제 ‘마지카’ 해킹…약 75만건 유출</title>
+<link>https://www.dailysecu.com/news/articleView.html?idxno=210379</link>
+<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210379</guid>
+<pubDate>Sun, 20 Dec 2026 14:09:20 +0900</pubDate>
+<category>데일리시큐</category>
+<description><![CDATA[16일 비인가 접근으로 상담기록 74만8,515건 유출. 전화번호·이름 외 여권번호 169·신용카드 547·계좌 582건 포함(한국인 피해 미확인).]]></description>
+</item>
 <item>
 <title>🇰🇷 💻 NHN클라우드, 공지 정정…GPU 취약점 삭제·유출 확인</title>
 <link>https://www.dailysecu.com/news/articleView.html?idxno=210377</link>
@@ -93,14 +101,6 @@
 <pubDate>Sun, 20 Dec 2026 08:54:14 +0900</pubDate>
 <category>제민일보</category>
 <description><![CDATA[결제·복구문구는 안전하나 이름·이메일·주문·기기정보가 노출돼 지원팀 사칭 피싱 주의 필요. 렛저는 연동 차단 후 CNIL 신고.]]></description>
-</item>
-<item>
-<title>🇪🇸 🏢 Sanguis, 스페인 게이밍 그룹 ‘CIRSA’ 임직원 4,790명 정보 유출 주장(미확인)</title>
-<link>https://www.ransomware.live/id/Q0lSU0FAU2FuZ3Vpcw</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/Q0lSU0FAU2FuZ3Vpcw</guid>
-<pubDate>Sun, 20 Dec 2026 08:39:43 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[미서명 SAML 우회로 슈퍼어드민 탈취, 임직원 4,790명·휴가기록 2만5,842건·첨부파일 1.8GB 노출 주장(신생 조직).]]></description>
 </item>
 </channel>
 </rss>
