@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Sun, 20 Dec 2026 22:54:35 +0900</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 23:24:24 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇺🇸 🏦 Rhysida, 美 신용협동조합 ‘FCCU’ 1.17TB 유출 주장(미확인)</title>
+<link>https://www.ransomware.live/id/Rmlyc3QgQ29tbXVuaXR5IENyZWRpdCBVbmlvbkByaHlzaWRh</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/Rmlyc3QgQ29tbXVuaXR5IENyZWRpdCBVbmlvbkByaHlzaWRh</guid>
+<pubDate>Sun, 20 Dec 2026 23:24:24 +0900</pubDate>
+<category>Ransomware.live (Rhysida)</category>
+<description><![CDATA[노스다코타 최대 신협서 약 5.4만명 SSN·카드 3.5만장 등 1,176GB 탈취 주장(협상 결렬). 실제 피해 미확인.]]></description>
+</item>
 <item>
 <title>🇺🇸 🏭 Barracuda, 미국 ‘Barton Kramer’ 내부 DB 15만 파일 유출 주장(미확인)</title>
 <link>https://www.ransomware.live/id/QmFydG9uIEtyYW1lciBJbmMuQEJhcnJhY3VkYQ</link>
@@ -93,14 +101,6 @@
 <pubDate>Sun, 20 Dec 2026 15:24:44 +0900</pubDate>
 <category>글로벌이코노믹</category>
 <description><![CDATA[기술지원 사이트(wtech.inswave.kr)가 로그인 취약점을 악용한 외부 접근을 받아 문의 글 작성자의 이름·계정(메일)·제목·등록일이 유출됐다. 11월 10일 사고를 12월 16일 확인해 취약점 수정·기관 신고를 마쳤다.]]></description>
-</item>
-<item>
-<title>🌐 💻 🌐 💻 라이트LLM 프록시 취약점 5건 공개…AI 접속 키 노출 위험</title>
-<link>https://www.dailysecu.com/news/articleView.html?idxno=210384</link>
-<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210384</guid>
-<pubDate>Sun, 20 Dec 2026 15:09:45 +0900</pubDate>
-<category>데일리시큐</category>
-<description><![CDATA[CVSS 9.9·9.8 치명적 결함 2건을 포함해 제한된 가상 키로 AI 공급자 API 키·마스터 키 노출 위험이 확인됐다. 일부 구버전은 관리자 권한 탈취도 가능해 패치(1.108.33·1.112.9·1.113.7·1.114.1)가 권고됐다.]]></description>
 </item>
 </channel>
 </rss>
