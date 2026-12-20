@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Mon, 21 Dec 2026 00:24:21 +0900</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 04:09:59 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇫🇷 🚗 Alduin, 佛 차량검사소 67만건 유출 주장(미확인)</title>
+<link>https://www.ransomware.live/id/QXV0byBDb250csO0bGUgU2F2b3lhcmRAQWxkdWlu</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/QXV0byBDb250csO0bGUgU2F2b3lhcmRAQWxkdWlu</guid>
+<pubDate>Mon, 21 Dec 2026 04:09:59 +0900</pubDate>
+<category>Ransomware.live (Alduin)</category>
+<description><![CDATA[Auto Contrôle Savoyard 고객 이름·연락처·번호판·VIN·예약 등 67만건(약 398MB) 탈취 주장. 실제 피해 미확인.]]></description>
+</item>
 <item>
 <title>🇳🇱 🏭 Rhysida, ‘Neptune Marine’ 867GB 유출 주장(미확인)</title>
 <link>https://www.ransomware.live/id/TmVwdHVuZSBNYXJpbmVAcmh5c2lkYQ</link>
@@ -93,14 +101,6 @@
 <pubDate>Sun, 20 Dec 2026 17:24:27 +0900</pubDate>
 <category>연합뉴스</category>
 <description><![CDATA[17일 웹페이지 인증 취약점으로 임직원 약 1만7천명 정보가 유출됐다. 원전 제어망은 물리 분리로 피해 없으며 IP 차단·전수조사 중이다.]]></description>
-</item>
-<item>
-<title>🇺🇸 🏭 Incransom, 방산·항공 제조사 ‘scigage’ 100GB 유출 주장(미확인)</title>
-<link>https://www.ransomware.live/id/c2NpZ2FnZUBpbmNyYW5zb20</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/c2NpZ2FnZUBpbmNyYW5zb20</guid>
-<pubDate>Sun, 20 Dec 2026 16:24:30 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[미국 항공·방산·자동차 치공구 제조사 scigage가 랜섬웨어 조직 Incransom에 등재. 고객 도면·계약서 등 100GB 유출 주장(공개 시한 27/1/5, 미확인).]]></description>
 </item>
 </channel>
 </rss>
