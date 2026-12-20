@@ -4,8 +4,24 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Sun, 20 Dec 2026 13:24:40 +0900</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 13:39:27 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 💻 NHN클라우드, 공지 정정…GPU 취약점 삭제·유출 확인</title>
+<link>https://www.dailysecu.com/news/articleView.html?idxno=210377</link>
+<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210377</guid>
+<pubDate>Sun, 20 Dec 2026 13:39:28 +0900</pubDate>
+<category>데일리시큐</category>
+<description><![CDATA[19일 공지 수정으로 엔비디아 GPU 취약점 설명 삭제, 인증정보 노출·악성 스크립트 실행으로 변경. 일부 고객사 개인정보 유출 사실 확인.]]></description>
+</item>
+<item>
+<title>🇰🇷 🛒 팬박스 해킹…기존 회원 전원·관리자 평문 비번 노출</title>
+<link>https://www.dailysecu.com/news/articleView.html?idxno=210378</link>
+<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210378</guid>
+<pubDate>Sun, 20 Dec 2026 13:39:27 +0900</pubDate>
+<category>데일리시큐</category>
+<description><![CDATA[12월 3일 모바일 상품 검색 취약점으로 관리자 계정 도용. 회원 전원·비회원 배송정보·판매자 정산정보 및 평문 비번 유출(주민·카드 제외).]]></description>
+</item>
 <item>
 <title>🇰🇷 🏨 제주신화월드, 예약시스템 비인가 접근…개인정보 유출 가능성</title>
 <link>https://news.google.com/rss/articles/CBMia0FVX3lxTE5QVzE3NHI1Z253Sl9QVmJQSFVQRmlCQ3JJeU9UZXlEcUVla3RKbGZjYWFvR2MtQmtvM1cwZkJKS3JkTkFsVWVSTTJPbEgyaEwyWmtQSGV3X0tSYkFkaDBGWnVxMEcyVXFfWjdF?oc=5</link>
@@ -85,22 +101,6 @@
 <pubDate>Sun, 20 Dec 2026 08:39:43 +0900</pubDate>
 <category>Ransomware.live</category>
 <description><![CDATA[미서명 SAML 우회로 슈퍼어드민 탈취, 임직원 4,790명·휴가기록 2만5,842건·첨부파일 1.8GB 노출 주장(신생 조직).]]></description>
-</item>
-<item>
-<title>🌐 🏢 Sanguis, 중동계 ‘NAZIH GROUP’ 고객 3만2천·여권 543건 유출 주장(미확인)</title>
-<link>https://www.ransomware.live/id/TkFaSUggR1JPVVBAU2FuZ3Vpcw</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/TkFaSUggR1JPVVBAU2FuZ3Vpcw</guid>
-<pubDate>Sun, 20 Dec 2026 08:39:42 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[Odoo 8 인증 우회로 6개 DB 장악, 고객 3만2,274건·임직원 여권 543·비자 522건·도메인 관리자 권한 탈취 주장(45만달러 요구).]]></description>
-</item>
-<item>
-<title>🇸🇦 🏢 Sanguis, 사우디 시설관리 ‘ISCKSA’ 고객 2천여 계정 유출 주장(미확인)</title>
-<link>https://www.ransomware.live/id/SVNDS1NBQFNhbmd1aXM</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/SVNDS1NBQFNhbmd1aXM</guid>
-<pubDate>Sun, 20 Dec 2026 08:39:41 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[비밀번호 재설정 API 취약점으로 포털 197계정(MD5·리셋키)·고객 2,034계정·카메라 목록 노출 주장(15만달러 요구).]]></description>
 </item>
 </channel>
 </rss>
