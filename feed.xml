@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Sun, 20 Dec 2026 17:24:27 +0900</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 18:09:18 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇸🇬 🛒 이케아 싱가포르, 요트포 해킹으로 고객정보 유출</title>
+<link>https://www.channelnewsasia.com/singapore/ikea-singapore-customer-data-exposed-data-breach-yotpo-6727826</link>
+<guid isPermaLink="false">https://www.channelnewsasia.com/singapore/ikea-singapore-customer-data-exposed-data-breach-yotpo-6727826</guid>
+<pubDate>Sun, 20 Dec 2026 18:09:18 +0900</pubDate>
+<category>CNA</category>
+<description><![CDATA[리뷰 위탁사 요트포 침해(14일 통보)로 이름·이메일·국가·주문번호·리뷰가 유출됐다. 결제정보·비번은 무사하며 봉쇄를 마쳤다.]]></description>
+</item>
 <item>
 <title>🇰🇷 🏭 한수원 해킹으로 임직원 약 1만7천명 정보 유출</title>
 <link>https://www.yna.co.kr/view/AKR20261220043700003</link>
@@ -93,14 +101,6 @@
 <pubDate>Sun, 20 Dec 2026 13:39:27 +0900</pubDate>
 <category>데일리시큐</category>
 <description><![CDATA[12월 3일 모바일 상품 검색 취약점으로 관리자 계정 도용. 회원 전원·비회원 배송정보·판매자 정산정보 및 평문 비번 유출(주민·카드 제외).]]></description>
-</item>
-<item>
-<title>🇰🇷 🏨 제주신화월드, 예약시스템 비인가 접근…개인정보 유출 가능성</title>
-<link>https://news.google.com/rss/articles/CBMia0FVX3lxTE5QVzE3NHI1Z253Sl9QVmJQSFVQRmlCQ3JJeU9UZXlEcUVla3RKbGZjYWFvR2MtQmtvM1cwZkJKS3JkTkFsVWVSTTJPbEgyaEwyWmtQSGV3X0tSYkFkaDBGWnVxMEcyVXFfWjdF?oc=5</link>
-<guid isPermaLink="false">https://news.google.com/rss/articles/CBMia0FVX3lxTE5QVzE3NHI1Z253Sl9QVmJQSFVQRmlCQ3JJeU9UZXlEcUVla3RKbGZjYWFvR2MtQmtvM1cwZkJKS3JkTkFsVWVSTTJPbEgyaEwyWmtQSGV3X0tSYkFkaDBGWnVxMEcyVXFfWjdF?oc=5</guid>
-<pubDate>Sun, 20 Dec 2026 13:24:42 +0900</pubDate>
-<category>내외경제TV</category>
-<description><![CDATA[예약시스템 비인가 접근으로 성명·연락처·예약내역 등 일부 고객 개인정보 유출 가능성 제기. 인지 즉시 추가 유출 방지 조치.]]></description>
 </item>
 </channel>
 </rss>
