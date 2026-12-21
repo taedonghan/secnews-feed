@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Tue, 22 Dec 2026 04:10:25 +0900</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 04:24:32 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇬🇧 ⚖️ Rhysida, 英 로펌 ClaimLion Law 2.9TB 유출 주장(미확인)</title>
+<link>https://www.ransomware.live/id/Q2xhaW1MaW9uIExhd0ByaHlzaWRh</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/Q2xhaW1MaW9uIExhd0ByaHlzaWRh</guid>
+<pubDate>Tue, 22 Dec 2026 04:24:32 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[의뢰인 7만117명 개인정보·여권/운전면허 스캔·은행 거래명세서 81.4GB 등 파일 389만여 개 탈취 주장. 실제 침해 여부 미확인.]]></description>
+</item>
 <item>
 <title>🌐 💻 해커 조직 N0n, 아마존 관련 데이터 1억237만 건 탈취 주장(미확인)</title>
 <link>https://www.dailysecu.com/news/articleView.html?idxno=210413</link>
@@ -93,14 +101,6 @@
 <pubDate>Mon, 21 Dec 2026 21:39:37 +0900</pubDate>
 <category>Ransomware.live</category>
 <description><![CDATA[랜섬웨어 그룹 Eclipse가 중국 온라인 교육기업 Happy_seed(PeaThink/vipthink)를 등재. 3천만 달러 자사주 매입 문서·주주명부·재무제표 탈취 주장(미확인).]]></description>
-</item>
-<item>
-<title>🇰🇷 🏢 에스큐아이소프트 ‘엘리가오더’ 해킹…임직원 개인정보 유출</title>
-<link>https://www.nbntv.co.kr/news/articleView.html?idxno=4029465</link>
-<guid isPermaLink="false">https://www.nbntv.co.kr/news/articleView.html?idxno=4029465</guid>
-<pubDate>Mon, 21 Dec 2026 21:24:52 +0900</pubDate>
-<category>내외경제TV</category>
-<description><![CDATA[관리자·키오스크 침입으로 임직원 이메일·이름·사원증(RFID)·주문결제 정보 유출. KISA·개인정보위 신고 및 차단 완료.]]></description>
 </item>
 </channel>
 </rss>
