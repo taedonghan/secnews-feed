@@ -4,8 +4,32 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Mon, 21 Dec 2026 13:24:33 +0900</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 13:39:39 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🏢 100만 내려받은 마사지앱 ‘마통’ 해킹…휴대전화 등 유출 우려</title>
+<link>https://www.thepublic.kr/news/articleView.html?idxno=332407</link>
+<guid isPermaLink="false">https://www.thepublic.kr/news/articleView.html?idxno=332407</guid>
+<pubDate>Mon, 21 Dec 2026 13:39:41 +0900</pubDate>
+<category>더퍼블릭</category>
+<description><![CDATA[12월 6일 외부 비인가 접근 인지. 회원 ID·닉네임·휴대전화·암호화 비밀번호 유출 우려로 KISA·개인정보위 신고 및 수사 의뢰.]]></description>
+</item>
+<item>
+<title>🇰🇷 💳 현대차증권 해킹 피해…고객 1만9,225명 정보 유출</title>
+<link>https://www.yna.co.kr/view/AKR20261221084700008</link>
+<guid isPermaLink="false">https://www.yna.co.kr/view/AKR20261221084700008</guid>
+<pubDate>Mon, 21 Dec 2026 13:39:40 +0900</pubDate>
+<category>연합뉴스</category>
+<description><![CDATA[18일 밤 모바일 홈페이지 해킹으로 ID·계좌번호·연락처·주소 등 11개 항목 유출(실명번호·계좌비번 암호화). IP 차단·점검 중.]]></description>
+</item>
+<item>
+<title>🇰🇷 🛒 [단독] 여행 플랫폼 ‘투어비스’, 취약점 악용 공격으로 고객 정보 유출</title>
+<link>https://www.boannews.com/news/articleView.html?idxno=148132</link>
+<guid isPermaLink="false">https://www.boannews.com/news/articleView.html?idxno=148132</guid>
+<pubDate>Mon, 21 Dec 2026 13:39:39 +0900</pubDate>
+<category>보안뉴스</category>
+<description><![CDATA[17~18일 로그인 우회로 이름·ID·연락처·이메일 등 6개 항목 유출(결제정보 제외, 규모 미공개). KISA·개인정보위 신고 완료.]]></description>
+</item>
 <item>
 <title>🇰🇷 🎓 [단독] 턴잇인 해킹…고려대 981명 유출, 서울대·연세대도 문의</title>
 <link>https://www.edaily.co.kr/News/Read?newsId=02361606645680816&amp;mediaCodeNo=257</link>
@@ -77,30 +101,6 @@
 <pubDate>Sun, 20 Dec 2026 23:39:22 +0900</pubDate>
 <category>내외경제TV</category>
 <description><![CDATA[티머니모빌리티 PG 해킹 여파로 마스킹 카드번호·결제금액 등 252건 유출. 복호화키는 미유출, 피해자 개별 통지.]]></description>
-</item>
-<item>
-<title>🇺🇸 🏦 Rhysida, 美 신용협동조합 ‘FCCU’ 1.17TB 유출 주장(미확인)</title>
-<link>https://www.ransomware.live/id/Rmlyc3QgQ29tbXVuaXR5IENyZWRpdCBVbmlvbkByaHlzaWRh</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/Rmlyc3QgQ29tbXVuaXR5IENyZWRpdCBVbmlvbkByaHlzaWRh</guid>
-<pubDate>Sun, 20 Dec 2026 23:24:24 +0900</pubDate>
-<category>Ransomware.live (Rhysida)</category>
-<description><![CDATA[노스다코타 최대 신협서 약 5.4만명 SSN·카드 3.5만장 등 1,176GB 탈취 주장(협상 결렬). 실제 피해 미확인.]]></description>
-</item>
-<item>
-<title>🇺🇸 🏭 Barracuda, 미국 ‘Barton Kramer’ 내부 DB 15만 파일 유출 주장(미확인)</title>
-<link>https://www.ransomware.live/id/QmFydG9uIEtyYW1lciBJbmMuQEJhcnJhY3VkYQ</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/QmFydG9uIEtyYW1lciBJbmMuQEJhcnJhY3VkYQ</guid>
-<pubDate>Sun, 20 Dec 2026 22:54:37 +0900</pubDate>
-<category>Ransomware.live (Barracuda)</category>
-<description><![CDATA[미국 기업 내부 DB·영업·구매·생산 자료 153,258개 파일을 탈취해 3만 달러에 판매한다고 주장. 실제 피해는 미확인.]]></description>
-</item>
-<item>
-<title>🇺🇸 🎓 Barracuda, 미국 ‘Standish-Sterling’ 학군 정보 유출 주장(미확인)</title>
-<link>https://www.ransomware.live/id/U3RhbmRpc2gtU3RlcmxpbmcgQ29tbXVuaXR5IFNjaG9vbHNAQmFycmFjdWRh</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/U3RhbmRpc2gtU3RlcmxpbmcgQ29tbXVuaXR5IFNjaG9vbHNAQmFycmFjdWRh</guid>
-<pubDate>Sun, 20 Dec 2026 22:54:36 +0900</pubDate>
-<category>Ransomware.live (Barracuda)</category>
-<description><![CDATA[미국 공립학교에서 학생·보조금·재무·직원 기록을 탈취해 10만 달러에 판매한다고 주장. 실제 피해는 미확인.]]></description>
 </item>
 </channel>
 </rss>
