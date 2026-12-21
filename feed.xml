@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Mon, 21 Dec 2026 17:39:46 +0900</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 17:54:37 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇳🇱 🏭 Spacebears, 글로벌 해양기업 ‘Royal Boskalis’ 등재(미확인)</title>
+<link>https://www.ransomware.live/id/Um95YWwgQm9za2FsaXMgQi5WLiAoT3JpZ2luOiBTREogRGVzaWduIEVuZ2luZWVyaW5nIExpbWl0ZWQpQHNwYWNlYmVhcnM</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/Um95YWwgQm9za2FsaXMgQi5WLiAoT3JpZ2luOiBTREogRGVzaWduIEVuZ2luZWVyaW5nIExpbWl0ZWQpQHNwYWNlYmVhcnM</guid>
+<pubDate>Mon, 21 Dec 2026 17:54:37 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[설계 협력사(SDJ) 침해로 문서·프로젝트 탈취 주장. 12월 27일 공개·판매 예고(규모 미확인).]]></description>
+</item>
 <item>
 <title>🇰🇷 🏢 크릭앤리버엔터테인먼트 해킹…구인구직 개인정보 유출</title>
 <link>http://www.newskr.kr/news/articleView.html?idxno=109109</link>
@@ -93,14 +101,6 @@
 <pubDate>Mon, 21 Dec 2026 13:09:16 +0900</pubDate>
 <category>BleepingComputer</category>
 <description><![CDATA[외부 IdP 인증 우회 결함(CVE-2026-127227) PoC 공개 및 실제 침해 의심 조사 중. 관리자 계정 탈취 가능, 26.8.3 패치 권고.]]></description>
-</item>
-<item>
-<title>🇰🇷 🏢 디엘티파트너스 ‘비트윈’ 개인정보 유출…저장소 무단 접근</title>
-<link>https://between.us/notice/</link>
-<guid isPermaLink="false">https://between.us/notice/</guid>
-<pubDate>Mon, 21 Dec 2026 12:09:20 +0900</pubDate>
-<category>Between 공식 공지</category>
-<description><![CDATA[12월 15일 외부 공격으로 커플 앱 ‘비트윈’ 저장소 무단 접근. 일부 이용자 이메일·접속기록·계정/구매현황 유출(피해 규모 미공개). 16일 KISA 신고.]]></description>
 </item>
 </channel>
 </rss>
