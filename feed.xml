@@ -4,8 +4,24 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Tue, 22 Dec 2026 08:10:45 +0900</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 08:57:18 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇺🇸 🏛️ 미 연방우정청(USPS), 해킹 조직 DB 탈취 주장에 사고 대응</title>
+<link>https://www.channelnewsasia.com/business/us-postal-service-tackles-cyber-incident-in-wake-hacking-group-claims-6730846</link>
+<guid isPermaLink="false">https://www.channelnewsasia.com/business/us-postal-service-tackles-cyber-incident-in-wake-hacking-group-claims-6730846</guid>
+<pubDate>Tue, 22 Dec 2026 08:57:19 +0900</pubDate>
+<category>CNA</category>
+<description><![CDATA[The Cabal이 평문 비번 5,700개 이상 포함 DB 탈취 주장. USPS는 사고 인지·조사·봉쇄 중이며 정상 운영 중이라 밝혔고 유출 여부는 미답변.]]></description>
+</item>
+<item>
+<title>🇰🇷 🎓 영어교육 플랫폼 리드앤톡 해킹…회원 정보 노출 우려</title>
+<link>https://www.dailysecu.com/news/articleView.html?idxno=210416</link>
+<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210416</guid>
+<pubDate>Tue, 22 Dec 2026 08:57:18 +0900</pubDate>
+<category>데일리시큐</category>
+<description><![CDATA[11월 25일 외부 불법 접근으로 아이디·이름·이메일·휴대전화·암호화 비밀번호 등 6개 항목 노출 가능성. 규모·반출 여부 미공개, 24일까지 비번 변경 요구.]]></description>
+</item>
 <item>
 <title>🇩🇪 🏥 독일 영양·식단 앱 Yazio 해킹…2,650만 명 개인·건강정보 유출</title>
 <link>https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/</link>
@@ -85,22 +101,6 @@
 <pubDate>Tue, 22 Dec 2026 04:10:27 +0900</pubDate>
 <category>글로벌E</category>
 <description><![CDATA[전자조달시스템에 이어 휴직·파견자 인사서비스 해킹 상세 공개. 사번·이름·소속·직위·사내연락처·이메일 등 6종 유출, 주민번호·계좌 미포함.]]></description>
-</item>
-<item>
-<title>🇰🇷 🏛️ 이민정책연구원, 더존비즈온 구형 그룹웨어 해킹으로 정보 유출 가능성</title>
-<link>https://www.globale.co.kr/news/articleView.html?idxno=42403</link>
-<guid isPermaLink="false">https://www.globale.co.kr/news/articleView.html?idxno=42403</guid>
-<pubDate>Tue, 22 Dec 2026 04:10:26 +0900</pubDate>
-<category>글로벌E</category>
-<description><![CDATA[6월 Bizbox Alpha 공격 정황을 12월 21일 통지받아 공개. 퇴직자 등 로그인ID·이름·연락처·암호화 비번 등 11개 항목 유출 가능.]]></description>
-</item>
-<item>
-<title>🇰🇷 💻 메가존 호스팅케이알 해킹…고객 이름·이메일·도메인 정보 유출</title>
-<link>https://www.dailysecu.com/news/articleView.html?idxno=210411</link>
-<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210411</guid>
-<pubDate>Tue, 22 Dec 2026 04:10:25 +0900</pubDate>
-<category>데일리시큐</category>
-<description><![CDATA[12월 17일 불법 접근으로 도메인 소유자·관리자 변경 신청 고객의 이름·이메일·도메인명 유출. 전화·계좌·비번 미포함, 긴급 패치 및 개별 통지.]]></description>
 </item>
 </channel>
 </rss>
