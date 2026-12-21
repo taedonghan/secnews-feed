@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Mon, 21 Dec 2026 07:24:23 +0900</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 09:39:25 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇨🇭 🛒 롤렉스 내부 시스템 해킹…일부 고객 개인정보 유출</title>
+<link>https://origotech.dev/ko/articles/rolex-contact-data-breach/</link>
+<guid isPermaLink="false">https://origotech.dev/ko/articles/rolex-contact-data-breach/</guid>
+<pubDate>Mon, 21 Dec 2026 09:39:25 +0900</pubDate>
+<category>Blick / OrigoTech</category>
+<description><![CDATA[12월 초 내부 시스템 무단 접근으로 일부 고객 이름·이메일·전화번호가 유출돼 통지했다. 비밀번호·결제정보는 제외됐으며 스위스 당국에 신고했다.]]></description>
+</item>
 <item>
 <title>🇪🇺 🚆 유로스타 공급사 해킹…승객 여행정보 유출 가능성</title>
 <link>https://www.news1.kr/world/europe/6393025</link>
@@ -93,14 +101,6 @@
 <pubDate>Sun, 20 Dec 2026 19:54:24 +0900</pubDate>
 <category>제민일보</category>
 <description><![CDATA[비핵심 온라인 서비스 사고(20일 발표)로 일부 전자 신청 양식과 포털을 중단했다. 공격 방식·유출 여부·핵심 시스템 영향은 조사 중이다.]]></description>
-</item>
-<item>
-<title>🇦🇹 🏨 Rhysida, 오스트리아 ‘Hotel Central’ 유출 주장(미확인)</title>
-<link>https://www.ransomware.live/id/SG90ZWwgQ2VudHJhbCBHbWJIQHJoeXNpZGE</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/SG90ZWwgQ2VudHJhbCBHbWJIQHJoeXNpZGE</guid>
-<pubDate>Sun, 20 Dec 2026 19:24:24 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[투숙객 19,504건·2011년 이후 신용카드 번호·가족/직원 여권·약 60개 서비스 비밀번호 탈취를 주장했다. 공개 예고 시한은 27일(UTC)이다.]]></description>
 </item>
 </channel>
 </rss>
