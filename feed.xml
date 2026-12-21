@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Mon, 21 Dec 2026 12:09:20 +0900</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 13:09:16 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🌐 💻 Keycloak 치명적 취약점(CVSS 9.6), 계정 탈취 악용 의심</title>
+<link>https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/</link>
+<guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/</guid>
+<pubDate>Mon, 21 Dec 2026 13:09:16 +0900</pubDate>
+<category>BleepingComputer</category>
+<description><![CDATA[외부 IdP 인증 우회 결함(CVE-2026-127227) PoC 공개 및 실제 침해 의심 조사 중. 관리자 계정 탈취 가능, 26.8.3 패치 권고.]]></description>
+</item>
 <item>
 <title>🇰🇷 🏢 디엘티파트너스 ‘비트윈’ 개인정보 유출…저장소 무단 접근</title>
 <link>https://between.us/notice/</link>
@@ -93,14 +101,6 @@
 <pubDate>Sun, 20 Dec 2026 22:54:35 +0900</pubDate>
 <category>Ransomware.live (Barracuda)</category>
 <description><![CDATA[캐나다 앨버타주 지자체 파일 서버에서 예산·주민·행정직원 자료를 탈취해 협상 결렬로 공개한다고 주장. 실제 피해는 미확인.]]></description>
-</item>
-<item>
-<title>🇰🇷 🏛️ 산업인력공단 NCS 해킹…8만839명 개인정보 유출</title>
-<link>https://www.yna.co.kr/view/AKR20261220054800530</link>
-<guid isPermaLink="false">https://www.yna.co.kr/view/AKR20261220054800530</guid>
-<pubDate>Sun, 20 Dec 2026 21:24:35 +0900</pubDate>
-<category>연합뉴스</category>
-<description><![CDATA[18일 비정상 접근 공격으로 NCS·직무능력은행 고객 8만839명의 이름·주소·전화번호·생년월일 등이 유출됐다. 주민번호·민감정보는 제외됐으며 개별 통지를 마쳤다.]]></description>
 </item>
 </channel>
 </rss>
