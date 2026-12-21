@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Mon, 21 Dec 2026 09:39:25 +0900</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 12:09:20 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🏢 디엘티파트너스 ‘비트윈’ 개인정보 유출…저장소 무단 접근</title>
+<link>https://between.us/notice/</link>
+<guid isPermaLink="false">https://between.us/notice/</guid>
+<pubDate>Mon, 21 Dec 2026 12:09:20 +0900</pubDate>
+<category>Between 공식 공지</category>
+<description><![CDATA[12월 15일 외부 공격으로 커플 앱 ‘비트윈’ 저장소 무단 접근. 일부 이용자 이메일·접속기록·계정/구매현황 유출(피해 규모 미공개). 16일 KISA 신고.]]></description>
+</item>
 <item>
 <title>🇨🇭 🛒 롤렉스 내부 시스템 해킹…일부 고객 개인정보 유출</title>
 <link>https://origotech.dev/ko/articles/rolex-contact-data-breach/</link>
@@ -93,14 +101,6 @@
 <pubDate>Sun, 20 Dec 2026 21:24:35 +0900</pubDate>
 <category>연합뉴스</category>
 <description><![CDATA[18일 비정상 접근 공격으로 NCS·직무능력은행 고객 8만839명의 이름·주소·전화번호·생년월일 등이 유출됐다. 주민번호·민감정보는 제외됐으며 개별 통지를 마쳤다.]]></description>
-</item>
-<item>
-<title>🇦🇺 🏛️ 호주 연방 내무부 해킹 피해…일부 포털 일시 중단</title>
-<link>https://www.jemin.com/news/articleView.html?idxno=853687</link>
-<guid isPermaLink="false">https://www.jemin.com/news/articleView.html?idxno=853687</guid>
-<pubDate>Sun, 20 Dec 2026 19:54:24 +0900</pubDate>
-<category>제민일보</category>
-<description><![CDATA[비핵심 온라인 서비스 사고(20일 발표)로 일부 전자 신청 양식과 포털을 중단했다. 공격 방식·유출 여부·핵심 시스템 영향은 조사 중이다.]]></description>
 </item>
 </channel>
 </rss>
