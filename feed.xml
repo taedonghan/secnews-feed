@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Mon, 21 Dec 2026 14:54:28 +0900</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 15:24:59 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇯🇵 🏢 日 라인야후 ‘라인스키마니’ 6만4천건 유출 우려…종료된 위탁사 해킹</title>
+<link>https://www.ddaily.co.kr/page/view/2026122114415296670</link>
+<guid isPermaLink="false">https://www.ddaily.co.kr/page/view/2026122114415296670</guid>
+<pubDate>Mon, 21 Dec 2026 15:24:59 +0900</pubDate>
+<category>디지털데일리</category>
+<description><![CDATA[플레이드 ‘카르테’ 해킹으로 계약 종료 후 잔존한 구직자·구인처 6만4,191건(식별값·지역 등) 노출 가능. 이름·연락처·카드는 제외.]]></description>
+</item>
 <item>
 <title>🇰🇷 🎓 [단독] 교보문고 스콜라 해킹 확산…피해 42곳→211곳(5배↑)</title>
 <link>https://www.nbntv.co.kr/news/articleView.html?idxno=4029445</link>
@@ -93,14 +101,6 @@
 <pubDate>Mon, 21 Dec 2026 07:09:27 +0900</pubDate>
 <category>Ransomware.live (Rhysida)</category>
 <description><![CDATA[라스베이거스 Somerset Academy 7개 캠퍼스 파일 117만개(1,906GB)·학생 기록·급여·메일 등 탈취 주장.]]></description>
-</item>
-<item>
-<title>🇫🇷 🚗 Alduin, 佛 차량검사소 67만건 유출 주장(미확인)</title>
-<link>https://www.ransomware.live/id/QXV0byBDb250csO0bGUgU2F2b3lhcmRAQWxkdWlu</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/QXV0byBDb250csO0bGUgU2F2b3lhcmRAQWxkdWlu</guid>
-<pubDate>Mon, 21 Dec 2026 04:09:59 +0900</pubDate>
-<category>Ransomware.live (Alduin)</category>
-<description><![CDATA[Auto Contrôle Savoyard 고객 이름·연락처·번호판·VIN·예약 등 67만건(약 398MB) 탈취 주장. 실제 피해 미확인.]]></description>
 </item>
 </channel>
 </rss>
