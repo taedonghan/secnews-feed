@@ -4,8 +4,56 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Mon, 21 Dec 2026 23:09:47 +0900</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 04:10:25 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🌐 💻 해커 조직 N0n, 아마존 관련 데이터 1억237만 건 탈취 주장(미확인)</title>
+<link>https://www.dailysecu.com/news/articleView.html?idxno=210413</link>
+<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210413</guid>
+<pubDate>Tue, 22 Dec 2026 04:10:30 +0900</pubDate>
+<category>데일리시큐</category>
+<description><![CDATA[2019~2022년 스트리밍·쇼핑·뮤직 등 1억 건 이상 탈취 주장하며 22일 17:46(KST) 공개 예고. 아마존 “침해 증거 없어”.]]></description>
+</item>
+<item>
+<title>🇺🇸 🍎 Safepay 랜섬웨어, 애플(apple.com) 등재(미확인)</title>
+<link>https://www.ransomware.live/id/YXBwbGUuY29tQHNhZmVwYXk</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/YXBwbGUuY29tQHNhZmVwYXk</guid>
+<pubDate>Tue, 22 Dec 2026 04:10:29 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[태블릿·폰·워치·네트워크·클라우드/HPC 자료 탈취 주장. 2027-01-13 21:00 UTC 공개 예고. 실제 침해 여부 미확인.]]></description>
+</item>
+<item>
+<title>🇺🇸 🪙 코인베이스, 외부 인증업체 AU10TIX 해킹으로 고객 KYC 정보 유출</title>
+<link>https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/</link>
+<guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/</guid>
+<pubDate>Tue, 22 Dec 2026 04:10:28 +0900</pubDate>
+<category>BleepingComputer</category>
+<description><![CDATA[AU10TIX 취약점 악용으로 텍사스만 1만7,382명 이름·생년월일·신분증 번호·사진 링크 노출. 코인베이스 시스템 침해는 없으며 계약 종료.]]></description>
+</item>
+<item>
+<title>🇰🇷 💧 [후속] 한국수자원공사, 인사통합시스템 해킹으로 임직원 8,429건 유출</title>
+<link>https://www.globale.co.kr/news/articleView.html?idxno=42402</link>
+<guid isPermaLink="false">https://www.globale.co.kr/news/articleView.html?idxno=42402</guid>
+<pubDate>Tue, 22 Dec 2026 04:10:27 +0900</pubDate>
+<category>글로벌E</category>
+<description><![CDATA[전자조달시스템에 이어 휴직·파견자 인사서비스 해킹 상세 공개. 사번·이름·소속·직위·사내연락처·이메일 등 6종 유출, 주민번호·계좌 미포함.]]></description>
+</item>
+<item>
+<title>🇰🇷 🏛️ 이민정책연구원, 더존비즈온 구형 그룹웨어 해킹으로 정보 유출 가능성</title>
+<link>https://www.globale.co.kr/news/articleView.html?idxno=42403</link>
+<guid isPermaLink="false">https://www.globale.co.kr/news/articleView.html?idxno=42403</guid>
+<pubDate>Tue, 22 Dec 2026 04:10:26 +0900</pubDate>
+<category>글로벌E</category>
+<description><![CDATA[6월 Bizbox Alpha 공격 정황을 12월 21일 통지받아 공개. 퇴직자 등 로그인ID·이름·연락처·암호화 비번 등 11개 항목 유출 가능.]]></description>
+</item>
+<item>
+<title>🇰🇷 💻 메가존 호스팅케이알 해킹…고객 이름·이메일·도메인 정보 유출</title>
+<link>https://www.dailysecu.com/news/articleView.html?idxno=210411</link>
+<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210411</guid>
+<pubDate>Tue, 22 Dec 2026 04:10:25 +0900</pubDate>
+<category>데일리시큐</category>
+<description><![CDATA[12월 17일 불법 접근으로 도메인 소유자·관리자 변경 신청 고객의 이름·이메일·도메인명 유출. 전화·계좌·비번 미포함, 긴급 패치 및 개별 통지.]]></description>
+</item>
 <item>
 <title>🇰🇷 🛍️ H&amp;M 코리아, 외부 반품 업체 해킹으로 고객 개인정보 유출</title>
 <link>https://www.globale.co.kr/news/articleView.html?idxno=42400</link>
@@ -53,54 +101,6 @@
 <pubDate>Mon, 21 Dec 2026 21:24:52 +0900</pubDate>
 <category>내외경제TV</category>
 <description><![CDATA[관리자·키오스크 침입으로 임직원 이메일·이름·사원증(RFID)·주문결제 정보 유출. KISA·개인정보위 신고 및 차단 완료.]]></description>
-</item>
-<item>
-<title>🇰🇷 💻 [단독] 업스테이지 해킹…고객 이메일·카드 일부 정보 유출</title>
-<link>https://news.mtn.co.kr/article/2026122118533632423</link>
-<guid isPermaLink="false">https://news.mtn.co.kr/article/2026122118533632423</guid>
-<pubDate>Mon, 21 Dec 2026 19:09:26 +0900</pubDate>
-<category>MTN 머니투데이방송</category>
-<description><![CDATA[사내 운영용 사이트 침입으로 이메일·결제내역·카드번호 끝 4자리·유효기간 등 유출. KISA·개인정보위 신고 및 접근 차단 완료.]]></description>
-</item>
-<item>
-<title>🇺🇸 🏢 Rhysida, 美 러닝크릭 카지노 1.2TB 유출 주장(미확인)</title>
-<link>https://www.ransomware.live/id/UnVubmluZyBDcmVlayBDYXNpbm9Acmh5c2lkYQ</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/UnVubmluZyBDcmVlayBDYXNpbm9Acmh5c2lkYQ</guid>
-<pubDate>Mon, 21 Dec 2026 18:54:28 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[신분증 스캔본 3만3천건·SSN 포함 세무양식 7천건·고객기록 2만5천건 등 24만9천개 파일 탈취 주장. 26일 공개 예고.]]></description>
-</item>
-<item>
-<title>🇰🇷 🏢 [후속] 크릭앤리버엔터테인먼트, 비암호화 비밀번호·주민번호까지 유출</title>
-<link>https://www.itdaily.kr/news/articleView.html?idxno=243838</link>
-<guid isPermaLink="false">https://www.itdaily.kr/news/articleView.html?idxno=243838</guid>
-<pubDate>Mon, 21 Dec 2026 18:09:50 +0900</pubDate>
-<category>아이티데일리</category>
-<description><![CDATA[기존 발표보다 피해 확대. 평문 비밀번호·주민번호, 이력서·과거 급여·계좌번호 일부 포함(피해 인원 미공개).]]></description>
-</item>
-<item>
-<title>🇳🇱 🏭 Spacebears, 글로벌 해양기업 ‘Royal Boskalis’ 등재(미확인)</title>
-<link>https://www.ransomware.live/id/Um95YWwgQm9za2FsaXMgQi5WLiAoT3JpZ2luOiBTREogRGVzaWduIEVuZ2luZWVyaW5nIExpbWl0ZWQpQHNwYWNlYmVhcnM</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/Um95YWwgQm9za2FsaXMgQi5WLiAoT3JpZ2luOiBTREogRGVzaWduIEVuZ2luZWVyaW5nIExpbWl0ZWQpQHNwYWNlYmVhcnM</guid>
-<pubDate>Mon, 21 Dec 2026 17:54:37 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[설계 협력사(SDJ) 침해로 문서·프로젝트 탈취 주장. 12월 27일 공개·판매 예고(규모 미확인).]]></description>
-</item>
-<item>
-<title>🇰🇷 🏢 크릭앤리버엔터테인먼트 해킹…구인구직 개인정보 유출</title>
-<link>http://www.newskr.kr/news/articleView.html?idxno=109109</link>
-<guid isPermaLink="false">http://www.newskr.kr/news/articleView.html?idxno=109109</guid>
-<pubDate>Mon, 21 Dec 2026 17:39:46 +0900</pubDate>
-<category>센트럴경제</category>
-<description><![CDATA[지난 10일 해외 IP 불법 접근으로 구인구직 통화 이력 관련 이름·휴대전화·출생연도 유출. 20일 인지 후 DB 중단·신고.]]></description>
-</item>
-<item>
-<title>🇯🇵 🏦 日 미쓰이스미토모은행 앱 부정 송금…구형 iOS 취약점 악용 추정</title>
-<link>https://www.yna.co.kr/view/AKR20261221132300073</link>
-<guid isPermaLink="false">https://www.yna.co.kr/view/AKR20261221132300073</guid>
-<pubDate>Mon, 21 Dec 2026 16:39:29 +0900</pubDate>
-<category>연합뉴스</category>
-<description><![CDATA[iOS 16 아이폰 등 구형 OS서 수백만엔 무단 송금 확인. 은행은 23일부터 iOS 18 미만 차단 및 업데이트 권고.]]></description>
 </item>
 </channel>
 </rss>
