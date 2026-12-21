@@ -4,8 +4,24 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Tue, 22 Dec 2026 06:39:42 +0900</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 07:10:49 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇵🇰 🏭 Spacebears, 파키스탄 자동차부품사 Ravi Autos 약 500GB 주장(미확인)</title>
+<link>https://www.ransomware.live/id/UmF2aSBBdXRvcyBTdW5kYXIgKFB2dCkgTHRkQHNwYWNlYmVhcnM</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/UmF2aSBBdXRvcyBTdW5kYXIgKFB2dCkgTHRkQHNwYWNlYmVhcnM</guid>
+<pubDate>Tue, 22 Dec 2026 07:10:50 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[토요타·야마하 1차 협력사 Ravi Autos Sundar 파일 서버 약 500GB 탈취 주장. 실제 침해 여부 미확인.]]></description>
+</item>
+<item>
+<title>🇪🇨 🏥 Spacebears, 에콰도르 최대 임상검사기관 INTERLAB 등재(미확인)</title>
+<link>https://www.ransomware.live/id/SU5URVJMQUIgUy5BLkBzcGFjZWJlYXJz</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/SU5URVJMQUIgUy5BLkBzcGFjZWJlYXJz</guid>
+<pubDate>Tue, 22 Dec 2026 07:10:49 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[10년치 환자 200만 명 이상의 SQL DB(검사결과·청구서·개인정보) 탈취 주장. 실제 침해 여부 미확인.]]></description>
+</item>
 <item>
 <title>🇺🇸 🏭 Global Secret Group, 美 제조기업 Tennsco 518GB 유출 주장(미확인)</title>
 <link>https://www.ransomware.live/id/VGVubnNjbyBMTENAR2xvYmFsIFNlY3JldCBHcm91cA</link>
@@ -85,22 +101,6 @@
 <pubDate>Mon, 21 Dec 2026 23:09:47 +0900</pubDate>
 <category>글로벌E</category>
 <description><![CDATA[12월 7일 외부 반품 시스템 해킹으로 이름·이메일·전화번호·주소·주문/반품 정보 유출. 주민번호·결제정보·비밀번호는 미포함, 관계기관 신고.]]></description>
-</item>
-<item>
-<title>🌐 🤖 skills.sh에 가짜 AI 에이전트 스킬 5천여 개 유포…윈도우 정보탈취</title>
-<link>https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html</link>
-<guid isPermaLink="false">https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html</guid>
-<pubDate>Mon, 21 Dec 2026 22:24:30 +0900</pubDate>
-<category>The Hacker News</category>
-<description><![CDATA[JFrog, 가짜 설치 수로 skills.sh 인기 순위를 장악한 악성 스킬 5,000개+(surge.sh·GitHub) 발견. 브라우저·지갑·스팀/로블록스 세션 탈취.]]></description>
-</item>
-<item>
-<title>🇨🇭 🏢 [후속] 네슬레 해킹, 100만 계정 유출 HIBP 확인</title>
-<link>https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/</link>
-<guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/</guid>
-<pubDate>Mon, 21 Dec 2026 22:09:30 +0900</pubDate>
-<category>BleepingComputer</category>
-<description><![CDATA[The Cabal이 공개한 MS Entra ID 디렉터리에서 고유 이메일 100만개+·이름·직책·전화번호·소속 유출을 HIBP가 확인·등재(12월 20일).]]></description>
 </item>
 </channel>
 </rss>
