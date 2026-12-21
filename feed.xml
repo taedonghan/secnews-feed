@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Mon, 21 Dec 2026 16:09:32 +0900</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 16:39:29 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇯🇵 🏦 日 미쓰이스미토모은행 앱 부정 송금…구형 iOS 취약점 악용 추정</title>
+<link>https://www.yna.co.kr/view/AKR20261221132300073</link>
+<guid isPermaLink="false">https://www.yna.co.kr/view/AKR20261221132300073</guid>
+<pubDate>Mon, 21 Dec 2026 16:39:29 +0900</pubDate>
+<category>연합뉴스</category>
+<description><![CDATA[iOS 16 아이폰 등 구형 OS서 수백만엔 무단 송금 확인. 은행은 23일부터 iOS 18 미만 차단 및 업데이트 권고.]]></description>
+</item>
 <item>
 <title>🇰🇷 🏛️ 전북도 ‘공공기관 9곳 이용’ 업무시스템 해킹…개인정보 유출 가능성</title>
 <link>https://www.yna.co.kr/view/AKR20261221125400055</link>
@@ -93,14 +101,6 @@
 <pubDate>Mon, 21 Dec 2026 09:39:25 +0900</pubDate>
 <category>Blick / OrigoTech</category>
 <description><![CDATA[12월 초 내부 시스템 무단 접근으로 일부 고객 이름·이메일·전화번호가 유출돼 통지했다. 비밀번호·결제정보는 제외됐으며 스위스 당국에 신고했다.]]></description>
-</item>
-<item>
-<title>🇪🇺 🚆 유로스타 공급사 해킹…승객 여행정보 유출 가능성</title>
-<link>https://www.news1.kr/world/europe/6393025</link>
-<guid isPermaLink="false">https://www.news1.kr/world/europe/6393025</guid>
-<pubDate>Mon, 21 Dec 2026 07:24:23 +0900</pubDate>
-<category>뉴스1 / AFP</category>
-<description><![CDATA[17일 공급사 IT 앱 침해로 이름·연락처·생년월일·예약번호·좌석 등 노출 우려. 결제·여권·비번은 무사.]]></description>
 </item>
 </channel>
 </rss>
