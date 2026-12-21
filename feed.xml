@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Mon, 21 Dec 2026 15:24:59 +0900</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 16:09:32 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🏛️ 전북도 ‘공공기관 9곳 이용’ 업무시스템 해킹…개인정보 유출 가능성</title>
+<link>https://www.yna.co.kr/view/AKR20261221125400055</link>
+<guid isPermaLink="false">https://www.yna.co.kr/view/AKR20261221125400055</guid>
+<pubDate>Mon, 21 Dec 2026 16:09:32 +0900</pubDate>
+<category>연합뉴스</category>
+<description><![CDATA[18일 카카오 클라우드 기반 서버(9개 기관·500여명) 비인가 접근·DB 조회. 도는 분리·차단 후 조사 중(유출 미확인).]]></description>
+</item>
 <item>
 <title>🇯🇵 🏢 日 라인야후 ‘라인스키마니’ 6만4천건 유출 우려…종료된 위탁사 해킹</title>
 <link>https://www.ddaily.co.kr/page/view/2026122114415296670</link>
@@ -93,14 +101,6 @@
 <pubDate>Mon, 21 Dec 2026 07:24:23 +0900</pubDate>
 <category>뉴스1 / AFP</category>
 <description><![CDATA[17일 공급사 IT 앱 침해로 이름·연락처·생년월일·예약번호·좌석 등 노출 우려. 결제·여권·비번은 무사.]]></description>
-</item>
-<item>
-<title>🇺🇸 🎓 Rhysida, 美 차터스쿨 1.9TB 유출 주장(미확인)</title>
-<link>https://www.ransomware.live/id/U29tZXJzZXQgQWNhZGVteSBvZiBMYXMgVmVnYXMsIExhcyBWZWdhcywgTmV2YWRhQHJoeXNpZGE</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/U29tZXJzZXQgQWNhZGVteSBvZiBMYXMgVmVnYXMsIExhcyBWZWdhcywgTmV2YWRhQHJoeXNpZGE</guid>
-<pubDate>Mon, 21 Dec 2026 07:09:27 +0900</pubDate>
-<category>Ransomware.live (Rhysida)</category>
-<description><![CDATA[라스베이거스 Somerset Academy 7개 캠퍼스 파일 117만개(1,906GB)·학생 기록·급여·메일 등 탈취 주장.]]></description>
 </item>
 </channel>
 </rss>
