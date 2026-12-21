@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Mon, 21 Dec 2026 21:39:38 +0900</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 22:09:30 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇨🇭 🏢 [후속] 네슬레 해킹, 100만 계정 유출 HIBP 확인</title>
+<link>https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/</link>
+<guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/</guid>
+<pubDate>Mon, 21 Dec 2026 22:09:30 +0900</pubDate>
+<category>BleepingComputer</category>
+<description><![CDATA[The Cabal이 공개한 MS Entra ID 디렉터리에서 고유 이메일 100만개+·이름·직책·전화번호·소속 유출을 HIBP가 확인·등재(12월 20일).]]></description>
+</item>
 <item>
 <title>🇪🇸 🏛️ [후속] Eclipse, 스페인 국제개발협력청(AECID) 등재(미확인)</title>
 <link>https://www.ransomware.live/id/U3BhbmlzY2hlIEFnZW50dXIgZsO8ciBpbnRlcm5hdGlvbmFsZSBFbnR3aWNrbHVuZ0BFY2xpcHNl</link>
@@ -93,14 +101,6 @@
 <pubDate>Mon, 21 Dec 2026 15:24:59 +0900</pubDate>
 <category>디지털데일리</category>
 <description><![CDATA[플레이드 ‘카르테’ 해킹으로 계약 종료 후 잔존한 구직자·구인처 6만4,191건(식별값·지역 등) 노출 가능. 이름·연락처·카드는 제외.]]></description>
-</item>
-<item>
-<title>🇰🇷 🎓 [단독] 교보문고 스콜라 해킹 확산…피해 42곳→211곳(5배↑)</title>
-<link>https://www.nbntv.co.kr/news/articleView.html?idxno=4029445</link>
-<guid isPermaLink="false">https://www.nbntv.co.kr/news/articleView.html?idxno=4029445</guid>
-<pubDate>Mon, 21 Dec 2026 14:54:28 +0900</pubDate>
-<category>내외경제TV</category>
-<description><![CDATA[학회·저널 홈페이지 공통 유출 안내 팝업이 최소 211곳(고유 209개 기관)에서 확인돼 19일 1차 42곳 대비 5배 늘었다. 추가 검증 중.]]></description>
 </item>
 </channel>
 </rss>
