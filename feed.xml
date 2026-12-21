@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Mon, 21 Dec 2026 18:09:50 +0900</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 18:54:28 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇺🇸 🏢 Rhysida, 美 러닝크릭 카지노 1.2TB 유출 주장(미확인)</title>
+<link>https://www.ransomware.live/id/UnVubmluZyBDcmVlayBDYXNpbm9Acmh5c2lkYQ</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/UnVubmluZyBDcmVlayBDYXNpbm9Acmh5c2lkYQ</guid>
+<pubDate>Mon, 21 Dec 2026 18:54:28 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[신분증 스캔본 3만3천건·SSN 포함 세무양식 7천건·고객기록 2만5천건 등 24만9천개 파일 탈취 주장. 26일 공개 예고.]]></description>
+</item>
 <item>
 <title>🇰🇷 🏢 [후속] 크릭앤리버엔터테인먼트, 비암호화 비밀번호·주민번호까지 유출</title>
 <link>https://www.itdaily.kr/news/articleView.html?idxno=243838</link>
@@ -93,14 +101,6 @@
 <pubDate>Mon, 21 Dec 2026 13:39:39 +0900</pubDate>
 <category>보안뉴스</category>
 <description><![CDATA[17~18일 로그인 우회로 이름·ID·연락처·이메일 등 6개 항목 유출(결제정보 제외, 규모 미공개). KISA·개인정보위 신고 완료.]]></description>
-</item>
-<item>
-<title>🇰🇷 🎓 [단독] 턴잇인 해킹…고려대 981명 유출, 서울대·연세대도 문의</title>
-<link>https://www.edaily.co.kr/News/Read?newsId=02361606645680816&amp;mediaCodeNo=257</link>
-<guid isPermaLink="false">https://www.edaily.co.kr/News/Read?newsId=02361606645680816&amp;mediaCodeNo=257</guid>
-<pubDate>Mon, 21 Dec 2026 13:24:33 +0900</pubDate>
-<category>이데일리</category>
-<description><![CDATA[글로벌 논문 표절 검사기 턴잇인 해킹으로 고려대 학생 981명의 이름·이메일·일부 문서 제목 유출(논문 원문 제외). 서울대·연세대도 피해 여부 확인 중.]]></description>
 </item>
 </channel>
 </rss>
