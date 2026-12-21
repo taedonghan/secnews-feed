@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Mon, 21 Dec 2026 16:39:29 +0900</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 17:39:46 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🏢 크릭앤리버엔터테인먼트 해킹…구인구직 개인정보 유출</title>
+<link>http://www.newskr.kr/news/articleView.html?idxno=109109</link>
+<guid isPermaLink="false">http://www.newskr.kr/news/articleView.html?idxno=109109</guid>
+<pubDate>Mon, 21 Dec 2026 17:39:46 +0900</pubDate>
+<category>센트럴경제</category>
+<description><![CDATA[지난 10일 해외 IP 불법 접근으로 구인구직 통화 이력 관련 이름·휴대전화·출생연도 유출. 20일 인지 후 DB 중단·신고.]]></description>
+</item>
 <item>
 <title>🇯🇵 🏦 日 미쓰이스미토모은행 앱 부정 송금…구형 iOS 취약점 악용 추정</title>
 <link>https://www.yna.co.kr/view/AKR20261221132300073</link>
@@ -93,14 +101,6 @@
 <pubDate>Mon, 21 Dec 2026 12:09:20 +0900</pubDate>
 <category>Between 공식 공지</category>
 <description><![CDATA[12월 15일 외부 공격으로 커플 앱 ‘비트윈’ 저장소 무단 접근. 일부 이용자 이메일·접속기록·계정/구매현황 유출(피해 규모 미공개). 16일 KISA 신고.]]></description>
-</item>
-<item>
-<title>🇨🇭 🛒 롤렉스 내부 시스템 해킹…일부 고객 개인정보 유출</title>
-<link>https://origotech.dev/ko/articles/rolex-contact-data-breach/</link>
-<guid isPermaLink="false">https://origotech.dev/ko/articles/rolex-contact-data-breach/</guid>
-<pubDate>Mon, 21 Dec 2026 09:39:25 +0900</pubDate>
-<category>Blick / OrigoTech</category>
-<description><![CDATA[12월 초 내부 시스템 무단 접근으로 일부 고객 이름·이메일·전화번호가 유출돼 통지했다. 비밀번호·결제정보는 제외됐으며 스위스 당국에 신고했다.]]></description>
 </item>
 </channel>
 </rss>
