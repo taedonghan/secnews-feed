@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Tue, 22 Dec 2026 05:40:46 +0900</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 06:39:42 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇺🇸 🏭 Global Secret Group, 美 제조기업 Tennsco 518GB 유출 주장(미확인)</title>
+<link>https://www.ransomware.live/id/VGVubnNjbyBMTENAR2xvYmFsIFNlY3JldCBHcm91cA</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/VGVubnNjbyBMTENAR2xvYmFsIFNlY3JldCBHcm91cA</guid>
+<pubDate>Tue, 22 Dec 2026 06:39:42 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[매출 2.4억 달러 규모 철강·가구 제조사 Tennsco에서 파일 55만2천여 개(518GB) 탈취 주장. 실제 침해 여부 미확인.]]></description>
+</item>
 <item>
 <title>🇳🇿 🚢 뉴질랜드 Trade Window 해킹…사용자 2,443건·증명서 8,200건 노출</title>
 <link>https://www.channelnewsasia.com/business/new-zealands-trade-window-says-cyber-incident-exposed-2443-user-records-6730611</link>
@@ -93,14 +101,6 @@
 <pubDate>Mon, 21 Dec 2026 22:09:30 +0900</pubDate>
 <category>BleepingComputer</category>
 <description><![CDATA[The Cabal이 공개한 MS Entra ID 디렉터리에서 고유 이메일 100만개+·이름·직책·전화번호·소속 유출을 HIBP가 확인·등재(12월 20일).]]></description>
-</item>
-<item>
-<title>🇪🇸 🏛️ [후속] Eclipse, 스페인 국제개발협력청(AECID) 등재(미확인)</title>
-<link>https://www.ransomware.live/id/U3BhbmlzY2hlIEFnZW50dXIgZsO8ciBpbnRlcm5hdGlvbmFsZSBFbnR3aWNrbHVuZ0BFY2xpcHNl</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/U3BhbmlzY2hlIEFnZW50dXIgZsO8ciBpbnRlcm5hdGlvbmFsZSBFbnR3aWNrbHVuZ0BFY2xpcHNl</guid>
-<pubDate>Mon, 21 Dec 2026 21:39:38 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[앞서 Hyflock이 지목한 AECID 엘살바도르 사무소(1.38TB 백업·64계정)를 Eclipse도 별도 등재. 12월 30일 공개 예고(미확인).]]></description>
 </item>
 </channel>
 </rss>
