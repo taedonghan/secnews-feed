@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Mon, 21 Dec 2026 18:54:28 +0900</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 19:09:26 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 💻 [단독] 업스테이지 해킹…고객 이메일·카드 일부 정보 유출</title>
+<link>https://news.mtn.co.kr/article/2026122118533632423</link>
+<guid isPermaLink="false">https://news.mtn.co.kr/article/2026122118533632423</guid>
+<pubDate>Mon, 21 Dec 2026 19:09:26 +0900</pubDate>
+<category>MTN 머니투데이방송</category>
+<description><![CDATA[사내 운영용 사이트 침입으로 이메일·결제내역·카드번호 끝 4자리·유효기간 등 유출. KISA·개인정보위 신고 및 접근 차단 완료.]]></description>
+</item>
 <item>
 <title>🇺🇸 🏢 Rhysida, 美 러닝크릭 카지노 1.2TB 유출 주장(미확인)</title>
 <link>https://www.ransomware.live/id/UnVubmluZyBDcmVlayBDYXNpbm9Acmh5c2lkYQ</link>
@@ -93,14 +101,6 @@
 <pubDate>Mon, 21 Dec 2026 13:39:40 +0900</pubDate>
 <category>연합뉴스</category>
 <description><![CDATA[18일 밤 모바일 홈페이지 해킹으로 ID·계좌번호·연락처·주소 등 11개 항목 유출(실명번호·계좌비번 암호화). IP 차단·점검 중.]]></description>
-</item>
-<item>
-<title>🇰🇷 🛒 [단독] 여행 플랫폼 ‘투어비스’, 취약점 악용 공격으로 고객 정보 유출</title>
-<link>https://www.boannews.com/news/articleView.html?idxno=148132</link>
-<guid isPermaLink="false">https://www.boannews.com/news/articleView.html?idxno=148132</guid>
-<pubDate>Mon, 21 Dec 2026 13:39:39 +0900</pubDate>
-<category>보안뉴스</category>
-<description><![CDATA[17~18일 로그인 우회로 이름·ID·연락처·이메일 등 6개 항목 유출(결제정보 제외, 규모 미공개). KISA·개인정보위 신고 완료.]]></description>
 </item>
 </channel>
 </rss>
