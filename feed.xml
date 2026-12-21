@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Mon, 21 Dec 2026 13:09:16 +0900</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 13:24:33 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🎓 [단독] 턴잇인 해킹…고려대 981명 유출, 서울대·연세대도 문의</title>
+<link>https://www.edaily.co.kr/News/Read?newsId=02361606645680816&amp;mediaCodeNo=257</link>
+<guid isPermaLink="false">https://www.edaily.co.kr/News/Read?newsId=02361606645680816&amp;mediaCodeNo=257</guid>
+<pubDate>Mon, 21 Dec 2026 13:24:33 +0900</pubDate>
+<category>이데일리</category>
+<description><![CDATA[글로벌 논문 표절 검사기 턴잇인 해킹으로 고려대 학생 981명의 이름·이메일·일부 문서 제목 유출(논문 원문 제외). 서울대·연세대도 피해 여부 확인 중.]]></description>
+</item>
 <item>
 <title>🌐 💻 Keycloak 치명적 취약점(CVSS 9.6), 계정 탈취 악용 의심</title>
 <link>https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/</link>
@@ -93,14 +101,6 @@
 <pubDate>Sun, 20 Dec 2026 22:54:36 +0900</pubDate>
 <category>Ransomware.live (Barracuda)</category>
 <description><![CDATA[미국 공립학교에서 학생·보조금·재무·직원 기록을 탈취해 10만 달러에 판매한다고 주장. 실제 피해는 미확인.]]></description>
-</item>
-<item>
-<title>🇨🇦 🏛️ Barracuda, 캐나다 ‘Rocky View County’ 행정 정보 유출 주장(미확인)</title>
-<link>https://www.ransomware.live/id/Um9ja3kgVmlldyBDb3VudHlAQmFycmFjdWRh</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/Um9ja3kgVmlldyBDb3VudHlAQmFycmFjdWRh</guid>
-<pubDate>Sun, 20 Dec 2026 22:54:35 +0900</pubDate>
-<category>Ransomware.live (Barracuda)</category>
-<description><![CDATA[캐나다 앨버타주 지자체 파일 서버에서 예산·주민·행정직원 자료를 탈취해 협상 결렬로 공개한다고 주장. 실제 피해는 미확인.]]></description>
 </item>
 </channel>
 </rss>
