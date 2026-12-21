@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Mon, 21 Dec 2026 22:09:30 +0900</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 22:24:30 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🌐 🤖 skills.sh에 가짜 AI 에이전트 스킬 5천여 개 유포…윈도우 정보탈취</title>
+<link>https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html</guid>
+<pubDate>Mon, 21 Dec 2026 22:24:30 +0900</pubDate>
+<category>The Hacker News</category>
+<description><![CDATA[JFrog, 가짜 설치 수로 skills.sh 인기 순위를 장악한 악성 스킬 5,000개+(surge.sh·GitHub) 발견. 브라우저·지갑·스팀/로블록스 세션 탈취.]]></description>
+</item>
 <item>
 <title>🇨🇭 🏢 [후속] 네슬레 해킹, 100만 계정 유출 HIBP 확인</title>
 <link>https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/</link>
@@ -93,14 +101,6 @@
 <pubDate>Mon, 21 Dec 2026 16:09:32 +0900</pubDate>
 <category>연합뉴스</category>
 <description><![CDATA[18일 카카오 클라우드 기반 서버(9개 기관·500여명) 비인가 접근·DB 조회. 도는 분리·차단 후 조사 중(유출 미확인).]]></description>
-</item>
-<item>
-<title>🇯🇵 🏢 日 라인야후 ‘라인스키마니’ 6만4천건 유출 우려…종료된 위탁사 해킹</title>
-<link>https://www.ddaily.co.kr/page/view/2026122114415296670</link>
-<guid isPermaLink="false">https://www.ddaily.co.kr/page/view/2026122114415296670</guid>
-<pubDate>Mon, 21 Dec 2026 15:24:59 +0900</pubDate>
-<category>디지털데일리</category>
-<description><![CDATA[플레이드 ‘카르테’ 해킹으로 계약 종료 후 잔존한 구직자·구인처 6만4,191건(식별값·지역 등) 노출 가능. 이름·연락처·카드는 제외.]]></description>
 </item>
 </channel>
 </rss>
