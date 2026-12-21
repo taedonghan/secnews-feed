@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Tue, 22 Dec 2026 04:24:32 +0900</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 05:40:46 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇳🇿 🚢 뉴질랜드 Trade Window 해킹…사용자 2,443건·증명서 8,200건 노출</title>
+<link>https://www.channelnewsasia.com/business/new-zealands-trade-window-says-cyber-incident-exposed-2443-user-records-6730611</link>
+<guid isPermaLink="false">https://www.channelnewsasia.com/business/new-zealands-trade-window-says-cyber-incident-exposed-2443-user-records-6730611</guid>
+<pubDate>Tue, 22 Dec 2026 05:40:46 +0900</pubDate>
+<category>CNA</category>
+<description><![CDATA[12월 15~17일 원산지 증명 플랫폼 Origin 무단 접근으로 이메일·해시 비밀번호와 증명서 약 8,200건 노출. 금융·카드정보 미포함.]]></description>
+</item>
 <item>
 <title>🇬🇧 ⚖️ Rhysida, 英 로펌 ClaimLion Law 2.9TB 유출 주장(미확인)</title>
 <link>https://www.ransomware.live/id/Q2xhaW1MaW9uIExhd0ByaHlzaWRh</link>
@@ -93,14 +101,6 @@
 <pubDate>Mon, 21 Dec 2026 21:39:38 +0900</pubDate>
 <category>Ransomware.live</category>
 <description><![CDATA[앞서 Hyflock이 지목한 AECID 엘살바도르 사무소(1.38TB 백업·64계정)를 Eclipse도 별도 등재. 12월 30일 공개 예고(미확인).]]></description>
-</item>
-<item>
-<title>🇨🇳 🎓 Eclipse, 교육기업 Happy_seed(vipthink) 등재(미확인)</title>
-<link>https://www.ransomware.live/id/SGFwcHlfc2VlZCAoQ2F5bWFuKSBMaW1pdGVkQEVjbGlwc2U</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/SGFwcHlfc2VlZCAoQ2F5bWFuKSBMaW1pdGVkQEVjbGlwc2U</guid>
-<pubDate>Mon, 21 Dec 2026 21:39:37 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[랜섬웨어 그룹 Eclipse가 중국 온라인 교육기업 Happy_seed(PeaThink/vipthink)를 등재. 3천만 달러 자사주 매입 문서·주주명부·재무제표 탈취 주장(미확인).]]></description>
 </item>
 </channel>
 </rss>
