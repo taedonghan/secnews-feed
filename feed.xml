@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Mon, 21 Dec 2026 13:39:39 +0900</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 14:24:21 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 📰 한경닷컴 통합회원 시스템 해킹…회원 ID·연락처 유출</title>
+<link>https://zdnet.co.kr/view/?no=20261221141524</link>
+<guid isPermaLink="false">https://zdnet.co.kr/view/?no=20261221141524</guid>
+<pubDate>Mon, 21 Dec 2026 14:24:21 +0900</pubDate>
+<category>지디넷코리아</category>
+<description><![CDATA[7일 비정상 접근으로 18일 인지(11일 소요). ID·인증 이메일·가입/접속일, 14세 미만 보호자 연락처 노출. KISA 신고 완료.]]></description>
+</item>
 <item>
 <title>🇰🇷 🏢 100만 내려받은 마사지앱 ‘마통’ 해킹…휴대전화 등 유출 우려</title>
 <link>https://www.thepublic.kr/news/articleView.html?idxno=332407</link>
@@ -93,14 +101,6 @@
 <pubDate>Mon, 21 Dec 2026 00:24:21 +0900</pubDate>
 <category>Ransomware.live (Rhysida)</category>
 <description><![CDATA[네덜란드 해양기업 인사폴더·신분증 스캔 900건·계좌·CEO 메일 등 31만 파일(867GB) 탈취 주장. 실제 피해 미확인.]]></description>
-</item>
-<item>
-<title>🇰🇷 🏛️ 서울시 ‘바로녹색결제’ 결제 정보 252건 유출(티머니 해킹 여파)</title>
-<link>https://www.nbntv.co.kr/news/articleView.html?idxno=4029402</link>
-<guid isPermaLink="false">https://www.nbntv.co.kr/news/articleView.html?idxno=4029402</guid>
-<pubDate>Sun, 20 Dec 2026 23:39:22 +0900</pubDate>
-<category>내외경제TV</category>
-<description><![CDATA[티머니모빌리티 PG 해킹 여파로 마스킹 카드번호·결제금액 등 252건 유출. 복호화키는 미유출, 피해자 개별 통지.]]></description>
 </item>
 </channel>
 </rss>
