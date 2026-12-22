@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Tue, 22 Dec 2026 08:57:18 +0900</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 09:09:46 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇬🇧 🏛️ 영국 국세청, 패치 미뤘다가 850만 명 개인정보 유출…ICO 공식 견책</title>
+<link>https://www.dailysecu.com/news/articleView.html?idxno=210417</link>
+<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210417</guid>
+<pubDate>Tue, 22 Dec 2026 09:09:46 +0900</pubDate>
+<category>데일리시큐</category>
+<description><![CDATA[데이터센터 이전을 이유로 오라클 웹로직 취약점(CVE-2017-10271) 패치를 미뤘다가 850만 명 이름·주소·콜센터 기록 유출. 영국 ICO가 공식 견책 처분.]]></description>
+</item>
 <item>
 <title>🇺🇸 🏛️ 미 연방우정청(USPS), 해킹 조직 DB 탈취 주장에 사고 대응</title>
 <link>https://www.channelnewsasia.com/business/us-postal-service-tackles-cyber-incident-in-wake-hacking-group-claims-6730846</link>
@@ -93,14 +101,6 @@
 <pubDate>Tue, 22 Dec 2026 04:10:28 +0900</pubDate>
 <category>BleepingComputer</category>
 <description><![CDATA[AU10TIX 취약점 악용으로 텍사스만 1만7,382명 이름·생년월일·신분증 번호·사진 링크 노출. 코인베이스 시스템 침해는 없으며 계약 종료.]]></description>
-</item>
-<item>
-<title>🇰🇷 💧 [후속] 한국수자원공사, 인사통합시스템 해킹으로 임직원 8,429건 유출</title>
-<link>https://www.globale.co.kr/news/articleView.html?idxno=42402</link>
-<guid isPermaLink="false">https://www.globale.co.kr/news/articleView.html?idxno=42402</guid>
-<pubDate>Tue, 22 Dec 2026 04:10:27 +0900</pubDate>
-<category>글로벌E</category>
-<description><![CDATA[전자조달시스템에 이어 휴직·파견자 인사서비스 해킹 상세 공개. 사번·이름·소속·직위·사내연락처·이메일 등 6종 유출, 주민번호·계좌 미포함.]]></description>
 </item>
 </channel>
 </rss>
