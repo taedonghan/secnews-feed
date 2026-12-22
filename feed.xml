@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Wed, 23 Dec 2026 07:39:29 +0900</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 08:24:26 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🌐 🪙 카사(Casa), 구독 시스템 해킹으로 고객 이메일 유출</title>
+<link>https://news.google.com/rss/articles/CBMicEFVX3lxTE1qeVdBLVJWUWdVdG92UUpzbXRxZUVkd1RHUTNlV3NLSzNaOWJzdVJNSmdfbmNkQVlVM2hEb3dmLTUyQXZFanUtY21YaEVaVW0zcUUwSFJnd0VmaV8wVHhOSHRJeTZqdDB5SXcycFd2Y1c?oc=5</link>
+<guid isPermaLink="false">https://news.google.com/rss/articles/CBMicEFVX3lxTE1qeVdBLVJWUWdVdG92UUpzbXRxZUVkd1RHUTNlV3NLSzNaOWJzdVJNSmdfbmNkQVlVM2hEb3dmLTUyQXZFanUtY21YaEVaVW0zcUUwSFJnd0VmaV8wVHhOSHRJeTZqdDB5SXcycFd2Y1c?oc=5</guid>
+<pubDate>Wed, 23 Dec 2026 08:24:26 +0900</pubDate>
+<category>블록체인투데이</category>
+<description><![CDATA[카사(Casa)가 구독 시스템 해킹으로 고객 이메일이 유출됐다며 표적 피싱 주의를 당부했습니다.]]></description>
+</item>
 <item>
 <title>🇯🇵 🏦 日 대형 보험사 솜포(Sompo), 2,760만 건 유출 경고</title>
 <link>https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/</link>
@@ -93,14 +101,6 @@
 <pubDate>Wed, 23 Dec 2026 05:10:14 +0900</pubDate>
 <category>Ransomware.live</category>
 <description><![CDATA[랜섬웨어 그룹 Whitearmor가 영국 컨설팅사 JBA Group의 9.65GB(약 2,868만 줄, 이메일·암호화 비밀번호 포함)를 탈취하고 500만 달러를 요구했다고 주장했어요.]]></description>
-</item>
-<item>
-<title>🌐 💻 skills.sh 가짜 AI 에이전트 스킬, Windows 인포스틸러 유포</title>
-<link>https://www.stepsecurity.io/blog/fake-ai-agent-skills-topped-skills-sh-and-dropped-a-windows-infostealer</link>
-<guid isPermaLink="false">https://www.stepsecurity.io/blog/fake-ai-agent-skills-topped-skills-sh-and-dropped-a-windows-infostealer</guid>
-<pubDate>Wed, 23 Dec 2026 04:12:05 +0900</pubDate>
-<category>StepSecurity</category>
-<description><![CDATA[유명 스킬 이름을 도용하고 높은 설치 수를 표시한 가짜 AI 에이전트 스킬이 skills.sh 상단에 올라 Windows 인포스틸러를 유포한 정황이 포착됐어요.]]></description>
 </item>
 </channel>
 </rss>
