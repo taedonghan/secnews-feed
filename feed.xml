@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Wed, 23 Dec 2026 06:09:48 +0900</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 06:25:32 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇸🇬 💻 Whitearmor, 보안기업 CloudSEK 내부 스택·자격증명 탈취 주장(미확인)</title>
+<link>https://www.ransomware.live/id/Q3JhY2tzIGluIHRoZSBDbG91ZC4uLi5AV2hpdGVhcm1vcg</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/Q3JhY2tzIGluIHRoZSBDbG91ZC4uLi5AV2hpdGVhcm1vcg</guid>
+<pubDate>Wed, 23 Dec 2026 06:25:32 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[Whitearmor 그룹이 싱가포르 사이버 보안 인텔리전스 기업 CloudSEK의 내부 서비스 143개·환경변수·AWS 자격증명 탈취를 주장했어요.]]></description>
+</item>
 <item>
 <title>🇺🇸 🎓 Kn0tt, 美 메노미니 인디언 교육구 내부·학생 자료 탈취 주장(미확인)</title>
 <link>https://www.ransomware.live/id/TWVub21pbmVlIEluZGlhbiBTY2hvb2wgRGlzdHJpY3QgKE1JU0QpQEtOMFRU</link>
@@ -93,14 +101,6 @@
 <pubDate>Wed, 23 Dec 2026 04:12:02 +0900</pubDate>
 <category>The Hacker News</category>
 <description><![CDATA[웹 표준기구 W3C가 공개 HTML 검증기 치명적 취약점으로 침입당해 해시된 계정 비밀번호 DB를 탈취당했으며 전체 계정 비밀번호를 초기화했어요.]]></description>
-</item>
-<item>
-<title>🇰🇷 💻 아이닉스소프트('칼온라인') 서버 비인가 접근…신고·조사 중</title>
-<link>https://www.nbntv.co.kr/news/articleView.html?idxno=4029546</link>
-<guid isPermaLink="false">https://www.nbntv.co.kr/news/articleView.html?idxno=4029546</guid>
-<pubDate>Wed, 23 Dec 2026 04:12:01 +0900</pubDate>
-<category>내외경제TV</category>
-<description><![CDATA[PC 게임 '칼온라인' 운영사 홈페이지 서버에서 외부 비인가 접근 정황을 확인해 관계기관에 신고하고 개인정보 유출 여부를 조사 중이에요.]]></description>
 </item>
 </channel>
 </rss>
