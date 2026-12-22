@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Tue, 22 Dec 2026 12:09:54 +0900</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 12:24:20 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇲🇾 🏢 Incransom, 말레이시아 회계법인 L &amp; Co PLT 230GB 탈취 주장(미확인)</title>
+<link>https://www.ransomware.live/id/TCAmIENvIFBMVEBpbmNyYW5zb20</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/TCAmIENvIFBMVEBpbmNyYW5zb20</guid>
+<pubDate>Tue, 22 Dec 2026 12:24:20 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[파일 36만7,387개(감사보고서·고객 KYC·여권·신분증·주주 및 재무 기밀 정보) 탈취 주장.]]></description>
+</item>
 <item>
 <title>🇺🇸 🏥 Obsoft, 美 익명 의료기관 환자 124만 명 DB 주장(미확인)</title>
 <link>https://www.ransomware.live/id/Q29tcGFueSAjOUBPQlNPRlQ</link>
@@ -93,14 +101,6 @@
 <pubDate>Tue, 22 Dec 2026 10:39:29 +0900</pubDate>
 <category>연합뉴스</category>
 <description><![CDATA[협력사 정보에 이어 회원 아이디·암호화 비밀번호·이름·생년월일·휴대전화·주소·CI 등 유출이 확인됐다. 규모는 미공개며 문자 안내 및 관계기관 신고를 마쳤다.]]></description>
-</item>
-<item>
-<title>🇬🇧 🏛️ 영국 국세청, 패치 미뤘다가 850만 명 개인정보 유출…ICO 공식 견책</title>
-<link>https://www.dailysecu.com/news/articleView.html?idxno=210417</link>
-<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210417</guid>
-<pubDate>Tue, 22 Dec 2026 09:09:46 +0900</pubDate>
-<category>데일리시큐</category>
-<description><![CDATA[데이터센터 이전을 이유로 오라클 웹로직 취약점(CVE-2017-10271) 패치를 미뤘다가 850만 명 이름·주소·콜센터 기록 유출. 영국 ICO가 공식 견책 처분.]]></description>
 </item>
 </channel>
 </rss>
