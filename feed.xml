@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Tue, 22 Dec 2026 15:09:39 +0900</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 15:24:28 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇧🇷 🏢 LG전자 브라질, 美 리뷰플랫폼 바자보이스 해킹 여파…유출 우려 공지</title>
+<link>https://www.lg.com/br/informativo-anpd/</link>
+<guid isPermaLink="false">https://www.lg.com/br/informativo-anpd/</guid>
+<pubDate>Tue, 22 Dec 2026 15:24:28 +0900</pubDate>
+<category>LG전자 브라질</category>
+<description><![CDATA[제3자 리뷰 플랫폼 바자보이스(Bazaarvoice)가 10/15~22 침해돼 리뷰 작성자의 이름·이메일·주문번호·결제액·일부 IP 노출 가능성이 12/3 공지됐습니다. (비밀번호·카드·CPF 제외)]]></description>
+</item>
 <item>
 <title>🇰🇷 🏛️ [후속] 수자원공사 3개 시스템 1만6,602명 유출…85명 주민번호 포함</title>
 <link>http://www.iminju.net/news/articleView.html?idxno=174522</link>
@@ -93,14 +101,6 @@
 <pubDate>Tue, 22 Dec 2026 12:09:54 +0900</pubDate>
 <category>데일리시큐</category>
 <description><![CDATA[회원 공통정보 외 주문내역·제3자 수령인 이름·주소·문의 내용까지 유출 확인(주민·카드 제외, 앱 무관). 비회원도 피해 가능.]]></description>
-</item>
-<item>
-<title>🌐 💻 🇰🇷 🛋️ [후속] 이케아, 한국 고객 개인정보도 유출 영향권…욧포 해킹</title>
-<link>https://www.peoplewatch.co.kr/article/view/ppw202612220006</link>
-<guid isPermaLink="false">https://www.peoplewatch.co.kr/article/view/ppw202612220006</guid>
-<pubDate>Tue, 22 Dec 2026 11:39:51 +0900</pubDate>
-<category>보안속보</category>
-<description><![CDATA[상품 리뷰 관리업체 욧포(Yotpo) 해킹으로 2020년 4월~2023년 12월 리뷰 작성 국내 고객의 이름(성 제외)/별칭·이메일·주문정보가 유출 영향권에 들었습니다.]]></description>
 </item>
 </channel>
 </rss>
