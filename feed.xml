@@ -4,8 +4,24 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Tue, 22 Dec 2026 16:09:47 +0900</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 16:24:41 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇯🇵 🏦 日 스미토모미쓰이신탁은행 해킹…연금·계좌 377만 건 유출 우려</title>
+<link>https://www.jemin.com/news/articleView.html?idxno=854257</link>
+<guid isPermaLink="false">https://www.jemin.com/news/articleView.html?idxno=854257</guid>
+<pubDate>Tue, 22 Dec 2026 16:24:42 +0900</pubDate>
+<category>제민일보</category>
+<description><![CDATA[웹 포털 부정 접근으로 DC 연금 360만·적립식 저축 17만 건 유출이 우려됩니다. 연금 수급자 21만 건 계좌번호, 850건은 현금카드 PIN 노출 가능성도 제기됐습니다.]]></description>
+</item>
+<item>
+<title>🇰🇷 🛒 [후속] 롤렉스 해킹, 한국 고객도 영향권…생년월일·주소 포함</title>
+<link>https://www.peoplewatch.co.kr/article/view/ppw202612220016</link>
+<guid isPermaLink="false">https://www.peoplewatch.co.kr/article/view/ppw202612220016</guid>
+<pubDate>Tue, 22 Dec 2026 16:24:41 +0900</pubDate>
+<category>피플워치</category>
+<description><![CDATA[한국로렉스 안내문으로 국내 고객 영향권이 확인됐습니다. 성명·생년월일·전화번호·주소·이메일 5개 항목 유출 가능성이 있으며 비밀번호·결제정보는 제외됐습니다.]]></description>
+</item>
 <item>
 <title>🇰🇷 🏦 [후속] SC제일은행 해킹, 유출 주민번호로 계좌조회 후 출금 시도</title>
 <link>https://news.bizwatch.co.kr/article/finance/2026/12/22/0019</link>
@@ -85,22 +101,6 @@
 <pubDate>Tue, 22 Dec 2026 12:09:57 +0900</pubDate>
 <category>The Hacker News</category>
 <description><![CDATA[고객 앱 시크릿 무단 악용이 18개 MS365·Google Workspace 테넌트에서 포착돼(Huntress) 예방 차원 서비스 오프라인.]]></description>
-</item>
-<item>
-<title>🇺🇸 💻 애플, iOS 표적 악용 의심 제로데이(CVE-2026-145459) 긴급 패치</title>
-<link>https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html</link>
-<guid isPermaLink="false">https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html</guid>
-<pubDate>Tue, 22 Dec 2026 12:09:56 +0900</pubDate>
-<category>The Hacker News</category>
-<description><![CDATA[MobileBackup 임의코드 실행 취약점(CVSS 7.0)으로 iOS 27.3 미만 대상 표적 공격 악용 보고. 즉시 최신 업데이트 권장.]]></description>
-</item>
-<item>
-<title>🇰🇷 🏢 [후속] 네슬레코리아 개인정보 유출 공지…입사지원 정보 포함</title>
-<link>https://www.dailysecu.com/news/articleView.html?idxno=210427</link>
-<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210427</guid>
-<pubDate>Tue, 22 Dec 2026 12:09:55 +0900</pubDate>
-<category>데일리시큐</category>
-<description><![CDATA[11월 19~28일 비인가 접근으로 성명·생년월일·연락처·주소·입사지원 정보 유출 가능(규모·신고 시점 미공개). 사칭 피싱 주의.]]></description>
 </item>
 </channel>
 </rss>
