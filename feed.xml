@@ -4,8 +4,24 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Tue, 22 Dec 2026 16:24:41 +0900</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 16:55:45 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇺🇸 ⚖️ 美 법무부, 샤이니헌터스 조직원 2명 기소장 공개…60곳 해킹 혐의</title>
+<link>https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html</guid>
+<pubDate>Tue, 22 Dec 2026 16:55:46 +0900</pubDate>
+<category>The Hacker News</category>
+<description><![CDATA[미 법무부가 프랑스인 조직원 2명(Yuro·Hollow)의 기소장을 공개했습니다. 2020~2021년 60곳 이상 해킹, 2023~2025년 30여 곳 대상 3천만 달러 요구(690만 달러 수령) 혐의입니다.]]></description>
+</item>
+<item>
+<title>🇰🇷 🏦 [후속] 글로벌 PEF 아디안 해킹…韓 정보주체도 영향 가능성</title>
+<link>https://www.yna.co.kr/view/AKR20261222158300008</link>
+<guid isPermaLink="false">https://www.yna.co.kr/view/AKR20261222158300008</guid>
+<pubDate>Tue, 22 Dec 2026 16:55:45 +0900</pubDate>
+<category>연합뉴스</category>
+<description><![CDATA[지난 17일 581GB 탈취 주장이 나온 프랑스 사모펀드 아디안(Ardian) 해킹 피해와 관련해 국내 소재 정보주체도 영향을 받을 가능성이 있다고 연합뉴스가 속보로 전했습니다.]]></description>
+</item>
 <item>
 <title>🇯🇵 🏦 日 스미토모미쓰이신탁은행 해킹…연금·계좌 377만 건 유출 우려</title>
 <link>https://www.jemin.com/news/articleView.html?idxno=854257</link>
@@ -85,22 +101,6 @@
 <pubDate>Tue, 22 Dec 2026 12:09:59 +0900</pubDate>
 <category>Ransomware.live</category>
 <description><![CDATA[연 매출 7.4억 달러 로펌의 의료보험 분쟁 청구 DB 약 9.5만 건(청구인·진료·청구 정보 등) 탈취 주장. 24일 공개 예고.]]></description>
-</item>
-<item>
-<title>🇦🇪 🏥 Redwire, UAE 의료그룹 Medcare 112GB·4,600만 행 주장(미확인)</title>
-<link>https://www.ransomware.live/id/TWVkY2FyZUBSZWR3aXJl</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/TWVkY2FyZUBSZWR3aXJl</guid>
-<pubDate>Tue, 22 Dec 2026 12:09:58 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[신생 조직 Redwire가 데이터 레이크 3.4만 파일(535개 테이블·환자 문의·계정 등) 탈취 주장. 12월 24일 공개 예고.]]></description>
-</item>
-<item>
-<title>🇺🇸 💻 ClickDimensions, 앱 시크릿 악용으로 플랫폼 긴급 중단</title>
-<link>https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html</link>
-<guid isPermaLink="false">https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html</guid>
-<pubDate>Tue, 22 Dec 2026 12:09:57 +0900</pubDate>
-<category>The Hacker News</category>
-<description><![CDATA[고객 앱 시크릿 무단 악용이 18개 MS365·Google Workspace 테넌트에서 포착돼(Huntress) 예방 차원 서비스 오프라인.]]></description>
 </item>
 </channel>
 </rss>
