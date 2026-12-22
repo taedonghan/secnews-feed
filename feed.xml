@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Wed, 23 Dec 2026 05:24:44 +0900</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 05:39:39 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇺🇸 🏦 Redwire, 美 회계·세무사 1-800Accountant 39GB 탈취 주장(미확인)</title>
+<link>https://www.ransomware.live/id/MS04MDBBY2NvdW50YW50QFJlZHdpcmU</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/MS04MDBBY2NvdW50YW50QFJlZHdpcmU</guid>
+<pubDate>Wed, 23 Dec 2026 05:39:39 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[신생 그룹 Redwire가 미국 회계·세무 서비스사 1-800Accountant의 39GB(고객 28만7천 명 이름·주소·결제 이력, 세무·급여·인보이스 200만 건) 탈취를 주장했어요.]]></description>
+</item>
 <item>
 <title>🇺🇸 🏛️ Play 랜섬웨어, 美 수자원 공급사 Western Water Works 공격 주장</title>
 <link>https://www.waterisac.org/tlpgreen-play-ransomware-group-claims-attack-on-water-sector-supplier-western-water-works-supply-company</link>
@@ -93,14 +101,6 @@
 <pubDate>Wed, 23 Dec 2026 04:11:58 +0900</pubDate>
 <category>내외경제TV</category>
 <description><![CDATA[기술지원 사이트에 이어 공식 홈페이지 관리 취약점으로 2016년~올해 11월 문의 고객 이름·회사·전화·메일 등 6개 항목이 유출돼 차단·신고했어요.]]></description>
-</item>
-<item>
-<title>🇰🇷 🏛️ 국립국제교육원 해킹…한국유학종합시스템 회원 정보 유출</title>
-<link>https://www.dailysecu.com/news/articleView.html?idxno=210440</link>
-<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210440</guid>
-<pubDate>Wed, 23 Dec 2026 04:11:57 +0900</pubDate>
-<category>데일리시큐</category>
-<description><![CDATA[12월 18일 외부 공격으로 외국인 유학생 플랫폼(Study in Korea) 회원 정보가 유출됐어요. 22일부터 개별 조회 서비스와 비밀번호 초기화가 진행됩니다.]]></description>
 </item>
 </channel>
 </rss>
