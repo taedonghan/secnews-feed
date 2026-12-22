@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Wed, 23 Dec 2026 04:11:54 +0900</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 05:10:14 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇬🇧 🏢 Whitearmor, 英 JBA Group 9.65GB 탈취 주장(미확인)</title>
+<link>https://www.ransomware.live/id/SkJBQ29uc3VsdGluZyAoSkJBIEdyb3VwKUBXaGl0ZWFybW9y</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/SkJBQ29uc3VsdGluZyAoSkJBIEdyb3VwKUBXaGl0ZWFybW9y</guid>
+<pubDate>Wed, 23 Dec 2026 05:10:14 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[랜섬웨어 그룹 Whitearmor가 영국 컨설팅사 JBA Group의 9.65GB(약 2,868만 줄, 이메일·암호화 비밀번호 포함)를 탈취하고 500만 달러를 요구했다고 주장했어요.]]></description>
+</item>
 <item>
 <title>🌐 💻 skills.sh 가짜 AI 에이전트 스킬, Windows 인포스틸러 유포</title>
 <link>https://www.stepsecurity.io/blog/fake-ai-agent-skills-topped-skills-sh-and-dropped-a-windows-infostealer</link>
@@ -93,14 +101,6 @@
 <pubDate>Wed, 23 Dec 2026 04:11:55 +0900</pubDate>
 <category>데일리시큐</category>
 <description><![CDATA[11월 6일 가맹점 관리자 계정 침해사고 조사 중 12월 20일 추가 유출이 확인됐어요. 주민번호·계좌·카드번호·유효기간 등 14개 항목이 포함됐어요.]]></description>
-</item>
-<item>
-<title>🇰🇷 🏭 [후속] 한전 해킹에 비공개 군사시설 배치도·전력 도면 유출</title>
-<link>https://news.kbs.co.kr/news/pc/view/view.do?ncd=8745859</link>
-<guid isPermaLink="false">https://news.kbs.co.kr/news/pc/view/view.do?ncd=8745859</guid>
-<pubDate>Wed, 23 Dec 2026 04:11:54 +0900</pubDate>
-<category>KBS</category>
-<description><![CDATA[지난달 한전 해킹으로 공군교육사령부·제3훈련비행단 영내 건물 배치도와 전력 도면(서버실·CCTV실 포함) 등 비공개 군사자료가 유출됐다고 KBS가 보도했어요.]]></description>
 </item>
 </channel>
 </rss>
