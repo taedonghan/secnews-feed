@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Tue, 22 Dec 2026 12:24:20 +0900</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 13:54:35 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🏭 [후속] 한전 해킹 여파…삼성 스마트싱스·LG 씽큐 전력 조회 중단</title>
+<link>https://www.ebn.co.kr/news/articleView.html?idxno=1734986</link>
+<guid isPermaLink="false">https://www.ebn.co.kr/news/articleView.html?idxno=1734986</guid>
+<pubDate>Tue, 22 Dec 2026 13:54:35 +0900</pubDate>
+<category>EBN</category>
+<description><![CDATA[한전 해킹 후 보안 점검으로 전력 데이터 제공이 중단되며 삼성 스마트싱스·LG 씽큐에서 가정 전체 전력 사용량·전기요금 조회가 일시 중단됐습니다. (개별 가전 조회는 정상)]]></description>
+</item>
 <item>
 <title>🇲🇾 🏢 Incransom, 말레이시아 회계법인 L &amp; Co PLT 230GB 탈취 주장(미확인)</title>
 <link>https://www.ransomware.live/id/TCAmIENvIFBMVEBpbmNyYW5zb20</link>
@@ -93,14 +101,6 @@
 <pubDate>Tue, 22 Dec 2026 10:39:30 +0900</pubDate>
 <category>Ransomware.live</category>
 <description><![CDATA[랜섬웨어 그룹 Black X가 필리핀 바야완시청 데이터 50GB(전 시민 출생·사망·혼인 기록, 공무원 생체정보, 재무·복지·토지 기록) 탈취를 주장하며 무료 공개 상태로 등재했다.]]></description>
-</item>
-<item>
-<title>🇰🇷 🛒 [후속] 소노스테이션 해킹, 회원 개인정보까지 유출 확대</title>
-<link>https://www.yna.co.kr/view/AKR20261222068300030</link>
-<guid isPermaLink="false">https://www.yna.co.kr/view/AKR20261222068300030</guid>
-<pubDate>Tue, 22 Dec 2026 10:39:29 +0900</pubDate>
-<category>연합뉴스</category>
-<description><![CDATA[협력사 정보에 이어 회원 아이디·암호화 비밀번호·이름·생년월일·휴대전화·주소·CI 등 유출이 확인됐다. 규모는 미공개며 문자 안내 및 관계기관 신고를 마쳤다.]]></description>
 </item>
 </channel>
 </rss>
