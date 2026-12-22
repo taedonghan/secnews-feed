@@ -4,8 +4,32 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Wed, 23 Dec 2026 05:39:39 +0900</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 06:09:48 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇺🇸 🎓 Kn0tt, 美 메노미니 인디언 교육구 내부·학생 자료 탈취 주장(미확인)</title>
+<link>https://www.ransomware.live/id/TWVub21pbmVlIEluZGlhbiBTY2hvb2wgRGlzdHJpY3QgKE1JU0QpQEtOMFRU</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/TWVub21pbmVlIEluZGlhbiBTY2hvb2wgRGlzdHJpY3QgKE1JU0QpQEtOMFRU</guid>
+<pubDate>Wed, 23 Dec 2026 06:09:50 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[Kn0tt이 미국 메노미니 인디언 교육구(MISD)의 예산·인사·학생 지원(504 계획) 기록 및 서버 백업 탈취를 주장했어요.]]></description>
+</item>
+<item>
+<title>🇺🇸 🏢 Kn0tt, 美 로펌 WFLAW 유언·신탁 문서 탈취 주장(미확인)</title>
+<link>https://www.ransomware.live/id/V2VzdCAmIEZlaW5iZXJnLCBQLkMuIChXRkxBVylAS04wVFQ</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/V2VzdCAmIEZlaW5iZXJnLCBQLkMuIChXRkxBVylAS04wVFQ</guid>
+<pubDate>Wed, 23 Dec 2026 06:09:49 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[Kn0tt이 미국 로펌 West & Feinberg의 유언장 2만 건·신탁 3만3천 건 등 고객 자산·상속 문서 탈취를 주장했어요.]]></description>
+</item>
+<item>
+<title>🇺🇸 🏛️ Kn0tt, 美 앨라모고도시 파일 64만9천 개 탈취 주장(미확인)</title>
+<link>https://www.ransomware.live/id/Q2l0eSBvZiBBbGFtb2dvcmRvLCBOZXcgTWV4aWNvIChDT0EpQEtOMFRU</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/Q2l0eSBvZiBBbGFtb2dvcmRvLCBOZXcgTWV4aWNvIChDT0EpQEtOMFRU</guid>
+<pubDate>Wed, 23 Dec 2026 06:09:48 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[랜섬웨어 그룹 Kn0tt이 뉴멕시코주 앨라모고도시 파일서버·이메일 등 64만9,167개(경찰 수사 307GB 포함) 탈취를 주장했어요.]]></description>
+</item>
 <item>
 <title>🇺🇸 🏦 Redwire, 美 회계·세무사 1-800Accountant 39GB 탈취 주장(미확인)</title>
 <link>https://www.ransomware.live/id/MS04MDBBY2NvdW50YW50QFJlZHdpcmU</link>
@@ -77,30 +101,6 @@
 <pubDate>Wed, 23 Dec 2026 04:12:01 +0900</pubDate>
 <category>내외경제TV</category>
 <description><![CDATA[PC 게임 '칼온라인' 운영사 홈페이지 서버에서 외부 비인가 접근 정황을 확인해 관계기관에 신고하고 개인정보 유출 여부를 조사 중이에요.]]></description>
-</item>
-<item>
-<title>🇰🇷 🛒 스마트카라, 4년 치 A/S 고객 정보 유출…비인가 접근 확인</title>
-<link>https://www.nbntv.co.kr/news/articleView.html?idxno=4029547</link>
-<guid isPermaLink="false">https://www.nbntv.co.kr/news/articleView.html?idxno=4029547</guid>
-<pubDate>Wed, 23 Dec 2026 04:12:00 +0900</pubDate>
-<category>내외경제TV</category>
-<description><![CDATA[12월 18일 A/S 관리 시스템 접속 정보 노출로 비인가 접근이 발생해 2022년 이후 고객 정보가 유출됐어요. 규모·통지 여부는 공지에 미기재됐어요.]]></description>
-</item>
-<item>
-<title>🇰🇷 🎓 나인뷰 '나주다 스쿨' 해킹…회원 7,017명 개인정보 유출</title>
-<link>https://www.nbntv.co.kr/news/articleView.html?idxno=4029552</link>
-<guid isPermaLink="false">https://www.nbntv.co.kr/news/articleView.html?idxno=4029552</guid>
-<pubDate>Wed, 23 Dec 2026 04:11:59 +0900</pubDate>
-<category>내외경제TV</category>
-<description><![CDATA[12월 17~18일 강좌 게시판 검색 취약점으로 회원 7,017명(현금영수증 연락처 6,787명 포함)의 이름·ID·메일·생년월일 등이 유출됐어요.]]></description>
-</item>
-<item>
-<title>🇰🇷 💻 [후속] 인스웨이브 공식 홈피도 뚫려…10년치 문의 정보 노출</title>
-<link>https://www.nbntv.co.kr/news/articleView.html?idxno=4029554</link>
-<guid isPermaLink="false">https://www.nbntv.co.kr/news/articleView.html?idxno=4029554</guid>
-<pubDate>Wed, 23 Dec 2026 04:11:58 +0900</pubDate>
-<category>내외경제TV</category>
-<description><![CDATA[기술지원 사이트에 이어 공식 홈페이지 관리 취약점으로 2016년~올해 11월 문의 고객 이름·회사·전화·메일 등 6개 항목이 유출돼 차단·신고했어요.]]></description>
 </item>
 </channel>
 </rss>
