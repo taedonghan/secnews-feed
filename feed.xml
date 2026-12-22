@@ -4,103 +4,103 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Tue, 22 Dec 2026 17:39:47 +0900</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 04:11:54 +0900</lastBuildDate>
 <ttl>15</ttl>
 <item>
-<title>🇰🇷 🛒 캐치테이블, 매장 관리자 계정 해킹으로 고객 정보 유출</title>
-<link>https://www.etnews.com/20261222000434</link>
-<guid isPermaLink="false">https://www.etnews.com/20261222000434</guid>
-<pubDate>Tue, 22 Dec 2026 17:39:47 +0900</pubDate>
-<category>전자신문</category>
-<description><![CDATA[19일 밤 비밀번호 무작위 대입으로 매장 계정에 접속해 이름·전화번호·방문횟수·등급 명단이 유출됐어요. 비밀번호·결제정보는 미확인이며 차단·신고 완료.]]></description>
+<title>🌐 💻 skills.sh 가짜 AI 에이전트 스킬, Windows 인포스틸러 유포</title>
+<link>https://www.stepsecurity.io/blog/fake-ai-agent-skills-topped-skills-sh-and-dropped-a-windows-infostealer</link>
+<guid isPermaLink="false">https://www.stepsecurity.io/blog/fake-ai-agent-skills-topped-skills-sh-and-dropped-a-windows-infostealer</guid>
+<pubDate>Wed, 23 Dec 2026 04:12:05 +0900</pubDate>
+<category>StepSecurity</category>
+<description><![CDATA[유명 스킬 이름을 도용하고 높은 설치 수를 표시한 가짜 AI 에이전트 스킬이 skills.sh 상단에 올라 Windows 인포스틸러를 유포한 정황이 포착됐어요.]]></description>
 </item>
 <item>
-<title>🇺🇸 ⚖️ 美 법무부, 샤이니헌터스 조직원 2명 기소장 공개…60곳 해킹 혐의</title>
-<link>https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html</link>
-<guid isPermaLink="false">https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html</guid>
-<pubDate>Tue, 22 Dec 2026 16:55:46 +0900</pubDate>
+<title>🌐 💻 M365 MFA 우회 피싱 키트 'Demon Cookies' 등장</title>
+<link>https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html</guid>
+<pubDate>Wed, 23 Dec 2026 04:12:04 +0900</pubDate>
 <category>The Hacker News</category>
-<description><![CDATA[미 법무부가 프랑스인 조직원 2명(Yuro·Hollow)의 기소장을 공개했습니다. 2020~2021년 60곳 이상 해킹, 2023~2025년 30여 곳 대상 3천만 달러 요구(690만 달러 수령) 혐의입니다.]]></description>
+<description><![CDATA[다중인증(MFA)이 켜진 Microsoft 365 계정을 중간자(AitM) 방식으로 탈취하는 신규 피싱 키트 'Demon Cookies'가 발견돼 주의가 필요해요.]]></description>
 </item>
 <item>
-<title>🇰🇷 🏦 [후속] 글로벌 PEF 아디안 해킹…韓 정보주체도 영향 가능성</title>
-<link>https://www.yna.co.kr/view/AKR20261222158300008</link>
-<guid isPermaLink="false">https://www.yna.co.kr/view/AKR20261222158300008</guid>
-<pubDate>Tue, 22 Dec 2026 16:55:45 +0900</pubDate>
-<category>연합뉴스</category>
-<description><![CDATA[지난 17일 581GB 탈취 주장이 나온 프랑스 사모펀드 아디안(Ardian) 해킹 피해와 관련해 국내 소재 정보주체도 영향을 받을 가능성이 있다고 연합뉴스가 속보로 전했습니다.]]></description>
+<title>🌐 💻 PyMilvus 3.0.6 공급망 공격…클라우드·AI 자격증명 탈취</title>
+<link>https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html</guid>
+<pubDate>Wed, 23 Dec 2026 04:12:03 +0900</pubDate>
+<category>The Hacker News</category>
+<description><![CDATA[Milvus 공식 Python SDK(PyMilvus) 릴리즈 파이프라인이 악용돼 PyPI 3.0.6 버전에 클라우드·AI 개발자 자격증명 탈취 코드가 포함됐어요.]]></description>
 </item>
 <item>
-<title>🇯🇵 🏦 日 스미토모미쓰이신탁은행 해킹…연금·계좌 377만 건 유출 우려</title>
-<link>https://www.jemin.com/news/articleView.html?idxno=854257</link>
-<guid isPermaLink="false">https://www.jemin.com/news/articleView.html?idxno=854257</guid>
-<pubDate>Tue, 22 Dec 2026 16:24:42 +0900</pubDate>
-<category>제민일보</category>
-<description><![CDATA[웹 포털 부정 접근으로 DC 연금 360만·적립식 저축 17만 건 유출이 우려됩니다. 연금 수급자 21만 건 계좌번호, 850건은 현금카드 PIN 노출 가능성도 제기됐습니다.]]></description>
+<title>🌐 💻 W3C, HTML Validator 취약점 해킹…비밀번호 해시 DB 탈취</title>
+<link>https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html</guid>
+<pubDate>Wed, 23 Dec 2026 04:12:02 +0900</pubDate>
+<category>The Hacker News</category>
+<description><![CDATA[웹 표준기구 W3C가 공개 HTML 검증기 치명적 취약점으로 침입당해 해시된 계정 비밀번호 DB를 탈취당했으며 전체 계정 비밀번호를 초기화했어요.]]></description>
 </item>
 <item>
-<title>🇰🇷 🛒 [후속] 롤렉스 해킹, 한국 고객도 영향권…생년월일·주소 포함</title>
-<link>https://www.peoplewatch.co.kr/article/view/ppw202612220016</link>
-<guid isPermaLink="false">https://www.peoplewatch.co.kr/article/view/ppw202612220016</guid>
-<pubDate>Tue, 22 Dec 2026 16:24:41 +0900</pubDate>
-<category>피플워치</category>
-<description><![CDATA[한국로렉스 안내문으로 국내 고객 영향권이 확인됐습니다. 성명·생년월일·전화번호·주소·이메일 5개 항목 유출 가능성이 있으며 비밀번호·결제정보는 제외됐습니다.]]></description>
+<title>🇰🇷 💻 아이닉스소프트('칼온라인') 서버 비인가 접근…신고·조사 중</title>
+<link>https://www.nbntv.co.kr/news/articleView.html?idxno=4029546</link>
+<guid isPermaLink="false">https://www.nbntv.co.kr/news/articleView.html?idxno=4029546</guid>
+<pubDate>Wed, 23 Dec 2026 04:12:01 +0900</pubDate>
+<category>내외경제TV</category>
+<description><![CDATA[PC 게임 '칼온라인' 운영사 홈페이지 서버에서 외부 비인가 접근 정황을 확인해 관계기관에 신고하고 개인정보 유출 여부를 조사 중이에요.]]></description>
 </item>
 <item>
-<title>🇰🇷 🏦 [후속] SC제일은행 해킹, 유출 주민번호로 계좌조회 후 출금 시도</title>
-<link>https://news.bizwatch.co.kr/article/finance/2026/12/22/0019</link>
-<guid isPermaLink="false">https://news.bizwatch.co.kr/article/finance/2026/12/22/0019</guid>
-<pubDate>Tue, 22 Dec 2026 16:09:47 +0900</pubDate>
-<category>비즈워치</category>
-<description><![CDATA[기존 유출된 주민번호로 본인인증 없는 '출금계좌정보조회' 기능을 악용해 236명의 ID·계좌번호를 빼낸 뒤 출금 거래까지 시도했으나 주전산기 검증에 막혀 실패한 사실이 확인됐습니다.]]></description>
+<title>🇰🇷 🛒 스마트카라, 4년 치 A/S 고객 정보 유출…비인가 접근 확인</title>
+<link>https://www.nbntv.co.kr/news/articleView.html?idxno=4029547</link>
+<guid isPermaLink="false">https://www.nbntv.co.kr/news/articleView.html?idxno=4029547</guid>
+<pubDate>Wed, 23 Dec 2026 04:12:00 +0900</pubDate>
+<category>내외경제TV</category>
+<description><![CDATA[12월 18일 A/S 관리 시스템 접속 정보 노출로 비인가 접근이 발생해 2022년 이후 고객 정보가 유출됐어요. 규모·통지 여부는 공지에 미기재됐어요.]]></description>
 </item>
 <item>
-<title>🇧🇷 🏢 LG전자 브라질, 美 리뷰플랫폼 바자보이스 해킹 여파…유출 우려 공지</title>
-<link>https://www.lg.com/br/informativo-anpd/</link>
-<guid isPermaLink="false">https://www.lg.com/br/informativo-anpd/</guid>
-<pubDate>Tue, 22 Dec 2026 15:24:28 +0900</pubDate>
-<category>LG전자 브라질</category>
-<description><![CDATA[제3자 리뷰 플랫폼 바자보이스(Bazaarvoice)가 10/15~22 침해돼 리뷰 작성자의 이름·이메일·주문번호·결제액·일부 IP 노출 가능성이 12/3 공지됐습니다. (비밀번호·카드·CPF 제외)]]></description>
+<title>🇰🇷 🎓 나인뷰 '나주다 스쿨' 해킹…회원 7,017명 개인정보 유출</title>
+<link>https://www.nbntv.co.kr/news/articleView.html?idxno=4029552</link>
+<guid isPermaLink="false">https://www.nbntv.co.kr/news/articleView.html?idxno=4029552</guid>
+<pubDate>Wed, 23 Dec 2026 04:11:59 +0900</pubDate>
+<category>내외경제TV</category>
+<description><![CDATA[12월 17~18일 강좌 게시판 검색 취약점으로 회원 7,017명(현금영수증 연락처 6,787명 포함)의 이름·ID·메일·생년월일 등이 유출됐어요.]]></description>
 </item>
 <item>
-<title>🇰🇷 🏛️ [후속] 수자원공사 3개 시스템 1만6,602명 유출…85명 주민번호 포함</title>
-<link>http://www.iminju.net/news/articleView.html?idxno=174522</link>
-<guid isPermaLink="false">http://www.iminju.net/news/articleView.html?idxno=174522</guid>
-<pubDate>Tue, 22 Dec 2026 15:09:40 +0900</pubDate>
-<category>민주신문</category>
-<description><![CDATA[전자조달·지방상수도·인사 등 3개 전산시스템에서 총 1만6,602명의 개인정보가 유출됐으며, 이 중 85명의 주민등록번호도 포함된 것으로 확인됐습니다.]]></description>
+<title>🇰🇷 💻 [후속] 인스웨이브 공식 홈피도 뚫려…10년치 문의 정보 노출</title>
+<link>https://www.nbntv.co.kr/news/articleView.html?idxno=4029554</link>
+<guid isPermaLink="false">https://www.nbntv.co.kr/news/articleView.html?idxno=4029554</guid>
+<pubDate>Wed, 23 Dec 2026 04:11:58 +0900</pubDate>
+<category>내외경제TV</category>
+<description><![CDATA[기술지원 사이트에 이어 공식 홈페이지 관리 취약점으로 2016년~올해 11월 문의 고객 이름·회사·전화·메일 등 6개 항목이 유출돼 차단·신고했어요.]]></description>
 </item>
 <item>
-<title>🇰🇷 🚢 [후속] 중수청 한화오션 압수수색…삼성重 출신 FLNG 도면 유출 의혹</title>
-<link>https://www.hani.co.kr/arti/society/society_general/1293121.html</link>
-<guid isPermaLink="false">https://www.hani.co.kr/arti/society/society_general/1293121.html</guid>
-<pubDate>Tue, 22 Dec 2026 15:09:39 +0900</pubDate>
-<category>한겨레</category>
-<description><![CDATA[삼성중공업 출신 직원 3명이 이직하며 '국가핵심기술'로 추정되는 FLNG 설계도면을 유출한 혐의(산업기술보호법·부정경쟁방지법 위반)로 서울중수청이 수사 중입니다.]]></description>
+<title>🇰🇷 🏛️ 국립국제교육원 해킹…한국유학종합시스템 회원 정보 유출</title>
+<link>https://www.dailysecu.com/news/articleView.html?idxno=210440</link>
+<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210440</guid>
+<pubDate>Wed, 23 Dec 2026 04:11:57 +0900</pubDate>
+<category>데일리시큐</category>
+<description><![CDATA[12월 18일 외부 공격으로 외국인 유학생 플랫폼(Study in Korea) 회원 정보가 유출됐어요. 22일부터 개별 조회 서비스와 비밀번호 초기화가 진행됩니다.]]></description>
 </item>
 <item>
-<title>🇰🇷 🏭 [후속] 한전 해킹 여파…삼성 스마트싱스·LG 씽큐 전력 조회 중단</title>
-<link>https://www.ebn.co.kr/news/articleView.html?idxno=1734986</link>
-<guid isPermaLink="false">https://www.ebn.co.kr/news/articleView.html?idxno=1734986</guid>
-<pubDate>Tue, 22 Dec 2026 13:54:35 +0900</pubDate>
-<category>EBN</category>
-<description><![CDATA[한전 해킹 후 보안 점검으로 전력 데이터 제공이 중단되며 삼성 스마트싱스·LG 씽큐에서 가정 전체 전력 사용량·전기요금 조회가 일시 중단됐습니다. (개별 가전 조회는 정상)]]></description>
+<title>🇰🇷 🎓 마이풀(이카이스) 해킹…비밀번호·로그인 토큰·학습 기록 유출</title>
+<link>https://www.dailysecu.com/news/articleView.html?idxno=210447</link>
+<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210447</guid>
+<pubDate>Wed, 23 Dec 2026 04:11:56 +0900</pubDate>
+<category>데일리시큐</category>
+<description><![CDATA[10월 6~7일 위조 로그인으로 관리시스템을 조회당해 이름·연락처·비밀번호·로그인 토큰·SNS 연결·학습 기록이 유출됐어요. 개인정보위·KISA 신고 완료.]]></description>
 </item>
 <item>
-<title>🇲🇾 🏢 Incransom, 말레이시아 회계법인 L &amp; Co PLT 230GB 탈취 주장(미확인)</title>
-<link>https://www.ransomware.live/id/TCAmIENvIFBMVEBpbmNyYW5zb20</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/TCAmIENvIFBMVEBpbmNyYW5zb20</guid>
-<pubDate>Tue, 22 Dec 2026 12:24:20 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[파일 36만7,387개(감사보고서·고객 KYC·여권·신분증·주주 및 재무 기밀 정보) 탈취 주장.]]></description>
+<title>🇰🇷 💳 [후속] SPC 섹타나인 추가 유출…주민번호·계좌·카드번호 포함</title>
+<link>https://www.dailysecu.com/news/articleView.html?idxno=210444</link>
+<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210444</guid>
+<pubDate>Wed, 23 Dec 2026 04:11:55 +0900</pubDate>
+<category>데일리시큐</category>
+<description><![CDATA[11월 6일 가맹점 관리자 계정 침해사고 조사 중 12월 20일 추가 유출이 확인됐어요. 주민번호·계좌·카드번호·유효기간 등 14개 항목이 포함됐어요.]]></description>
 </item>
 <item>
-<title>🇺🇸 🏥 Obsoft, 美 익명 의료기관 환자 124만 명 DB 주장(미확인)</title>
-<link>https://www.ransomware.live/id/Q29tcGFueSAjOUBPQlNPRlQ</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/Q29tcGFueSAjOUBPQlNPRlQ</guid>
-<pubDate>Tue, 22 Dec 2026 12:10:00 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[포털 환자 124만2,847명·의료진 4.1만 명 등 43개 테이블(871만 행)·파일 2.2만 개 탈취 주장. 12월 25일 공개 예고.]]></description>
+<title>🇰🇷 🏭 [후속] 한전 해킹에 비공개 군사시설 배치도·전력 도면 유출</title>
+<link>https://news.kbs.co.kr/news/pc/view/view.do?ncd=8745859</link>
+<guid isPermaLink="false">https://news.kbs.co.kr/news/pc/view/view.do?ncd=8745859</guid>
+<pubDate>Wed, 23 Dec 2026 04:11:54 +0900</pubDate>
+<category>KBS</category>
+<description><![CDATA[지난달 한전 해킹으로 공군교육사령부·제3훈련비행단 영내 건물 배치도와 전력 도면(서버실·CCTV실 포함) 등 비공개 군사자료가 유출됐다고 KBS가 보도했어요.]]></description>
 </item>
 </channel>
 </rss>
