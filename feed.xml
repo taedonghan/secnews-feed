@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Tue, 22 Dec 2026 16:55:45 +0900</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 17:39:47 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🛒 캐치테이블, 매장 관리자 계정 해킹으로 고객 정보 유출</title>
+<link>https://www.etnews.com/20261222000434</link>
+<guid isPermaLink="false">https://www.etnews.com/20261222000434</guid>
+<pubDate>Tue, 22 Dec 2026 17:39:47 +0900</pubDate>
+<category>전자신문</category>
+<description><![CDATA[19일 밤 비밀번호 무작위 대입으로 매장 계정에 접속해 이름·전화번호·방문횟수·등급 명단이 유출됐어요. 비밀번호·결제정보는 미확인이며 차단·신고 완료.]]></description>
+</item>
 <item>
 <title>🇺🇸 ⚖️ 美 법무부, 샤이니헌터스 조직원 2명 기소장 공개…60곳 해킹 혐의</title>
 <link>https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html</link>
@@ -93,14 +101,6 @@
 <pubDate>Tue, 22 Dec 2026 12:10:00 +0900</pubDate>
 <category>Ransomware.live</category>
 <description><![CDATA[포털 환자 124만2,847명·의료진 4.1만 명 등 43개 테이블(871만 행)·파일 2.2만 개 탈취 주장. 12월 25일 공개 예고.]]></description>
-</item>
-<item>
-<title>🇺🇸 🏢 Redwire, 美 로펌 Crowell &amp; Moring 9.5만 건 주장(미확인)</title>
-<link>https://www.ransomware.live/id/Q3Jvd2VsbCAmIE1vcmluZ0BSZWR3aXJl</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/Q3Jvd2VsbCAmIE1vcmluZ0BSZWR3aXJl</guid>
-<pubDate>Tue, 22 Dec 2026 12:09:59 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[연 매출 7.4억 달러 로펌의 의료보험 분쟁 청구 DB 약 9.5만 건(청구인·진료·청구 정보 등) 탈취 주장. 24일 공개 예고.]]></description>
 </item>
 </channel>
 </rss>
