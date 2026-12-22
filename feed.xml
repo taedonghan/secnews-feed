@@ -4,8 +4,24 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Tue, 22 Dec 2026 10:39:29 +0900</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 11:39:50 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🌐 💻 🇰🇷 🛋️ [후속] 이케아, 한국 고객 개인정보도 유출 영향권…욧포 해킹</title>
+<link>https://www.peoplewatch.co.kr/article/view/ppw202612220006</link>
+<guid isPermaLink="false">https://www.peoplewatch.co.kr/article/view/ppw202612220006</guid>
+<pubDate>Tue, 22 Dec 2026 11:39:51 +0900</pubDate>
+<category>보안속보</category>
+<description><![CDATA[상품 리뷰 관리업체 욧포(Yotpo) 해킹으로 2020년 4월~2023년 12월 리뷰 작성 국내 고객의 이름(성 제외)/별칭·이메일·주문정보가 유출 영향권에 들었습니다.]]></description>
+</item>
+<item>
+<title>🌐 💻 🇰🇷 🚢 중수청, 한화오션 거제 본사 압수수색…직원 기술유출 혐의</title>
+<link>https://www.yna.co.kr/view/AKR20261222091600004</link>
+<guid isPermaLink="false">https://www.yna.co.kr/view/AKR20261222091600004</guid>
+<pubDate>Tue, 22 Dec 2026 11:39:50 +0900</pubDate>
+<category>보안속보</category>
+<description><![CDATA[22일 서울중수청 첨단수사국이 한화오션 거제 본사·공정기술개발팀을 직원 영업기밀 유출(부정경쟁방지법 위반) 혐의로 압수수색했습니다. 중수청 출범 후 첫 기술유출 강제수사입니다.]]></description>
+</item>
 <item>
 <title>🇵🇭 🏛️ Black X, 필리핀 바야완시 50GB 행정·시민 데이터 유출 주장(미확인)</title>
 <link>https://www.ransomware.live/id/QmF5YXdhbiBDaXR5QEJsYWNrIFg</link>
@@ -85,22 +101,6 @@
 <pubDate>Tue, 22 Dec 2026 05:40:46 +0900</pubDate>
 <category>CNA</category>
 <description><![CDATA[12월 15~17일 원산지 증명 플랫폼 Origin 무단 접근으로 이메일·해시 비밀번호와 증명서 약 8,200건 노출. 금융·카드정보 미포함.]]></description>
-</item>
-<item>
-<title>🇬🇧 ⚖️ Rhysida, 英 로펌 ClaimLion Law 2.9TB 유출 주장(미확인)</title>
-<link>https://www.ransomware.live/id/Q2xhaW1MaW9uIExhd0ByaHlzaWRh</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/Q2xhaW1MaW9uIExhd0ByaHlzaWRh</guid>
-<pubDate>Tue, 22 Dec 2026 04:24:32 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[의뢰인 7만117명 개인정보·여권/운전면허 스캔·은행 거래명세서 81.4GB 등 파일 389만여 개 탈취 주장. 실제 침해 여부 미확인.]]></description>
-</item>
-<item>
-<title>🌐 💻 해커 조직 N0n, 아마존 관련 데이터 1억237만 건 탈취 주장(미확인)</title>
-<link>https://www.dailysecu.com/news/articleView.html?idxno=210413</link>
-<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210413</guid>
-<pubDate>Tue, 22 Dec 2026 04:10:30 +0900</pubDate>
-<category>데일리시큐</category>
-<description><![CDATA[2019~2022년 스트리밍·쇼핑·뮤직 등 1억 건 이상 탈취 주장하며 22일 17:46(KST) 공개 예고. 아마존 “침해 증거 없어”.]]></description>
 </item>
 </channel>
 </rss>
