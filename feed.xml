@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Tue, 22 Dec 2026 15:24:28 +0900</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 16:09:47 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🏦 [후속] SC제일은행 해킹, 유출 주민번호로 계좌조회 후 출금 시도</title>
+<link>https://news.bizwatch.co.kr/article/finance/2026/12/22/0019</link>
+<guid isPermaLink="false">https://news.bizwatch.co.kr/article/finance/2026/12/22/0019</guid>
+<pubDate>Tue, 22 Dec 2026 16:09:47 +0900</pubDate>
+<category>비즈워치</category>
+<description><![CDATA[기존 유출된 주민번호로 본인인증 없는 '출금계좌정보조회' 기능을 악용해 236명의 ID·계좌번호를 빼낸 뒤 출금 거래까지 시도했으나 주전산기 검증에 막혀 실패한 사실이 확인됐습니다.]]></description>
+</item>
 <item>
 <title>🇧🇷 🏢 LG전자 브라질, 美 리뷰플랫폼 바자보이스 해킹 여파…유출 우려 공지</title>
 <link>https://www.lg.com/br/informativo-anpd/</link>
@@ -93,14 +101,6 @@
 <pubDate>Tue, 22 Dec 2026 12:09:55 +0900</pubDate>
 <category>데일리시큐</category>
 <description><![CDATA[11월 19~28일 비인가 접근으로 성명·생년월일·연락처·주소·입사지원 정보 유출 가능(규모·신고 시점 미공개). 사칭 피싱 주의.]]></description>
-</item>
-<item>
-<title>🇰🇷 🏢 [후속] 준오헤어 해킹, 주문·배송·수령인(제3자) 정보까지 유출</title>
-<link>https://www.dailysecu.com/news/articleView.html?idxno=210428</link>
-<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210428</guid>
-<pubDate>Tue, 22 Dec 2026 12:09:54 +0900</pubDate>
-<category>데일리시큐</category>
-<description><![CDATA[회원 공통정보 외 주문내역·제3자 수령인 이름·주소·문의 내용까지 유출 확인(주민·카드 제외, 앱 무관). 비회원도 피해 가능.]]></description>
 </item>
 </channel>
 </rss>
