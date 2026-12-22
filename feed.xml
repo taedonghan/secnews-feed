@@ -4,8 +4,64 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Tue, 22 Dec 2026 11:39:50 +0900</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 12:09:54 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇺🇸 🏥 Obsoft, 美 익명 의료기관 환자 124만 명 DB 주장(미확인)</title>
+<link>https://www.ransomware.live/id/Q29tcGFueSAjOUBPQlNPRlQ</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/Q29tcGFueSAjOUBPQlNPRlQ</guid>
+<pubDate>Tue, 22 Dec 2026 12:10:00 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[포털 환자 124만2,847명·의료진 4.1만 명 등 43개 테이블(871만 행)·파일 2.2만 개 탈취 주장. 12월 25일 공개 예고.]]></description>
+</item>
+<item>
+<title>🇺🇸 🏢 Redwire, 美 로펌 Crowell &amp; Moring 9.5만 건 주장(미확인)</title>
+<link>https://www.ransomware.live/id/Q3Jvd2VsbCAmIE1vcmluZ0BSZWR3aXJl</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/Q3Jvd2VsbCAmIE1vcmluZ0BSZWR3aXJl</guid>
+<pubDate>Tue, 22 Dec 2026 12:09:59 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[연 매출 7.4억 달러 로펌의 의료보험 분쟁 청구 DB 약 9.5만 건(청구인·진료·청구 정보 등) 탈취 주장. 24일 공개 예고.]]></description>
+</item>
+<item>
+<title>🇦🇪 🏥 Redwire, UAE 의료그룹 Medcare 112GB·4,600만 행 주장(미확인)</title>
+<link>https://www.ransomware.live/id/TWVkY2FyZUBSZWR3aXJl</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/TWVkY2FyZUBSZWR3aXJl</guid>
+<pubDate>Tue, 22 Dec 2026 12:09:58 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[신생 조직 Redwire가 데이터 레이크 3.4만 파일(535개 테이블·환자 문의·계정 등) 탈취 주장. 12월 24일 공개 예고.]]></description>
+</item>
+<item>
+<title>🇺🇸 💻 ClickDimensions, 앱 시크릿 악용으로 플랫폼 긴급 중단</title>
+<link>https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html</guid>
+<pubDate>Tue, 22 Dec 2026 12:09:57 +0900</pubDate>
+<category>The Hacker News</category>
+<description><![CDATA[고객 앱 시크릿 무단 악용이 18개 MS365·Google Workspace 테넌트에서 포착돼(Huntress) 예방 차원 서비스 오프라인.]]></description>
+</item>
+<item>
+<title>🇺🇸 💻 애플, iOS 표적 악용 의심 제로데이(CVE-2026-145459) 긴급 패치</title>
+<link>https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html</guid>
+<pubDate>Tue, 22 Dec 2026 12:09:56 +0900</pubDate>
+<category>The Hacker News</category>
+<description><![CDATA[MobileBackup 임의코드 실행 취약점(CVSS 7.0)으로 iOS 27.3 미만 대상 표적 공격 악용 보고. 즉시 최신 업데이트 권장.]]></description>
+</item>
+<item>
+<title>🇰🇷 🏢 [후속] 네슬레코리아 개인정보 유출 공지…입사지원 정보 포함</title>
+<link>https://www.dailysecu.com/news/articleView.html?idxno=210427</link>
+<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210427</guid>
+<pubDate>Tue, 22 Dec 2026 12:09:55 +0900</pubDate>
+<category>데일리시큐</category>
+<description><![CDATA[11월 19~28일 비인가 접근으로 성명·생년월일·연락처·주소·입사지원 정보 유출 가능(규모·신고 시점 미공개). 사칭 피싱 주의.]]></description>
+</item>
+<item>
+<title>🇰🇷 🏢 [후속] 준오헤어 해킹, 주문·배송·수령인(제3자) 정보까지 유출</title>
+<link>https://www.dailysecu.com/news/articleView.html?idxno=210428</link>
+<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210428</guid>
+<pubDate>Tue, 22 Dec 2026 12:09:54 +0900</pubDate>
+<category>데일리시큐</category>
+<description><![CDATA[회원 공통정보 외 주문내역·제3자 수령인 이름·주소·문의 내용까지 유출 확인(주민·카드 제외, 앱 무관). 비회원도 피해 가능.]]></description>
+</item>
 <item>
 <title>🌐 💻 🇰🇷 🛋️ [후속] 이케아, 한국 고객 개인정보도 유출 영향권…욧포 해킹</title>
 <link>https://www.peoplewatch.co.kr/article/view/ppw202612220006</link>
@@ -45,62 +101,6 @@
 <pubDate>Tue, 22 Dec 2026 09:09:46 +0900</pubDate>
 <category>데일리시큐</category>
 <description><![CDATA[데이터센터 이전을 이유로 오라클 웹로직 취약점(CVE-2017-10271) 패치를 미뤘다가 850만 명 이름·주소·콜센터 기록 유출. 영국 ICO가 공식 견책 처분.]]></description>
-</item>
-<item>
-<title>🇺🇸 🏛️ 미 연방우정청(USPS), 해킹 조직 DB 탈취 주장에 사고 대응</title>
-<link>https://www.channelnewsasia.com/business/us-postal-service-tackles-cyber-incident-in-wake-hacking-group-claims-6730846</link>
-<guid isPermaLink="false">https://www.channelnewsasia.com/business/us-postal-service-tackles-cyber-incident-in-wake-hacking-group-claims-6730846</guid>
-<pubDate>Tue, 22 Dec 2026 08:57:19 +0900</pubDate>
-<category>CNA</category>
-<description><![CDATA[The Cabal이 평문 비번 5,700개 이상 포함 DB 탈취 주장. USPS는 사고 인지·조사·봉쇄 중이며 정상 운영 중이라 밝혔고 유출 여부는 미답변.]]></description>
-</item>
-<item>
-<title>🇰🇷 🎓 영어교육 플랫폼 리드앤톡 해킹…회원 정보 노출 우려</title>
-<link>https://www.dailysecu.com/news/articleView.html?idxno=210416</link>
-<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210416</guid>
-<pubDate>Tue, 22 Dec 2026 08:57:18 +0900</pubDate>
-<category>데일리시큐</category>
-<description><![CDATA[11월 25일 외부 불법 접근으로 아이디·이름·이메일·휴대전화·암호화 비밀번호 등 6개 항목 노출 가능성. 규모·반출 여부 미공개, 24일까지 비번 변경 요구.]]></description>
-</item>
-<item>
-<title>🇩🇪 🏥 독일 영양·식단 앱 Yazio 해킹…2,650만 명 개인·건강정보 유출</title>
-<link>https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/</link>
-<guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/</guid>
-<pubDate>Tue, 22 Dec 2026 08:10:45 +0900</pubDate>
-<category>BleepingComputer</category>
-<description><![CDATA[외부 공격자가 11월 15~16일 내부 분석 시스템에 침입해 이름·이메일·생년월일·체중·식단 목표·구독 정보 등이 유출됨. 비밀번호·카드번호는 미포함이며 연동 토큰(Polar) 폐기·개별 통지 중.]]></description>
-</item>
-<item>
-<title>🇵🇰 🏭 Spacebears, 파키스탄 자동차부품사 Ravi Autos 약 500GB 주장(미확인)</title>
-<link>https://www.ransomware.live/id/UmF2aSBBdXRvcyBTdW5kYXIgKFB2dCkgTHRkQHNwYWNlYmVhcnM</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/UmF2aSBBdXRvcyBTdW5kYXIgKFB2dCkgTHRkQHNwYWNlYmVhcnM</guid>
-<pubDate>Tue, 22 Dec 2026 07:10:50 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[토요타·야마하 1차 협력사 Ravi Autos Sundar 파일 서버 약 500GB 탈취 주장. 실제 침해 여부 미확인.]]></description>
-</item>
-<item>
-<title>🇪🇨 🏥 Spacebears, 에콰도르 최대 임상검사기관 INTERLAB 등재(미확인)</title>
-<link>https://www.ransomware.live/id/SU5URVJMQUIgUy5BLkBzcGFjZWJlYXJz</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/SU5URVJMQUIgUy5BLkBzcGFjZWJlYXJz</guid>
-<pubDate>Tue, 22 Dec 2026 07:10:49 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[10년치 환자 200만 명 이상의 SQL DB(검사결과·청구서·개인정보) 탈취 주장. 실제 침해 여부 미확인.]]></description>
-</item>
-<item>
-<title>🇺🇸 🏭 Global Secret Group, 美 제조기업 Tennsco 518GB 유출 주장(미확인)</title>
-<link>https://www.ransomware.live/id/VGVubnNjbyBMTENAR2xvYmFsIFNlY3JldCBHcm91cA</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/VGVubnNjbyBMTENAR2xvYmFsIFNlY3JldCBHcm91cA</guid>
-<pubDate>Tue, 22 Dec 2026 06:39:42 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[매출 2.4억 달러 규모 철강·가구 제조사 Tennsco에서 파일 55만2천여 개(518GB) 탈취 주장. 실제 침해 여부 미확인.]]></description>
-</item>
-<item>
-<title>🇳🇿 🚢 뉴질랜드 Trade Window 해킹…사용자 2,443건·증명서 8,200건 노출</title>
-<link>https://www.channelnewsasia.com/business/new-zealands-trade-window-says-cyber-incident-exposed-2443-user-records-6730611</link>
-<guid isPermaLink="false">https://www.channelnewsasia.com/business/new-zealands-trade-window-says-cyber-incident-exposed-2443-user-records-6730611</guid>
-<pubDate>Tue, 22 Dec 2026 05:40:46 +0900</pubDate>
-<category>CNA</category>
-<description><![CDATA[12월 15~17일 원산지 증명 플랫폼 Origin 무단 접근으로 이메일·해시 비밀번호와 증명서 약 8,200건 노출. 금융·카드정보 미포함.]]></description>
 </item>
 </channel>
 </rss>
