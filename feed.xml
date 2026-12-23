@@ -4,8 +4,24 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Thu, 24 Dec 2026 05:25:20 +0900</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 06:10:43 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇯🇵 🛒 카시오, Yotpo 해킹 여파로 고객 기록 135만 건 노출 가능성 확인</title>
+<link>https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/</link>
+<guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/</guid>
+<pubDate>Thu, 24 Dec 2026 06:10:44 +0900</pubDate>
+<category>BleepingComputer</category>
+<description><![CDATA[제3자 마케팅 플랫폼 Yotpo 침해 여파로 카시오 일본·미국·영국 온라인 스토어 고객 기록 약 135만 건(이름·이메일·전화번호)이 노출됐을 가능성이 확인됐습니다. 카드정보는 영향이 없습니다.]]></description>
+</item>
+<item>
+<title>🇰🇷 💻 더화이트커뮤니케이션(TWC) 개발용 PC 침해…상담원 계정·클라우드 유출 정황</title>
+<link>https://www.globale.co.kr/news/articleView.html?idxno=42463</link>
+<guid isPermaLink="false">https://www.globale.co.kr/news/articleView.html?idxno=42463</guid>
+<pubDate>Thu, 24 Dec 2026 06:10:43 +0900</pubDate>
+<category>글로벌E</category>
+<description><![CDATA[AI 고객상담 SaaS 기업 TWC가 20일 개발용 PC 침입 뒤 운영 시스템·클라우드 무단 접속을 확인했습니다. 고객사 담당자·상담원 계정·토큰·OTP가 유출됐고 상담 고객 전화번호·상담 내역 유출 가능성도 조사 중입니다.]]></description>
+</item>
 <item>
 <title>🇪🇸 💳 TakeOver, 스페인 보험사 Pelayo Seguros 120GB·201만 건 탈취 주장(미확인)</title>
 <link>https://www.ransomware.live/id/UGVsYXlvIFNlZ3Vyb3NAVGFrZU92ZXI</link>
@@ -85,22 +101,6 @@
 <pubDate>Thu, 24 Dec 2026 02:55:48 +0900</pubDate>
 <category>BleepingComputer</category>
 <description><![CDATA[QuickFetch 공격 그룹이 TransPerfect OneLink 스크립트를 변조해 DigiCert 결제 페이지에서 카드번호·CVV·주소를 탈취했습니다. Clarip 스크립트 변조로 Barnes & Noble 등 5곳도 일시 영향을 받았습니다.]]></description>
-</item>
-<item>
-<title>🇺🇸 🏢 Paradox, 美 글로벌 대형 로펌 Morgan Lewis 3.7GB 탈취 주장(미확인)</title>
-<link>https://www.ransomware.live/id/TW9yZ2FuIExld2lzQFBhcmFkb3g</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/TW9yZ2FuIExld2lzQFBhcmFkb3g</guid>
-<pubDate>Thu, 24 Dec 2026 02:24:59 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[신생 랜섬웨어 그룹 Paradox가 미국 대형 로펌 Morgan, Lewis & Bockius LLP(변호사 2,200여 명) 데이터 3.7GB 탈취를 주장했습니다. 독립 검증은 아직 이뤄지지 않았습니다.]]></description>
-</item>
-<item>
-<title>🇩🇪 🏭 Ivy Glimmer, 獨 대형 스낵 제조사 Intersnack Group 3TB 탈취 주장(미확인)</title>
-<link>https://www.ransomware.live/id/SW50ZXJzbmFjayBHcm91cEBJdnkgR2xpbW1lcg</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/SW50ZXJzbmFjayBHcm91cEBJdnkgR2xpbW1lcg</guid>
-<pubDate>Thu, 24 Dec 2026 02:09:38 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[신생 랜섬웨어 그룹 Ivy Glimmer가 독일 스낵 제조사 Intersnack Group의 제품 개발·엔지니어링·내부 문서 등 압축 3TB 탈취를 주장했습니다. 독립 검증은 아직 이뤄지지 않았습니다.]]></description>
 </item>
 </channel>
 </rss>
