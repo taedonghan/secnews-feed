@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Wed, 23 Dec 2026 13:09:17 +0900</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 13:39:27 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇺🇸 🏥 Hyflock, 美 의료기관 Bridgeway 500GB+ 탈취 주장(미확인)</title>
+<link>https://www.ransomware.live/id/QnJpZGdld2F5LCBJbmMuIERhdGEgQnJlYWNoQEhZRkxPQ0s</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/QnJpZGdld2F5LCBJbmMuIERhdGEgQnJlYWNoQEhZRkxPQ0s</guid>
+<pubDate>Wed, 23 Dec 2026 13:39:27 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[美 일리노이주 정신건강·의료기관 Bridgeway의 의료정보(PHI)·재무 데이터 500GB 이상 탈취를 주장했어요. 실제 유출 여부는 미확인 상태예요.]]></description>
+</item>
 <item>
 <title>🌐 🛡️ 미·유럽 방산 공급사 130여 곳 AI 공격 표적…유럽 항공업체 서버 명령 실행 흔적</title>
 <link>https://www.dailysecu.com/news/articleView.html?idxno=210462</link>
@@ -93,14 +101,6 @@
 <pubDate>Wed, 23 Dec 2026 07:39:29 +0900</pubDate>
 <category>BleepingComputer</category>
 <description><![CDATA[일본 대형 보험사 솜포(Sompo)가 2,760만 건의 기록이 노출된 침해사고를 경고했습니다.]]></description>
-</item>
-<item>
-<title>🇺🇸 🏢 Redwire, Coyote Logistics·CommonSpirit 등 8곳 무더기 탈취 주장(미확인)</title>
-<link>https://www.ransomware.live/group/Redwire</link>
-<guid isPermaLink="false">https://www.ransomware.live/group/Redwire</guid>
-<pubDate>Wed, 23 Dec 2026 06:39:41 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[신생 그룹 Redwire가 Coyote Logistics(630만 건)·Pitt Ohio(917GB)·Keep(83만 건)·CommonSpirit Health(33만 건)·Saia·MeUndies·Thomson Linear·Protective Life 등 8곳 탈취를 동시 주장했어요.]]></description>
 </item>
 </channel>
 </rss>
