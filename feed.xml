@@ -4,8 +4,24 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Wed, 23 Dec 2026 13:39:27 +0900</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 14:24:32 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇺🇸 🏛️ [후속] AI 해킹에 美 캔자스주 재난 선포…실업급여 포털 폐쇄</title>
+<link>https://www.fntoday.co.kr/news/articleView.html?idxno=410620</link>
+<guid isPermaLink="false">https://www.fntoday.co.kr/news/articleView.html?idxno=410620</guid>
+<pubDate>Wed, 23 Dec 2026 14:24:32 +0900</pubDate>
+<category>파이낸스투데이</category>
+<description><![CDATA[AI 활용 해킹으로 캔자스주가 재난을 선포하고 포털을 폐쇄해 수천 명 지급이 지연 중이에요. 표적은 최소 30개 주로 늘었어요.]]></description>
+</item>
+<item>
+<title>🇸🇬 🛒 싱가포르 CapitaStar 앱 해킹…정보 유출·바우처 무단 사용</title>
+<link>https://www.channelnewsasia.com/singapore/capitaland-capitastar-app-cybersecurity-incident-6733361</link>
+<guid isPermaLink="false">https://www.channelnewsasia.com/singapore/capitaland-capitastar-app-cybersecurity-incident-6733361</guid>
+<pubDate>Wed, 23 Dec 2026 14:24:31 +0900</pubDate>
+<category>CNA</category>
+<description><![CDATA[CapitaLand 리워드 앱에 비인가 접근이 발생해 이름·이메일·휴대전화번호 유출과 무단 e-바우처 사용이 확인됐어요.]]></description>
+</item>
 <item>
 <title>🇺🇸 🏥 Hyflock, 美 의료기관 Bridgeway 500GB+ 탈취 주장(미확인)</title>
 <link>https://www.ransomware.live/id/QnJpZGdld2F5LCBJbmMuIERhdGEgQnJlYWNoQEhZRkxPQ0s</link>
@@ -85,22 +101,6 @@
 <pubDate>Wed, 23 Dec 2026 09:39:16 +0900</pubDate>
 <category>라디오코리아</category>
 <description><![CDATA[외부 신원확인 업체 해킹으로 여권·신분증·본인 확인용 얼굴 사진이 노출됐을 가능성이 제기됐습니다. 미 국무부는 정부 발급 시스템 침해는 없다고 밝혔습니다.]]></description>
-</item>
-<item>
-<title>🌐 🪙 카사(Casa), 구독 시스템 해킹으로 고객 이메일 유출</title>
-<link>https://news.google.com/rss/articles/CBMicEFVX3lxTE1qeVdBLVJWUWdVdG92UUpzbXRxZUVkd1RHUTNlV3NLSzNaOWJzdVJNSmdfbmNkQVlVM2hEb3dmLTUyQXZFanUtY21YaEVaVW0zcUUwSFJnd0VmaV8wVHhOSHRJeTZqdDB5SXcycFd2Y1c?oc=5</link>
-<guid isPermaLink="false">https://news.google.com/rss/articles/CBMicEFVX3lxTE1qeVdBLVJWUWdVdG92UUpzbXRxZUVkd1RHUTNlV3NLSzNaOWJzdVJNSmdfbmNkQVlVM2hEb3dmLTUyQXZFanUtY21YaEVaVW0zcUUwSFJnd0VmaV8wVHhOSHRJeTZqdDB5SXcycFd2Y1c?oc=5</guid>
-<pubDate>Wed, 23 Dec 2026 08:24:26 +0900</pubDate>
-<category>블록체인투데이</category>
-<description><![CDATA[카사(Casa)가 구독 시스템 해킹으로 고객 이메일이 유출됐다며 표적 피싱 주의를 당부했습니다.]]></description>
-</item>
-<item>
-<title>🇯🇵 🏦 日 대형 보험사 솜포(Sompo), 2,760만 건 유출 경고</title>
-<link>https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/</link>
-<guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/</guid>
-<pubDate>Wed, 23 Dec 2026 07:39:29 +0900</pubDate>
-<category>BleepingComputer</category>
-<description><![CDATA[일본 대형 보험사 솜포(Sompo)가 2,760만 건의 기록이 노출된 침해사고를 경고했습니다.]]></description>
 </item>
 </channel>
 </rss>
