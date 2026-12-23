@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Wed, 23 Dec 2026 15:24:29 +0900</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 15:54:29 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇯🇵 🏨 세이부·프린스 호텔즈 위탁 예약 시스템 침해…1,800건 유출 가능성</title>
+<link>https://news.google.com/rss/articles/CBMia0FVX3lxTE55U1p0VXpLX0R2VTJVV1ZLUnBKLVFOME16LXFDelo5YTM3elV5NGdnamlVRG10XzNVWkM2bjlkM2ZPMm9BX0dkcnJ2MjhMZmRkNzJCTGc2VTJRVC05M2gyRDV4VWZPc1JSU1pJ0gFvQVVfeXFMT05GV1lDWlpEaHFkS29WaDNrMEZUYnQ3UUh2Rnh6ZkRnRU9tRXBfbjFKbnJKMS1ibUJzVHZPa0JuYzN6bDFaekp2Z2h0QTBxdkV6TW9OTDBlOWU3SEdwLThPTTUxVzF4VWRKS05reEdZ?oc=5</link>
+<guid isPermaLink="false">https://news.google.com/rss/articles/CBMia0FVX3lxTE55U1p0VXpLX0R2VTJVV1ZLUnBKLVFOME16LXFDelo5YTM3elV5NGdnamlVRG10XzNVWkM2bjlkM2ZPMm9BX0dkcnJ2MjhMZmRkNzJCTGc2VTJRVC05M2gyRDV4VWZPc1JSU1pJ0gFvQVVfeXFMT05GV1lDWlpEaHFkS29WaDNrMEZUYnQ3UUh2Rnh6ZkRnRU9tRXBfbjFKbnJKMS1ibUJzVHZPa0JuYzN6bDFaekp2Z2h0QTBxdkV6TW9OTDBlOWU3SEdwLThPTTUxVzF4VWRKS05reEdZ?oc=5</guid>
+<pubDate>Wed, 23 Dec 2026 15:54:29 +0900</pubDate>
+<category>글로벌E</category>
+<description><![CDATA[일본 세이부·프린스 호텔즈의 위탁 예약 시스템이 침해돼 약 1,800건의 정보가 유출됐을 가능성이 보도됐어요.]]></description>
+</item>
 <item>
 <title>🇰🇷 💳 [후속] 한국신용카드결제(KOCES) 침해…서울백병원 환자정보·암호화 카드번호 복호화 함수 실행</title>
 <link>https://www.startuptoday.co.kr/news/articleView.html?idxno=822914</link>
@@ -93,14 +101,6 @@
 <pubDate>Wed, 23 Dec 2026 10:54:15 +0900</pubDate>
 <category>데일리시큐</category>
 <description><![CDATA[카스퍼스키가 벨라루스에서 실버폭스(Silver Fox)의 텔레그램 피싱 캠페인을 탐지했습니다. 악성 압축파일 내 LNK 파일 실행 시 난독화 PowerShell을 거쳐 밸리 RAT를 설치하며 CIS·아시아 확산 가능성이 제기됐습니다.]]></description>
-</item>
-<item>
-<title>🇯🇵 🛒 스타벅스 재팬, 회원 사이트 해킹…고객정보 유출 가능성</title>
-<link>https://news.google.com/rss/articles/CBMiYEFVX3lxTFBLc3JqQm5hVmZMMEtJV2wwTEN2cU9CMWJwMTA1ZW1ZcnQ5aVRFSUUzalYzcTA0djY4Z2ZlZFdXclhGUTJPbW9BQ3NMMGUwMFV6NTRtVU5iWHpwdUw4UXlFaw?oc=5</link>
-<guid isPermaLink="false">https://news.google.com/rss/articles/CBMiYEFVX3lxTFBLc3JqQm5hVmZMMEtJV2wwTEN2cU9CMWJwMTA1ZW1ZcnQ5aVRFSUUzalYzcTA0djY4Z2ZlZFdXclhGUTJPbW9BQ3NMMGUwMFV6NTRtVU5iWHpwdUw4UXlFaw?oc=5</guid>
-<pubDate>Wed, 23 Dec 2026 10:39:21 +0900</pubDate>
-<category>시큐리티팩트</category>
-<description><![CDATA[스타벅스 재팬 회원 사이트 해킹으로 고객 개인정보 유출 가능성이 제기됐습니다.]]></description>
 </item>
 </channel>
 </rss>
