@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Thu, 24 Dec 2026 02:09:37 +0900</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 02:24:59 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇺🇸 🏢 Paradox, 美 글로벌 대형 로펌 Morgan Lewis 3.7GB 탈취 주장(미확인)</title>
+<link>https://www.ransomware.live/id/TW9yZ2FuIExld2lzQFBhcmFkb3g</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/TW9yZ2FuIExld2lzQFBhcmFkb3g</guid>
+<pubDate>Thu, 24 Dec 2026 02:24:59 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[신생 랜섬웨어 그룹 Paradox가 미국 대형 로펌 Morgan, Lewis & Bockius LLP(변호사 2,200여 명) 데이터 3.7GB 탈취를 주장했습니다. 독립 검증은 아직 이뤄지지 않았습니다.]]></description>
+</item>
 <item>
 <title>🇩🇪 🏭 Ivy Glimmer, 獨 대형 스낵 제조사 Intersnack Group 3TB 탈취 주장(미확인)</title>
 <link>https://www.ransomware.live/id/SW50ZXJzbmFjayBHcm91cEBJdnkgR2xpbW1lcg</link>
@@ -93,14 +101,6 @@
 <pubDate>Wed, 23 Dec 2026 23:10:06 +0900</pubDate>
 <category>BleepingComputer</category>
 <description><![CDATA[2015년 4월 이전 가입자 DB와 소스코드가 탈취돼 이메일·비밀번호 해시·개발자 키 등이 노출됐어요. 이후 계정은 무사하며 구 비밀번호는 비활성화됐어요.]]></description>
-</item>
-<item>
-<title>🌐 💳 도지코인 브리지 해킹에 4,000만개 유출…공식 계정 경고</title>
-<link>https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9Cd2RTM1lLUmduaDhiVGZCcWlSbmNfd2VMX1A1NURlZzRJNmdNVXNxT2Z1T1hnZmJKSHdzdFhNQjlWY3ZSTld4dTBoYmJDVzNiSE5COVh0MkZHN0xTaHVXdDllbHNpeVk?oc=5</link>
-<guid isPermaLink="false">https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9Cd2RTM1lLUmduaDhiVGZCcWlSbmNfd2VMX1A1NURlZzRJNmdNVXNxT2Z1T1hnZmJKSHdzdFhNQjlWY3ZSTld4dTBoYmJDVzNiSE5COVh0MkZHN0xTaHVXdDllbHNpeVk?oc=5</guid>
-<pubDate>Wed, 23 Dec 2026 22:39:29 +0900</pubDate>
-<category>제민일보</category>
-<description><![CDATA[비공식 도지코인 브리지 해킹으로 약 4,000만 DOGE가 유출됐어요. 도지코인 공식 계정은 공식 브리지가 없다며 이용자 주의를 당부했어요.]]></description>
 </item>
 </channel>
 </rss>
