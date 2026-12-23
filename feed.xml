@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Thu, 24 Dec 2026 00:24:36 +0900</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 00:39:25 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇨🇦 💻 캐나다 사이버보안센터, HPE iLO 5·6 인증 우회 취약점 권고(AV26-1298)</title>
+<link>https://cyber.gc.ca/en/alerts-advisories/hpe-security-advisory-av26-1298</link>
+<guid isPermaLink="false">https://cyber.gc.ca/en/alerts-advisories/hpe-security-advisory-av26-1298</guid>
+<pubDate>Thu, 24 Dec 2026 00:39:25 +0900</pubDate>
+<category>Canadian Centre for Cyber Security</category>
+<description><![CDATA[HPE Integrated Lights-Out(iLO 5·6)의 IPMI 인증 우회 취약점(HPESBHF05205)이 공지됐습니다. 해당 버전(1.25.02/1.79/3.22 이하) 관리자는 즉시 업데이트가 필요합니다.]]></description>
+</item>
 <item>
 <title>🌐 🏥 Everstake, 의료 분야(nh*****c.com) 1.03TB 탈취 주장(미확인)</title>
 <link>https://www.ransomware.live/id/bmgqKioqKmMuY29tQGV2ZXJzdGFrZQ</link>
@@ -93,14 +101,6 @@
 <pubDate>Wed, 23 Dec 2026 19:40:25 +0900</pubDate>
 <category>BleepingComputer</category>
 <description><![CDATA[비인증 샌드박스 탈출(CVE-2026-138442) 실제 악용. CISA KEV 등재, 美 연방기관 금요일까지 조치 명령.]]></description>
-</item>
-<item>
-<title>🇩🇪 🏛️ Aurora, 獨 연방고용청 부동산 자회사 400GB 탈취 주장(미확인)</title>
-<link>https://www.ransomware.live/id/QkkgTWFuYWdlbWVudCBHbWJIQGF1cm9yYQ</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/QkkgTWFuYWdlbWVudCBHbWJIQGF1cm9yYQ</guid>
-<pubDate>Wed, 23 Dec 2026 18:54:43 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[독일 연방고용청(BA) 자회사 BI Management(GBI)에서 약 400GB 탈취 주장(미확인).]]></description>
 </item>
 </channel>
 </rss>
