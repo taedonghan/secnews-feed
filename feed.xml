@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Wed, 23 Dec 2026 14:39:37 +0900</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 15:24:29 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 💳 [후속] 한국신용카드결제(KOCES) 침해…서울백병원 환자정보·암호화 카드번호 복호화 함수 실행</title>
+<link>https://www.startuptoday.co.kr/news/articleView.html?idxno=822914</link>
+<guid isPermaLink="false">https://www.startuptoday.co.kr/news/articleView.html?idxno=822914</guid>
+<pubDate>Wed, 23 Dec 2026 15:24:29 +0900</pubDate>
+<category>오늘경제</category>
+<description><![CDATA[SmartRPA에 12일 무단 접근이 발생해 나흘 뒤 인지했으며, 서울백병원 환자번호·이름과 휴대전화번호·카드번호 등이 유출됐고 복호화 관련 함수 실행도 확인됐어요.]]></description>
+</item>
 <item>
 <title>🇰🇷 💳 [단독] 한국신용카드결제 개인정보 유출…환자 이름·번호 노출</title>
 <link>https://news.google.com/rss/articles/CBMiWkFVX3lxTFBsOHNMdndZSV90U1JhQWVUS3BOWTNiX2t2MG8tZlZhekVDazRaamgwYnZjbkRIT2tNQmlSZmVjN2FBRm16RkZieFJGNFZxLXZKbjVjWFNLQmhrQQ?oc=5</link>
@@ -93,14 +101,6 @@
 <pubDate>Wed, 23 Dec 2026 10:39:21 +0900</pubDate>
 <category>시큐리티팩트</category>
 <description><![CDATA[스타벅스 재팬 회원 사이트 해킹으로 고객 개인정보 유출 가능성이 제기됐습니다.]]></description>
-</item>
-<item>
-<title>🇪🇸 🏛️ 스페인 교통총국 사이버 공격…‘miDGT’ 앱·민원 포털 중단</title>
-<link>https://www.boannews.com/news/articleView.html?idxno=148157</link>
-<guid isPermaLink="false">https://www.boannews.com/news/articleView.html?idxno=148157</guid>
-<pubDate>Wed, 23 Dec 2026 10:39:20 +0900</pubDate>
-<category>보안뉴스</category>
-<description><![CDATA[스페인 교통총국(DGT)이 사이버 공격을 받아 모바일 운전면허 앱 'miDGT' 동기화와 온라인 민원 포털 접속이 중단됐습니다. 공격 종류와 유출 여부는 비공개이며 단계적 복구 중입니다.]]></description>
 </item>
 </channel>
 </rss>
