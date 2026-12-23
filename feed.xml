@@ -4,8 +4,24 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Wed, 23 Dec 2026 22:09:27 +0900</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 22:39:28 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🌐 💳 도지코인 브리지 해킹에 4,000만개 유출…공식 계정 경고</title>
+<link>https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9Cd2RTM1lLUmduaDhiVGZCcWlSbmNfd2VMX1A1NURlZzRJNmdNVXNxT2Z1T1hnZmJKSHdzdFhNQjlWY3ZSTld4dTBoYmJDVzNiSE5COVh0MkZHN0xTaHVXdDllbHNpeVk?oc=5</link>
+<guid isPermaLink="false">https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9Cd2RTM1lLUmduaDhiVGZCcWlSbmNfd2VMX1A1NURlZzRJNmdNVXNxT2Z1T1hnZmJKSHdzdFhNQjlWY3ZSTld4dTBoYmJDVzNiSE5COVh0MkZHN0xTaHVXdDllbHNpeVk?oc=5</guid>
+<pubDate>Wed, 23 Dec 2026 22:39:29 +0900</pubDate>
+<category>제민일보</category>
+<description><![CDATA[비공식 도지코인 브리지 해킹으로 약 4,000만 DOGE가 유출됐어요. 도지코인 공식 계정은 공식 브리지가 없다며 이용자 주의를 당부했어요.]]></description>
+</item>
+<item>
+<title>🇰🇷 🏭 [후속] 한전, 지난달 해킹으로 비공개 군사자료 6건 유출 확인</title>
+<link>https://www.yna.co.kr/view/AKR20261223181400003</link>
+<guid isPermaLink="false">https://www.yna.co.kr/view/AKR20261223181400003</guid>
+<pubDate>Wed, 23 Dec 2026 22:39:28 +0900</pubDate>
+<category>연합뉴스</category>
+<description><![CDATA[군 관련 자료 466건 중 공군 연계 전력 수전설비 배치도 5건·설계도면 1건이 유출됐어요. 한전은 사과와 함께 해외 IP 차단·AI 탐지체계를 도입했어요.]]></description>
+</item>
 <item>
 <title>🇺🇸 💻 [후속] Redis, 탈취 자격증명 실제 비인가 접근 확인</title>
 <link>https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html</link>
@@ -85,22 +101,6 @@
 <pubDate>Wed, 23 Dec 2026 18:39:49 +0900</pubDate>
 <category>Ransomware.live</category>
 <description><![CDATA[스위스 Adecco Group과 美 Neurocrine Biosciences 동시 등재(공개 시한 26일 09:10 UTC, 규모 미공개).]]></description>
-</item>
-<item>
-<title>🇰🇷 💻 리벨리온 시스템 비인가 접근…ID·이름·비밀번호 해시값 등 유출</title>
-<link>https://news.google.com/rss/articles/CBMia0FVX3lxTE5QRlNkU1NtU2N0NDJObEZpLUdQREtXYTVfWDRPWnhCY093NXEycktXM085aDZSMlhvWEJ2NTBwSElCNmt0c3N2MDlLN1FXZ1RGb0Fncm1Bc2RuTzB2ZTVQc3RSdUVaMnVpeEZn0gFvQVVfeXFMUHQyNXkxTlE2bUhJdmhfTHpMdW1wQ1BIaFJjclg4VXotc21tTW43RzJMckdkazI5TjdDOVFUZ0wwZThqN3lycEZEcFJuVGVrdUNyZHZjMGlFNmlvNk9HbDA2a2lFUzBNSm5oNFljVF9R?oc=5</link>
-<guid isPermaLink="false">https://news.google.com/rss/articles/CBMia0FVX3lxTE5QRlNkU1NtU2N0NDJObEZpLUdQREtXYTVfWDRPWnhCY093NXEycktXM085aDZSMlhvWEJ2NTBwSElCNmt0c3N2MDlLN1FXZ1RGb0Fncm1Bc2RuTzB2ZTVQc3RSdUVaMnVpeEZn0gFvQVVfeXFMUHQyNXkxTlE2bUhJdmhfTHpMdW1wQ1BIaFJjclg4VXotc21tTW43RzJMckdkazI5TjdDOVFUZ0wwZThqN3lycEZEcFJuVGVrdUNyZHZjMGlFNmlvNk9HbDA2a2lFUzBNSm5oNFljVF9R?oc=5</guid>
-<pubDate>Wed, 23 Dec 2026 17:39:21 +0900</pubDate>
-<category>글로벌E</category>
-<description><![CDATA[글로벌E 보도에 따르면 리벨리온 시스템에 비인가 접근이 발생해 ID·이름·비밀번호 해시값 등이 유출됐습니다.]]></description>
-</item>
-<item>
-<title>🌐 💻 [후속] Ivanti 해킹 조직, MS 테넌트에 자체 앱 시크릿 심어 재접속</title>
-<link>https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html</link>
-<guid isPermaLink="false">https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html</guid>
-<pubDate>Wed, 23 Dec 2026 17:27:23 +0900</pubDate>
-<category>The Hacker News</category>
-<description><![CDATA[Storm-3429가 탈취한 Ivanti 자격증명으로 MS 테넌트 내 타 앱에 자체 시크릿을 추가해 재접속했으며, 일부 Azure 키·AKS 정보도 탈취됐습니다.]]></description>
 </item>
 </channel>
 </rss>
