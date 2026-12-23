@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Wed, 23 Dec 2026 10:54:15 +0900</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 11:24:19 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🏢 건라(Gunra), 커리어넷 해킹 주장…50GB 탈취 의혹(미확인)</title>
+<link>https://www.dailysecu.com/news/articleView.html?idxno=210452</link>
+<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210452</guid>
+<pubDate>Wed, 23 Dec 2026 11:24:19 +0900</pubDate>
+<category>데일리시큐</category>
+<description><![CDATA[랜섬웨어 조직 건라(Gunra)가 12월 22일 취업포털 '커리어' 운영사 커리어넷을 피해 명단에 등재하고 50GB 데이터 확보를 주장했습니다. 실제 침해·유출 및 개인정보 포함 여부는 아직 확인되지 않았습니다.]]></description>
+</item>
 <item>
 <title>🌐 💻 실버폭스 해킹조직, 텔레그램 피싱으로 '밸리 RAT' 유포 확대</title>
 <link>https://www.dailysecu.com/news/articleView.html?idxno=210451</link>
@@ -93,14 +101,6 @@
 <pubDate>Wed, 23 Dec 2026 06:09:49 +0900</pubDate>
 <category>Ransomware.live</category>
 <description><![CDATA[Kn0tt이 미국 로펌 West & Feinberg의 유언장 2만 건·신탁 3만3천 건 등 고객 자산·상속 문서 탈취를 주장했어요.]]></description>
-</item>
-<item>
-<title>🇺🇸 🏛️ Kn0tt, 美 앨라모고도시 파일 64만9천 개 탈취 주장(미확인)</title>
-<link>https://www.ransomware.live/id/Q2l0eSBvZiBBbGFtb2dvcmRvLCBOZXcgTWV4aWNvIChDT0EpQEtOMFRU</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/Q2l0eSBvZiBBbGFtb2dvcmRvLCBOZXcgTWV4aWNvIChDT0EpQEtOMFRU</guid>
-<pubDate>Wed, 23 Dec 2026 06:09:48 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[랜섬웨어 그룹 Kn0tt이 뉴멕시코주 앨라모고도시 파일서버·이메일 등 64만9,167개(경찰 수사 307GB 포함) 탈취를 주장했어요.]]></description>
 </item>
 </channel>
 </rss>
