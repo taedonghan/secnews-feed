@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Wed, 23 Dec 2026 23:10:06 +0900</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 23:39:32 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🌐 🎮 스타크래프트2 아케이드 접속 시 백도어·랜섬웨어 탐지 신고(미확인)</title>
+<link>https://www.gameshot.net/common/con_view.php?code=GA6b2bda6a54ae7</link>
+<guid isPermaLink="false">https://www.gameshot.net/common/con_view.php?code=GA6b2bda6a54ae7</guid>
+<pubDate>Wed, 23 Dec 2026 23:39:32 +0900</pubDate>
+<category>게임샷</category>
+<description><![CDATA[맵을 실행하지 않고 아케이드 탭만 열어도 배틀넷 캐시 폴더에 Bladabindi·WannaCrypt 계열 파일이 받아졌다는 신고가 북미·아시아 서버에서 이어졌어요. 실제 실행이나 서버 해킹 여부는 아직 확인되지 않았어요.]]></description>
+</item>
 <item>
 <title>🌐 🎮 인디 게임 마켓 itch.io 구 서버 해킹…2015년 이전 계정 4만3천 개 유출</title>
 <link>https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/</link>
@@ -93,14 +101,6 @@
 <pubDate>Wed, 23 Dec 2026 18:54:42 +0900</pubDate>
 <category>연합뉴스</category>
 <description><![CDATA[CCIJP 해킹으로 등록 기자 3만5천 명 개인정보 유출(카드정보 제외). 프낙 다르티·르클레르 등 유통업체도 연쇄 공격 피해.]]></description>
-</item>
-<item>
-<title>🇰🇷 🛒 홈플러스 해킹…재직 직원 8,600여 명 개인정보 유출</title>
-<link>https://biz.chosun.com/distribution/channel/2026/12/23/JLA7RVZLR5FPDHHRWPWLMCTXH4/</link>
-<guid isPermaLink="false">https://biz.chosun.com/distribution/channel/2026/12/23/JLA7RVZLR5FPDHHRWPWLMCTXH4/</guid>
-<pubDate>Wed, 23 Dec 2026 18:54:41 +0900</pubDate>
-<category>조선비즈</category>
-<description><![CDATA[20일 사내 시스템 침입으로 재직 직원 8,600~8,700명 이름·생년월일·연락처·암호화 비밀번호 유출(고객 정보 미확인).]]></description>
 </item>
 </channel>
 </rss>
