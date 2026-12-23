@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Thu, 24 Dec 2026 03:40:08 +0900</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 04:24:27 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🏢 Vexy ransomware, 서울 영등포구 Sunset Ripples Wedding 1.79TB 암호화 주장(미확인)</title>
+<link>https://www.ransomware.live/id/U3Vuc2V0IFJpcHBsZXMgV2VkZGluZ0BWZXh5IFJhbnNvbXdhcmU</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/U3Vuc2V0IFJpcHBsZXMgV2VkZGluZ0BWZXh5IFJhbnNvbXdhcmU</guid>
+<pubDate>Thu, 24 Dec 2026 04:24:27 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[랜섬웨어 그룹 Vexy가 서울 영등포구 소재 웨딩·스냅 사진 업체 Sunset Ripples Wedding의 데이터 1.79TB 암호화(유출 여부 불명)를 주장했습니다. 실제 피해 여부는 미확인입니다.]]></description>
+</item>
 <item>
 <title>🇺🇸 🏢 N0n, Alphabet·DoorDash·Lyft·HUMAN Security 등 21곳 동시 등재(미확인)</title>
 <link>https://www.ransomware.live/id/SFVNQU4gU2VjdXJpdHksIEluYy5ATjBu</link>
@@ -93,14 +101,6 @@
 <pubDate>Thu, 24 Dec 2026 01:39:24 +0900</pubDate>
 <category>Canadian Centre for Cyber Security</category>
 <description><![CDATA[Adobe Experience Manager(6.5·Forms)·DNG SDK·Photoshop 2026(27.11.2 이하)·2027(28.1 이하) 취약점이 공지됐습니다. 최신 보안 업데이트 적용이 권고됩니다.]]></description>
-</item>
-<item>
-<title>🇨🇦 💻 캐나다 사이버보안센터, PHP 8.2~8.6 보안 취약점 권고(AV26-1299)</title>
-<link>https://cyber.gc.ca/en/alerts-advisories/php-group-security-advisory-av26-1299</link>
-<guid isPermaLink="false">https://cyber.gc.ca/en/alerts-advisories/php-group-security-advisory-av26-1299</guid>
-<pubDate>Thu, 24 Dec 2026 00:54:38 +0900</pubDate>
-<category>Canadian Centre for Cyber Security</category>
-<description><![CDATA[PHP 8.2.37·8.3.38·8.4.29·8.5.14·8.6.1 미만 버전에 보안 취약점이 공지됐습니다. 캐나다 사이버보안센터는 최신 버전 업데이트를 권고했습니다.]]></description>
 </item>
 </channel>
 </rss>
