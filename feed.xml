@@ -4,8 +4,32 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Wed, 23 Dec 2026 11:24:19 +0900</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 11:39:24 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🎓 [후속] 교보문고 학회 해킹, 일부 평문 비밀번호 유출 확인</title>
+<link>https://www.dailysecu.com/news/articleView.html?idxno=210453</link>
+<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210453</guid>
+<pubDate>Wed, 23 Dec 2026 11:39:26 +0900</pubDate>
+<category>데일리시큐</category>
+<description><![CDATA[한국외국어교육학회 공지(교보문고 학술논문 명의)에 따르면 회원번호·아이디·온라인 논문투고 아이디 외에 일부 평문 상태의 비밀번호까지 유출된 것으로 확인됐습니다.]]></description>
+</item>
+<item>
+<title>🇰🇷 🛒 [후속] 스마트카라, 해킹된 A/S 시스템 영구 폐쇄·고객정보 파기 결정</title>
+<link>https://www.dailysecu.com/news/articleView.html?idxno=210454</link>
+<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210454</guid>
+<pubDate>Wed, 23 Dec 2026 11:39:25 +0900</pubDate>
+<category>데일리시큐</category>
+<description><![CDATA[스마트카라는 2022.1.1~2026.9.11 A/S 신청 고객의 이름·휴대전화·주소·문의 내용 등이 유출됐다고 사과하고, 기존 A/S 접수 시스템 영구 폐쇄와 보관 고객정보 파기를 결정했습니다.]]></description>
+</item>
+<item>
+<title>🇰🇷 💻 [단독] KT클라우드 기업용 업무 서비스 고객정보 유출…비이용자도 영향권</title>
+<link>https://www.mydaily.co.kr/page/view/2026122311002356621</link>
+<guid isPermaLink="false">https://www.mydaily.co.kr/page/view/2026122311002356621</guid>
+<pubDate>Wed, 23 Dec 2026 11:39:24 +0900</pubDate>
+<category>마이데일리</category>
+<description><![CDATA[5,000여 고객사·이용자 45만 명이 쓰는 KT클라우드 업무 오피스 서비스에서 개인 고객정보 일부 유출이 확인됐습니다. '초기 진압 완료' 설명과 달리 실제 유출이 발생했고 비이용자도 영향권에 포함됐습니다.]]></description>
+</item>
 <item>
 <title>🇰🇷 🏢 건라(Gunra), 커리어넷 해킹 주장…50GB 탈취 의혹(미확인)</title>
 <link>https://www.dailysecu.com/news/articleView.html?idxno=210452</link>
@@ -77,30 +101,6 @@
 <pubDate>Wed, 23 Dec 2026 06:39:40 +0900</pubDate>
 <category>BleepingComputer</category>
 <description><![CDATA[호주 IT 유통사 Dicker Data의 Microsoft Cloud Partner 환경이 해커에 의해 침해됐다고 BleepingComputer가 보도했어요.]]></description>
-</item>
-<item>
-<title>🇸🇬 💻 Whitearmor, 보안기업 CloudSEK 내부 스택·자격증명 탈취 주장(미확인)</title>
-<link>https://www.ransomware.live/id/Q3JhY2tzIGluIHRoZSBDbG91ZC4uLi5AV2hpdGVhcm1vcg</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/Q3JhY2tzIGluIHRoZSBDbG91ZC4uLi5AV2hpdGVhcm1vcg</guid>
-<pubDate>Wed, 23 Dec 2026 06:25:32 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[Whitearmor 그룹이 싱가포르 사이버 보안 인텔리전스 기업 CloudSEK의 내부 서비스 143개·환경변수·AWS 자격증명 탈취를 주장했어요.]]></description>
-</item>
-<item>
-<title>🇺🇸 🎓 Kn0tt, 美 메노미니 인디언 교육구 내부·학생 자료 탈취 주장(미확인)</title>
-<link>https://www.ransomware.live/id/TWVub21pbmVlIEluZGlhbiBTY2hvb2wgRGlzdHJpY3QgKE1JU0QpQEtOMFRU</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/TWVub21pbmVlIEluZGlhbiBTY2hvb2wgRGlzdHJpY3QgKE1JU0QpQEtOMFRU</guid>
-<pubDate>Wed, 23 Dec 2026 06:09:50 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[Kn0tt이 미국 메노미니 인디언 교육구(MISD)의 예산·인사·학생 지원(504 계획) 기록 및 서버 백업 탈취를 주장했어요.]]></description>
-</item>
-<item>
-<title>🇺🇸 🏢 Kn0tt, 美 로펌 WFLAW 유언·신탁 문서 탈취 주장(미확인)</title>
-<link>https://www.ransomware.live/id/V2VzdCAmIEZlaW5iZXJnLCBQLkMuIChXRkxBVylAS04wVFQ</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/V2VzdCAmIEZlaW5iZXJnLCBQLkMuIChXRkxBVylAS04wVFQ</guid>
-<pubDate>Wed, 23 Dec 2026 06:09:49 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[Kn0tt이 미국 로펌 West & Feinberg의 유언장 2만 건·신탁 3만3천 건 등 고객 자산·상속 문서 탈취를 주장했어요.]]></description>
 </item>
 </channel>
 </rss>
