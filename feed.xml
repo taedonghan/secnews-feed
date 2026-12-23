@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Wed, 23 Dec 2026 17:39:21 +0900</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 18:39:49 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🌐 🏢 Falcon 랜섬웨어, 아데코·뉴로크라인 동시 등재(미확인)</title>
+<link>https://www.ransomware.live/id/QWRlY2NvIEdyb3VwIEFHQEZhbGNvbg</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/QWRlY2NvIEdyb3VwIEFHQEZhbGNvbg</guid>
+<pubDate>Wed, 23 Dec 2026 18:39:49 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[스위스 Adecco Group과 美 Neurocrine Biosciences 동시 등재(공개 시한 26일 09:10 UTC, 규모 미공개).]]></description>
+</item>
 <item>
 <title>🇰🇷 💻 리벨리온 시스템 비인가 접근…ID·이름·비밀번호 해시값 등 유출</title>
 <link>https://news.google.com/rss/articles/CBMia0FVX3lxTE5QRlNkU1NtU2N0NDJObEZpLUdQREtXYTVfWDRPWnhCY093NXEycktXM085aDZSMlhvWEJ2NTBwSElCNmt0c3N2MDlLN1FXZ1RGb0Fncm1Bc2RuTzB2ZTVQc3RSdUVaMnVpeEZn0gFvQVVfeXFMUHQyNXkxTlE2bUhJdmhfTHpMdW1wQ1BIaFJjclg4VXotc21tTW43RzJMckdkazI5TjdDOVFUZ0wwZThqN3lycEZEcFJuVGVrdUNyZHZjMGlFNmlvNk9HbDA2a2lFUzBNSm5oNFljVF9R?oc=5</link>
@@ -93,14 +101,6 @@
 <pubDate>Wed, 23 Dec 2026 14:24:31 +0900</pubDate>
 <category>CNA</category>
 <description><![CDATA[CapitaLand 리워드 앱에 비인가 접근이 발생해 이름·이메일·휴대전화번호 유출과 무단 e-바우처 사용이 확인됐어요.]]></description>
-</item>
-<item>
-<title>🇺🇸 🏥 Hyflock, 美 의료기관 Bridgeway 500GB+ 탈취 주장(미확인)</title>
-<link>https://www.ransomware.live/id/QnJpZGdld2F5LCBJbmMuIERhdGEgQnJlYWNoQEhZRkxPQ0s</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/QnJpZGdld2F5LCBJbmMuIERhdGEgQnJlYWNoQEhZRkxPQ0s</guid>
-<pubDate>Wed, 23 Dec 2026 13:39:27 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[美 일리노이주 정신건강·의료기관 Bridgeway의 의료정보(PHI)·재무 데이터 500GB 이상 탈취를 주장했어요. 실제 유출 여부는 미확인 상태예요.]]></description>
 </item>
 </channel>
 </rss>
