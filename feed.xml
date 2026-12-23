@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Wed, 23 Dec 2026 14:24:32 +0900</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 14:39:37 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 💳 [단독] 한국신용카드결제 개인정보 유출…환자 이름·번호 노출</title>
+<link>https://news.google.com/rss/articles/CBMiWkFVX3lxTFBsOHNMdndZSV90U1JhQWVUS3BOWTNiX2t2MG8tZlZhekVDazRaamgwYnZjbkRIT2tNQmlSZmVjN2FBRm16RkZieFJGNFZxLXZKbjVjWFNLQmhrQQ?oc=5</link>
+<guid isPermaLink="false">https://news.google.com/rss/articles/CBMiWkFVX3lxTFBsOHNMdndZSV90U1JhQWVUS3BOWTNiX2t2MG8tZlZhekVDazRaamgwYnZjbkRIT2tNQmlSZmVjN2FBRm16RkZieFJGNFZxLXZKbjVjWFNLQmhrQQ?oc=5</guid>
+<pubDate>Wed, 23 Dec 2026 14:39:37 +0900</pubDate>
+<category>파이낸셜뉴스</category>
+<description><![CDATA[한국신용카드결제에서 개인정보 유출 사고가 발생해 환자 이름과 번호가 유출된 것으로 보도됐어요.]]></description>
+</item>
 <item>
 <title>🇺🇸 🏛️ [후속] AI 해킹에 美 캔자스주 재난 선포…실업급여 포털 폐쇄</title>
 <link>https://www.fntoday.co.kr/news/articleView.html?idxno=410620</link>
@@ -93,14 +101,6 @@
 <pubDate>Wed, 23 Dec 2026 10:39:20 +0900</pubDate>
 <category>보안뉴스</category>
 <description><![CDATA[스페인 교통총국(DGT)이 사이버 공격을 받아 모바일 운전면허 앱 'miDGT' 동기화와 온라인 민원 포털 접속이 중단됐습니다. 공격 종류와 유출 여부는 비공개이며 단계적 복구 중입니다.]]></description>
-</item>
-<item>
-<title>🌐 🏢 [후속] 부킹닷컴 협력사 침해, 여권·신분증·얼굴 사진 노출 가능성</title>
-<link>https://www.radiokorea.com/news/article.php?uid=513538</link>
-<guid isPermaLink="false">https://www.radiokorea.com/news/article.php?uid=513538</guid>
-<pubDate>Wed, 23 Dec 2026 09:39:16 +0900</pubDate>
-<category>라디오코리아</category>
-<description><![CDATA[외부 신원확인 업체 해킹으로 여권·신분증·본인 확인용 얼굴 사진이 노출됐을 가능성이 제기됐습니다. 미 국무부는 정부 발급 시스템 침해는 없다고 밝혔습니다.]]></description>
 </item>
 </channel>
 </rss>
