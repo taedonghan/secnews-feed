@@ -4,8 +4,32 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Wed, 23 Dec 2026 18:39:49 +0900</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 18:54:41 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇩🇪 🏛️ Aurora, 獨 연방고용청 부동산 자회사 400GB 탈취 주장(미확인)</title>
+<link>https://www.ransomware.live/id/QkkgTWFuYWdlbWVudCBHbWJIQGF1cm9yYQ</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/QkkgTWFuYWdlbWVudCBHbWJIQGF1cm9yYQ</guid>
+<pubDate>Wed, 23 Dec 2026 18:54:43 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[독일 연방고용청(BA) 자회사 BI Management(GBI)에서 약 400GB 탈취 주장(미확인).]]></description>
+</item>
+<item>
+<title>🇫🇷 📰 프랑스 기자증위원회 해킹으로 3만5천 명 유출…유통사도 잇단 피해</title>
+<link>https://www.yna.co.kr/view/AKR20261223170300081</link>
+<guid isPermaLink="false">https://www.yna.co.kr/view/AKR20261223170300081</guid>
+<pubDate>Wed, 23 Dec 2026 18:54:42 +0900</pubDate>
+<category>연합뉴스</category>
+<description><![CDATA[CCIJP 해킹으로 등록 기자 3만5천 명 개인정보 유출(카드정보 제외). 프낙 다르티·르클레르 등 유통업체도 연쇄 공격 피해.]]></description>
+</item>
+<item>
+<title>🇰🇷 🛒 홈플러스 해킹…재직 직원 8,600여 명 개인정보 유출</title>
+<link>https://biz.chosun.com/distribution/channel/2026/12/23/JLA7RVZLR5FPDHHRWPWLMCTXH4/</link>
+<guid isPermaLink="false">https://biz.chosun.com/distribution/channel/2026/12/23/JLA7RVZLR5FPDHHRWPWLMCTXH4/</guid>
+<pubDate>Wed, 23 Dec 2026 18:54:41 +0900</pubDate>
+<category>조선비즈</category>
+<description><![CDATA[20일 사내 시스템 침입으로 재직 직원 8,600~8,700명 이름·생년월일·연락처·암호화 비밀번호 유출(고객 정보 미확인).]]></description>
+</item>
 <item>
 <title>🌐 🏢 Falcon 랜섬웨어, 아데코·뉴로크라인 동시 등재(미확인)</title>
 <link>https://www.ransomware.live/id/QWRlY2NvIEdyb3VwIEFHQEZhbGNvbg</link>
@@ -77,30 +101,6 @@
 <pubDate>Wed, 23 Dec 2026 15:24:29 +0900</pubDate>
 <category>오늘경제</category>
 <description><![CDATA[SmartRPA에 12일 무단 접근이 발생해 나흘 뒤 인지했으며, 서울백병원 환자번호·이름과 휴대전화번호·카드번호 등이 유출됐고 복호화 관련 함수 실행도 확인됐어요.]]></description>
-</item>
-<item>
-<title>🇰🇷 💳 [단독] 한국신용카드결제 개인정보 유출…환자 이름·번호 노출</title>
-<link>https://news.google.com/rss/articles/CBMiWkFVX3lxTFBsOHNMdndZSV90U1JhQWVUS3BOWTNiX2t2MG8tZlZhekVDazRaamgwYnZjbkRIT2tNQmlSZmVjN2FBRm16RkZieFJGNFZxLXZKbjVjWFNLQmhrQQ?oc=5</link>
-<guid isPermaLink="false">https://news.google.com/rss/articles/CBMiWkFVX3lxTFBsOHNMdndZSV90U1JhQWVUS3BOWTNiX2t2MG8tZlZhekVDazRaamgwYnZjbkRIT2tNQmlSZmVjN2FBRm16RkZieFJGNFZxLXZKbjVjWFNLQmhrQQ?oc=5</guid>
-<pubDate>Wed, 23 Dec 2026 14:39:37 +0900</pubDate>
-<category>파이낸셜뉴스</category>
-<description><![CDATA[한국신용카드결제에서 개인정보 유출 사고가 발생해 환자 이름과 번호가 유출된 것으로 보도됐어요.]]></description>
-</item>
-<item>
-<title>🇺🇸 🏛️ [후속] AI 해킹에 美 캔자스주 재난 선포…실업급여 포털 폐쇄</title>
-<link>https://www.fntoday.co.kr/news/articleView.html?idxno=410620</link>
-<guid isPermaLink="false">https://www.fntoday.co.kr/news/articleView.html?idxno=410620</guid>
-<pubDate>Wed, 23 Dec 2026 14:24:32 +0900</pubDate>
-<category>파이낸스투데이</category>
-<description><![CDATA[AI 활용 해킹으로 캔자스주가 재난을 선포하고 포털을 폐쇄해 수천 명 지급이 지연 중이에요. 표적은 최소 30개 주로 늘었어요.]]></description>
-</item>
-<item>
-<title>🇸🇬 🛒 싱가포르 CapitaStar 앱 해킹…정보 유출·바우처 무단 사용</title>
-<link>https://www.channelnewsasia.com/singapore/capitaland-capitastar-app-cybersecurity-incident-6733361</link>
-<guid isPermaLink="false">https://www.channelnewsasia.com/singapore/capitaland-capitastar-app-cybersecurity-incident-6733361</guid>
-<pubDate>Wed, 23 Dec 2026 14:24:31 +0900</pubDate>
-<category>CNA</category>
-<description><![CDATA[CapitaLand 리워드 앱에 비인가 접근이 발생해 이름·이메일·휴대전화번호 유출과 무단 e-바우처 사용이 확인됐어요.]]></description>
 </item>
 </channel>
 </rss>
