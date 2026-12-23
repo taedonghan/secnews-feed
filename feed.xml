@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Thu, 24 Dec 2026 06:10:43 +0900</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 06:54:42 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇬🇧 🏛️ Metaencryptor, 英 포렌식 업체 Detego Global 169GB 탈취 주장(미확인)</title>
+<link>https://www.ransomware.live/id/RGV0ZWdvIEdsb2JhbEBtZXRhZW5jcnlwdG9y</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/RGV0ZWdvIEdsb2JhbEBtZXRhZW5jcnlwdG9y</guid>
+<pubDate>Thu, 24 Dec 2026 06:54:42 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[군·법집행·정보기관용 디지털 포렌식 솔루션 업체를 대상으로 169GB 탈취를 주장하며 12월 30일 공개를 예고했다.]]></description>
+</item>
 <item>
 <title>🇯🇵 🛒 카시오, Yotpo 해킹 여파로 고객 기록 135만 건 노출 가능성 확인</title>
 <link>https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/</link>
@@ -93,14 +101,6 @@
 <pubDate>Thu, 24 Dec 2026 02:55:49 +0900</pubDate>
 <category>Ransomware.live</category>
 <description><![CDATA[Rhysida가 호주 행정 SW사 Merit Software의 고객 DB 10개·사서함(165GB) 탈취를 주장했습니다. 사모아 출입국 기록 50만 건·여권 스캔본 55만 장과 호주 지방의회 기록이 포함됐다고 주장했습니다.]]></description>
-</item>
-<item>
-<title>🇺🇸 💳 DigiCert·Barnes &amp; Noble 등 서드파티 스크립트 변조로 카드 스키머 감염</title>
-<link>https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/</link>
-<guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/</guid>
-<pubDate>Thu, 24 Dec 2026 02:55:48 +0900</pubDate>
-<category>BleepingComputer</category>
-<description><![CDATA[QuickFetch 공격 그룹이 TransPerfect OneLink 스크립트를 변조해 DigiCert 결제 페이지에서 카드번호·CVV·주소를 탈취했습니다. Clarip 스크립트 변조로 Barnes & Noble 등 5곳도 일시 영향을 받았습니다.]]></description>
 </item>
 </channel>
 </rss>
