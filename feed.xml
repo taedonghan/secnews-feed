@@ -4,8 +4,24 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Wed, 23 Dec 2026 15:54:29 +0900</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 16:24:33 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🏛️ 외교부 영사안전콜센터 해킹…전·현직 상담관 등 약 210명 정보 유출</title>
+<link>https://www.ajunews.com/view/20261223160635109</link>
+<guid isPermaLink="false">https://www.ajunews.com/view/20261223160635109</guid>
+<pubDate>Wed, 23 Dec 2026 16:24:34 +0900</pubDate>
+<category>아주경제</category>
+<description><![CDATA[SNS 상담시스템 외부 침입으로 인력 210명의 이름·아이디·암호화 비밀번호 등이 유출됐어요. 민원인 정보 유출은 없고 SNS 상담은 잠정 중단됐어요.]]></description>
+</item>
+<item>
+<title>🌐 🎣 '앤트로픽 비공개 채용' 미끼 피싱…기업 계정·2단계 인증 실시간 탈취</title>
+<link>https://www.yna.co.kr/view/AKR20261223136300017</link>
+<guid isPermaLink="false">https://www.yna.co.kr/view/AKR20261223136300017</guid>
+<pubDate>Wed, 23 Dec 2026 16:24:33 +0900</pubDate>
+<category>연합뉴스</category>
+<description><![CDATA[가짜 앤트로픽 채용 포털로 기업용 구글 계정과 OTP·번호 일치 승인까지 텔레그램 봇으로 실시간 탈취하는 피싱 캠페인이 포착됐어요.]]></description>
+</item>
 <item>
 <title>🇯🇵 🏨 세이부·프린스 호텔즈 위탁 예약 시스템 침해…1,800건 유출 가능성</title>
 <link>https://news.google.com/rss/articles/CBMia0FVX3lxTE55U1p0VXpLX0R2VTJVV1ZLUnBKLVFOME16LXFDelo5YTM3elV5NGdnamlVRG10XzNVWkM2bjlkM2ZPMm9BX0dkcnJ2MjhMZmRkNzJCTGc2VTJRVC05M2gyRDV4VWZPc1JSU1pJ0gFvQVVfeXFMT05GV1lDWlpEaHFkS29WaDNrMEZUYnQ3UUh2Rnh6ZkRnRU9tRXBfbjFKbnJKMS1ibUJzVHZPa0JuYzN6bDFaekp2Z2h0QTBxdkV6TW9OTDBlOWU3SEdwLThPTTUxVzF4VWRKS05reEdZ?oc=5</link>
@@ -85,22 +101,6 @@
 <pubDate>Wed, 23 Dec 2026 11:39:24 +0900</pubDate>
 <category>마이데일리</category>
 <description><![CDATA[5,000여 고객사·이용자 45만 명이 쓰는 KT클라우드 업무 오피스 서비스에서 개인 고객정보 일부 유출이 확인됐습니다. '초기 진압 완료' 설명과 달리 실제 유출이 발생했고 비이용자도 영향권에 포함됐습니다.]]></description>
-</item>
-<item>
-<title>🇰🇷 🏢 건라(Gunra), 커리어넷 해킹 주장…50GB 탈취 의혹(미확인)</title>
-<link>https://www.dailysecu.com/news/articleView.html?idxno=210452</link>
-<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210452</guid>
-<pubDate>Wed, 23 Dec 2026 11:24:19 +0900</pubDate>
-<category>데일리시큐</category>
-<description><![CDATA[랜섬웨어 조직 건라(Gunra)가 12월 22일 취업포털 '커리어' 운영사 커리어넷을 피해 명단에 등재하고 50GB 데이터 확보를 주장했습니다. 실제 침해·유출 및 개인정보 포함 여부는 아직 확인되지 않았습니다.]]></description>
-</item>
-<item>
-<title>🌐 💻 실버폭스 해킹조직, 텔레그램 피싱으로 '밸리 RAT' 유포 확대</title>
-<link>https://www.dailysecu.com/news/articleView.html?idxno=210451</link>
-<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210451</guid>
-<pubDate>Wed, 23 Dec 2026 10:54:15 +0900</pubDate>
-<category>데일리시큐</category>
-<description><![CDATA[카스퍼스키가 벨라루스에서 실버폭스(Silver Fox)의 텔레그램 피싱 캠페인을 탐지했습니다. 악성 압축파일 내 LNK 파일 실행 시 난독화 PowerShell을 거쳐 밸리 RAT를 설치하며 CIS·아시아 확산 가능성이 제기됐습니다.]]></description>
 </item>
 </channel>
 </rss>
