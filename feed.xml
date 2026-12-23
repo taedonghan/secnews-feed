@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Wed, 23 Dec 2026 08:24:26 +0900</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 09:39:16 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🌐 🏢 [후속] 부킹닷컴 협력사 침해, 여권·신분증·얼굴 사진 노출 가능성</title>
+<link>https://www.radiokorea.com/news/article.php?uid=513538</link>
+<guid isPermaLink="false">https://www.radiokorea.com/news/article.php?uid=513538</guid>
+<pubDate>Wed, 23 Dec 2026 09:39:16 +0900</pubDate>
+<category>라디오코리아</category>
+<description><![CDATA[외부 신원확인 업체 해킹으로 여권·신분증·본인 확인용 얼굴 사진이 노출됐을 가능성이 제기됐습니다. 미 국무부는 정부 발급 시스템 침해는 없다고 밝혔습니다.]]></description>
+</item>
 <item>
 <title>🌐 🪙 카사(Casa), 구독 시스템 해킹으로 고객 이메일 유출</title>
 <link>https://news.google.com/rss/articles/CBMicEFVX3lxTE1qeVdBLVJWUWdVdG92UUpzbXRxZUVkd1RHUTNlV3NLSzNaOWJzdVJNSmdfbmNkQVlVM2hEb3dmLTUyQXZFanUtY21YaEVaVW0zcUUwSFJnd0VmaV8wVHhOSHRJeTZqdDB5SXcycFd2Y1c?oc=5</link>
@@ -93,14 +101,6 @@
 <pubDate>Wed, 23 Dec 2026 05:24:44 +0900</pubDate>
 <category>Ransomware.live</category>
 <description><![CDATA[랜섬웨어 그룹 Global Secret Group이 미국 미시간주 포장재 제조사 Opus Packaging의 125GB(파일 19만3,717개)를 탈취했다고 주장했어요.]]></description>
-</item>
-<item>
-<title>🇬🇧 🏢 Whitearmor, 英 JBA Group 9.65GB 탈취 주장(미확인)</title>
-<link>https://www.ransomware.live/id/SkJBQ29uc3VsdGluZyAoSkJBIEdyb3VwKUBXaGl0ZWFybW9y</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/SkJBQ29uc3VsdGluZyAoSkJBIEdyb3VwKUBXaGl0ZWFybW9y</guid>
-<pubDate>Wed, 23 Dec 2026 05:10:14 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[랜섬웨어 그룹 Whitearmor가 영국 컨설팅사 JBA Group의 9.65GB(약 2,868만 줄, 이메일·암호화 비밀번호 포함)를 탈취하고 500만 달러를 요구했다고 주장했어요.]]></description>
 </item>
 </channel>
 </rss>
