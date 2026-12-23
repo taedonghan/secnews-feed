@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Wed, 23 Dec 2026 17:27:23 +0900</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 17:39:21 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 💻 리벨리온 시스템 비인가 접근…ID·이름·비밀번호 해시값 등 유출</title>
+<link>https://news.google.com/rss/articles/CBMia0FVX3lxTE5QRlNkU1NtU2N0NDJObEZpLUdQREtXYTVfWDRPWnhCY093NXEycktXM085aDZSMlhvWEJ2NTBwSElCNmt0c3N2MDlLN1FXZ1RGb0Fncm1Bc2RuTzB2ZTVQc3RSdUVaMnVpeEZn0gFvQVVfeXFMUHQyNXkxTlE2bUhJdmhfTHpMdW1wQ1BIaFJjclg4VXotc21tTW43RzJMckdkazI5TjdDOVFUZ0wwZThqN3lycEZEcFJuVGVrdUNyZHZjMGlFNmlvNk9HbDA2a2lFUzBNSm5oNFljVF9R?oc=5</link>
+<guid isPermaLink="false">https://news.google.com/rss/articles/CBMia0FVX3lxTE5QRlNkU1NtU2N0NDJObEZpLUdQREtXYTVfWDRPWnhCY093NXEycktXM085aDZSMlhvWEJ2NTBwSElCNmt0c3N2MDlLN1FXZ1RGb0Fncm1Bc2RuTzB2ZTVQc3RSdUVaMnVpeEZn0gFvQVVfeXFMUHQyNXkxTlE2bUhJdmhfTHpMdW1wQ1BIaFJjclg4VXotc21tTW43RzJMckdkazI5TjdDOVFUZ0wwZThqN3lycEZEcFJuVGVrdUNyZHZjMGlFNmlvNk9HbDA2a2lFUzBNSm5oNFljVF9R?oc=5</guid>
+<pubDate>Wed, 23 Dec 2026 17:39:21 +0900</pubDate>
+<category>글로벌E</category>
+<description><![CDATA[글로벌E 보도에 따르면 리벨리온 시스템에 비인가 접근이 발생해 ID·이름·비밀번호 해시값 등이 유출됐습니다.]]></description>
+</item>
 <item>
 <title>🌐 💻 [후속] Ivanti 해킹 조직, MS 테넌트에 자체 앱 시크릿 심어 재접속</title>
 <link>https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html</link>
@@ -93,14 +101,6 @@
 <pubDate>Wed, 23 Dec 2026 13:39:27 +0900</pubDate>
 <category>Ransomware.live</category>
 <description><![CDATA[美 일리노이주 정신건강·의료기관 Bridgeway의 의료정보(PHI)·재무 데이터 500GB 이상 탈취를 주장했어요. 실제 유출 여부는 미확인 상태예요.]]></description>
-</item>
-<item>
-<title>🌐 🛡️ 미·유럽 방산 공급사 130여 곳 AI 공격 표적…유럽 항공업체 서버 명령 실행 흔적</title>
-<link>https://www.dailysecu.com/news/articleView.html?idxno=210462</link>
-<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210462</guid>
-<pubDate>Wed, 23 Dec 2026 13:09:17 +0900</pubDate>
-<category>데일리시큐</category>
-<description><![CDATA[보안기업 헌트아이오(Hunt.io)가 공격자 작업환경 4곳에서 미·유럽 방산·항공우주 공급사 130여 곳 표적 명단과 AI 에이전트 운용 기록을 확인했으며, 유럽 항공우주 제조사 JFrog Artifactory 서버 명령 실행 흔적도 포착됐습니다.]]></description>
 </item>
 </channel>
 </rss>
