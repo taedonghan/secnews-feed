@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Wed, 23 Dec 2026 22:39:28 +0900</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 23:10:06 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🌐 🎮 인디 게임 마켓 itch.io 구 서버 해킹…2015년 이전 계정 4만3천 개 유출</title>
+<link>https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/</link>
+<guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/</guid>
+<pubDate>Wed, 23 Dec 2026 23:10:06 +0900</pubDate>
+<category>BleepingComputer</category>
+<description><![CDATA[2015년 4월 이전 가입자 DB와 소스코드가 탈취돼 이메일·비밀번호 해시·개발자 키 등이 노출됐어요. 이후 계정은 무사하며 구 비밀번호는 비활성화됐어요.]]></description>
+</item>
 <item>
 <title>🌐 💳 도지코인 브리지 해킹에 4,000만개 유출…공식 계정 경고</title>
 <link>https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9Cd2RTM1lLUmduaDhiVGZCcWlSbmNfd2VMX1A1NURlZzRJNmdNVXNxT2Z1T1hnZmJKSHdzdFhNQjlWY3ZSTld4dTBoYmJDVzNiSE5COVh0MkZHN0xTaHVXdDllbHNpeVk?oc=5</link>
@@ -93,14 +101,6 @@
 <pubDate>Wed, 23 Dec 2026 18:54:41 +0900</pubDate>
 <category>조선비즈</category>
 <description><![CDATA[20일 사내 시스템 침입으로 재직 직원 8,600~8,700명 이름·생년월일·연락처·암호화 비밀번호 유출(고객 정보 미확인).]]></description>
-</item>
-<item>
-<title>🌐 🏢 Falcon 랜섬웨어, 아데코·뉴로크라인 동시 등재(미확인)</title>
-<link>https://www.ransomware.live/id/QWRlY2NvIEdyb3VwIEFHQEZhbGNvbg</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/QWRlY2NvIEdyb3VwIEFHQEZhbGNvbg</guid>
-<pubDate>Wed, 23 Dec 2026 18:39:49 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[스위스 Adecco Group과 美 Neurocrine Biosciences 동시 등재(공개 시한 26일 09:10 UTC, 규모 미공개).]]></description>
 </item>
 </channel>
 </rss>
