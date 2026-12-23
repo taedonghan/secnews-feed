@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Wed, 23 Dec 2026 16:55:07 +0900</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 17:10:40 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🏦 [후속] KB국민은행, 해킹 후 모바일 인트라넷·메신저 접근 제한</title>
+<link>https://www.fnnews.com/news/202612231013265653</link>
+<guid isPermaLink="false">https://www.fnnews.com/news/202612231013265653</guid>
+<pubDate>Wed, 23 Dec 2026 17:10:40 +0900</pubDate>
+<category>파이낸셜뉴스</category>
+<description><![CDATA[9월 말 해킹 이후 야간·주말·해외 모바일 인트라넷 차단 및 사내 메신저 외부 사용을 전면 제한 중입니다(정상화 미정).]]></description>
+</item>
 <item>
 <title>🇰🇷 💻 개발 가이드 위장 악성 AI 스킬 2건 분석…에이전트 통한 정보탈취 시도</title>
 <link>https://www.dailysecu.com/news/articleView.html?idxno=210467</link>
@@ -93,14 +101,6 @@
 <pubDate>Wed, 23 Dec 2026 11:39:26 +0900</pubDate>
 <category>데일리시큐</category>
 <description><![CDATA[한국외국어교육학회 공지(교보문고 학술논문 명의)에 따르면 회원번호·아이디·온라인 논문투고 아이디 외에 일부 평문 상태의 비밀번호까지 유출된 것으로 확인됐습니다.]]></description>
-</item>
-<item>
-<title>🇰🇷 🛒 [후속] 스마트카라, 해킹된 A/S 시스템 영구 폐쇄·고객정보 파기 결정</title>
-<link>https://www.dailysecu.com/news/articleView.html?idxno=210454</link>
-<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210454</guid>
-<pubDate>Wed, 23 Dec 2026 11:39:25 +0900</pubDate>
-<category>데일리시큐</category>
-<description><![CDATA[스마트카라는 2022.1.1~2026.9.11 A/S 신청 고객의 이름·휴대전화·주소·문의 내용 등이 유출됐다고 사과하고, 기존 A/S 접수 시스템 영구 폐쇄와 보관 고객정보 파기를 결정했습니다.]]></description>
 </item>
 </channel>
 </rss>
