@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Wed, 23 Dec 2026 20:09:21 +0900</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 21:09:27 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🌐 📱 해외 뉴스 사이트 9곳서 아이폰 해킹 'DarkSword' 유포…지갑·비밀번호 탈취</title>
+<link>https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html</guid>
+<pubDate>Wed, 23 Dec 2026 21:09:27 +0900</pubDate>
+<category>The Hacker News</category>
+<description><![CDATA[UAE 칼리즈타임스 등 6개국 언론사 9곳의 변조된 JS를 통해 iOS 18.7.2 이하 아이폰을 노리는 Coruna·DarkSword 익스플로잇이 유포됐다. 감염 시 메시지·키체인 비밀번호·암호화폐 지갑을 탈취한다.]]></description>
+</item>
 <item>
 <title>🇺🇸 🏛️ Rhysida, 美 체스터필드 경찰서 1.84TB 탈취 주장(미확인)</title>
 <link>https://www.ransomware.live/id/Q2hlc3RlcmZpZWxkIFRvd25zaGlwIFBvbGljZSBEZXBhcnRtZW50QHJoeXNpZGE</link>
@@ -93,14 +101,6 @@
 <pubDate>Wed, 23 Dec 2026 17:10:40 +0900</pubDate>
 <category>파이낸셜뉴스</category>
 <description><![CDATA[9월 말 해킹 이후 야간·주말·해외 모바일 인트라넷 차단 및 사내 메신저 외부 사용을 전면 제한 중입니다(정상화 미정).]]></description>
-</item>
-<item>
-<title>🇰🇷 💻 개발 가이드 위장 악성 AI 스킬 2건 분석…에이전트 통한 정보탈취 시도</title>
-<link>https://www.dailysecu.com/news/articleView.html?idxno=210467</link>
-<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210467</guid>
-<pubDate>Wed, 23 Dec 2026 16:55:07 +0900</pubDate>
-<category>데일리시큐</category>
-<description><![CDATA[누리랩이 'trpc-migration-guide' 위장 악성 AI 스킬 2건을 분석했습니다. 이미지 은닉 악성코드 실행 유도 정황(오류로 미실행)으로 재유포 주의가 필요합니다.]]></description>
 </item>
 </channel>
 </rss>
