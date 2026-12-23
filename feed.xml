@@ -4,8 +4,24 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Thu, 24 Dec 2026 02:24:59 +0900</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 02:55:48 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇦🇺 🏛️ Rhysida, 호주 Merit Software 165GB 탈취 주장…사모아 여권·출입국DB 포함(미확인)</title>
+<link>https://www.ransomware.live/id/TWVyaXQgU29mdHdhcmVAcmh5c2lkYQ</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/TWVyaXQgU29mdHdhcmVAcmh5c2lkYQ</guid>
+<pubDate>Thu, 24 Dec 2026 02:55:49 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[Rhysida가 호주 행정 SW사 Merit Software의 고객 DB 10개·사서함(165GB) 탈취를 주장했습니다. 사모아 출입국 기록 50만 건·여권 스캔본 55만 장과 호주 지방의회 기록이 포함됐다고 주장했습니다.]]></description>
+</item>
+<item>
+<title>🇺🇸 💳 DigiCert·Barnes &amp; Noble 등 서드파티 스크립트 변조로 카드 스키머 감염</title>
+<link>https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/</link>
+<guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/</guid>
+<pubDate>Thu, 24 Dec 2026 02:55:48 +0900</pubDate>
+<category>BleepingComputer</category>
+<description><![CDATA[QuickFetch 공격 그룹이 TransPerfect OneLink 스크립트를 변조해 DigiCert 결제 페이지에서 카드번호·CVV·주소를 탈취했습니다. Clarip 스크립트 변조로 Barnes & Noble 등 5곳도 일시 영향을 받았습니다.]]></description>
+</item>
 <item>
 <title>🇺🇸 🏢 Paradox, 美 글로벌 대형 로펌 Morgan Lewis 3.7GB 탈취 주장(미확인)</title>
 <link>https://www.ransomware.live/id/TW9yZ2FuIExld2lzQFBhcmFkb3g</link>
@@ -85,22 +101,6 @@
 <pubDate>Thu, 24 Dec 2026 00:24:35 +0900</pubDate>
 <category>Ransomware.live</category>
 <description><![CDATA[랜섬웨어 그룹 Everstake가 도메인 비공개 의료기관에서 1.03TB 탈취를 주장하며 2027년 1월 1일 공개를 예고했습니다. 실제 피해 여부는 미확인입니다.]]></description>
-</item>
-<item>
-<title>🌐 🎮 스타크래프트2 아케이드 접속 시 백도어·랜섬웨어 탐지 신고(미확인)</title>
-<link>https://www.gameshot.net/common/con_view.php?code=GA6b2bda6a54ae7</link>
-<guid isPermaLink="false">https://www.gameshot.net/common/con_view.php?code=GA6b2bda6a54ae7</guid>
-<pubDate>Wed, 23 Dec 2026 23:39:32 +0900</pubDate>
-<category>게임샷</category>
-<description><![CDATA[맵을 실행하지 않고 아케이드 탭만 열어도 배틀넷 캐시 폴더에 Bladabindi·WannaCrypt 계열 파일이 받아졌다는 신고가 북미·아시아 서버에서 이어졌어요. 실제 실행이나 서버 해킹 여부는 아직 확인되지 않았어요.]]></description>
-</item>
-<item>
-<title>🌐 🎮 인디 게임 마켓 itch.io 구 서버 해킹…2015년 이전 계정 4만3천 개 유출</title>
-<link>https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/</link>
-<guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/</guid>
-<pubDate>Wed, 23 Dec 2026 23:10:06 +0900</pubDate>
-<category>BleepingComputer</category>
-<description><![CDATA[2015년 4월 이전 가입자 DB와 소스코드가 탈취돼 이메일·비밀번호 해시·개발자 키 등이 노출됐어요. 이후 계정은 무사하며 구 비밀번호는 비활성화됐어요.]]></description>
 </item>
 </channel>
 </rss>
