@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Thu, 24 Dec 2026 00:54:37 +0900</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 01:39:24 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇨🇦 💻 캐나다 사이버보안센터, Adobe AEM·Photoshop 등 보안 권고(AV26-1300)</title>
+<link>https://cyber.gc.ca/en/alerts-advisories/adobe-security-advisory-av26-1300</link>
+<guid isPermaLink="false">https://cyber.gc.ca/en/alerts-advisories/adobe-security-advisory-av26-1300</guid>
+<pubDate>Thu, 24 Dec 2026 01:39:24 +0900</pubDate>
+<category>Canadian Centre for Cyber Security</category>
+<description><![CDATA[Adobe Experience Manager(6.5·Forms)·DNG SDK·Photoshop 2026(27.11.2 이하)·2027(28.1 이하) 취약점이 공지됐습니다. 최신 보안 업데이트 적용이 권고됩니다.]]></description>
+</item>
 <item>
 <title>🇨🇦 💻 캐나다 사이버보안센터, PHP 8.2~8.6 보안 취약점 권고(AV26-1299)</title>
 <link>https://cyber.gc.ca/en/alerts-advisories/php-group-security-advisory-av26-1299</link>
@@ -93,14 +101,6 @@
 <pubDate>Wed, 23 Dec 2026 20:09:21 +0900</pubDate>
 <category>Ransomware.live</category>
 <description><![CDATA[사회보장번호(SSN) 6.5만 건, 생년월일 80만 건, 운전면허 24.5만 건과 경찰관 개인정보·범죄 피해자 이메일 등 11만4천 파일(1.84TB) 유출을 주장했다. 공개 시한은 12월 30일이다.]]></description>
-</item>
-<item>
-<title>🇩🇪 🏭 Aurora, 獨 화학기업 DVA 그룹 1.04TB 탈취 주장(미확인)</title>
-<link>https://www.ransomware.live/id/RFZBIEludGVybmF0aW9uYWwgR21iSEBhdXJvcmE</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/RFZBIEludGVybmF0aW9uYWwgR21iSEBhdXJvcmE</guid>
-<pubDate>Wed, 23 Dec 2026 19:55:26 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[독일 글로벌 화학기업 DVA 인터내셔널(직원 500명+)의 기업 이메일 아카이브 979GB(14만6천 건)와 직원 95명 윈도우 프로필 등 1.04TB를 탈취했다고 주장했다.]]></description>
 </item>
 </channel>
 </rss>
