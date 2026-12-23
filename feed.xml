@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Wed, 23 Dec 2026 10:39:20 +0900</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 10:54:15 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🌐 💻 실버폭스 해킹조직, 텔레그램 피싱으로 '밸리 RAT' 유포 확대</title>
+<link>https://www.dailysecu.com/news/articleView.html?idxno=210451</link>
+<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210451</guid>
+<pubDate>Wed, 23 Dec 2026 10:54:15 +0900</pubDate>
+<category>데일리시큐</category>
+<description><![CDATA[카스퍼스키가 벨라루스에서 실버폭스(Silver Fox)의 텔레그램 피싱 캠페인을 탐지했습니다. 악성 압축파일 내 LNK 파일 실행 시 난독화 PowerShell을 거쳐 밸리 RAT를 설치하며 CIS·아시아 확산 가능성이 제기됐습니다.]]></description>
+</item>
 <item>
 <title>🇯🇵 🛒 스타벅스 재팬, 회원 사이트 해킹…고객정보 유출 가능성</title>
 <link>https://news.google.com/rss/articles/CBMiYEFVX3lxTFBLc3JqQm5hVmZMMEtJV2wwTEN2cU9CMWJwMTA1ZW1ZcnQ5aVRFSUUzalYzcTA0djY4Z2ZlZFdXclhGUTJPbW9BQ3NMMGUwMFV6NTRtVU5iWHpwdUw4UXlFaw?oc=5</link>
@@ -93,14 +101,6 @@
 <pubDate>Wed, 23 Dec 2026 06:09:48 +0900</pubDate>
 <category>Ransomware.live</category>
 <description><![CDATA[랜섬웨어 그룹 Kn0tt이 뉴멕시코주 앨라모고도시 파일서버·이메일 등 64만9,167개(경찰 수사 307GB 포함) 탈취를 주장했어요.]]></description>
-</item>
-<item>
-<title>🇺🇸 🏦 Redwire, 美 회계·세무사 1-800Accountant 39GB 탈취 주장(미확인)</title>
-<link>https://www.ransomware.live/id/MS04MDBBY2NvdW50YW50QFJlZHdpcmU</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/MS04MDBBY2NvdW50YW50QFJlZHdpcmU</guid>
-<pubDate>Wed, 23 Dec 2026 05:39:39 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[신생 그룹 Redwire가 미국 회계·세무 서비스사 1-800Accountant의 39GB(고객 28만7천 명 이름·주소·결제 이력, 세무·급여·인보이스 200만 건) 탈취를 주장했어요.]]></description>
 </item>
 </channel>
 </rss>
