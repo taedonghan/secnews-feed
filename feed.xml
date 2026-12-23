@@ -4,8 +4,24 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Wed, 23 Dec 2026 19:40:25 +0900</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 19:55:25 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇩🇪 🏭 Aurora, 獨 화학기업 DVA 그룹 1.04TB 탈취 주장(미확인)</title>
+<link>https://www.ransomware.live/id/RFZBIEludGVybmF0aW9uYWwgR21iSEBhdXJvcmE</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/RFZBIEludGVybmF0aW9uYWwgR21iSEBhdXJvcmE</guid>
+<pubDate>Wed, 23 Dec 2026 19:55:26 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[독일 글로벌 화학기업 DVA 인터내셔널(직원 500명+)의 기업 이메일 아카이브 979GB(14만6천 건)와 직원 95명 윈도우 프로필 등 1.04TB를 탈취했다고 주장했다.]]></description>
+</item>
+<item>
+<title>🇺🇸 🏦 美 금융 대기업 보야 파이낸셜 해킹…어드바이저 8,400여 명 SSN 유출</title>
+<link>https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/</link>
+<guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/</guid>
+<pubDate>Wed, 23 Dec 2026 19:55:25 +0900</pubDate>
+<category>BleepingComputer</category>
+<description><![CDATA[운용자산 1.19조 달러 규모 보야 파이낸셜의 온라인 포털 2곳이 침해돼 금융 어드바이저 8,400명 이상의 이름·사회보장번호(SSN)가 유출됐다. 고객 자금 영향은 없다고 공시했다.]]></description>
+</item>
 <item>
 <title>🌐 💻 ServiceNow AI 플랫폼 제로데이 실제 악용…CISA 긴급 패치 명령</title>
 <link>https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/</link>
@@ -85,22 +101,6 @@
 <pubDate>Wed, 23 Dec 2026 16:24:34 +0900</pubDate>
 <category>아주경제</category>
 <description><![CDATA[SNS 상담시스템 외부 침입으로 인력 210명의 이름·아이디·암호화 비밀번호 등이 유출됐어요. 민원인 정보 유출은 없고 SNS 상담은 잠정 중단됐어요.]]></description>
-</item>
-<item>
-<title>🌐 🎣 '앤트로픽 비공개 채용' 미끼 피싱…기업 계정·2단계 인증 실시간 탈취</title>
-<link>https://www.yna.co.kr/view/AKR20261223136300017</link>
-<guid isPermaLink="false">https://www.yna.co.kr/view/AKR20261223136300017</guid>
-<pubDate>Wed, 23 Dec 2026 16:24:33 +0900</pubDate>
-<category>연합뉴스</category>
-<description><![CDATA[가짜 앤트로픽 채용 포털로 기업용 구글 계정과 OTP·번호 일치 승인까지 텔레그램 봇으로 실시간 탈취하는 피싱 캠페인이 포착됐어요.]]></description>
-</item>
-<item>
-<title>🇯🇵 🏨 세이부·프린스 호텔즈 위탁 예약 시스템 침해…1,800건 유출 가능성</title>
-<link>https://news.google.com/rss/articles/CBMia0FVX3lxTE55U1p0VXpLX0R2VTJVV1ZLUnBKLVFOME16LXFDelo5YTM3elV5NGdnamlVRG10XzNVWkM2bjlkM2ZPMm9BX0dkcnJ2MjhMZmRkNzJCTGc2VTJRVC05M2gyRDV4VWZPc1JSU1pJ0gFvQVVfeXFMT05GV1lDWlpEaHFkS29WaDNrMEZUYnQ3UUh2Rnh6ZkRnRU9tRXBfbjFKbnJKMS1ibUJzVHZPa0JuYzN6bDFaekp2Z2h0QTBxdkV6TW9OTDBlOWU3SEdwLThPTTUxVzF4VWRKS05reEdZ?oc=5</link>
-<guid isPermaLink="false">https://news.google.com/rss/articles/CBMia0FVX3lxTE55U1p0VXpLX0R2VTJVV1ZLUnBKLVFOME16LXFDelo5YTM3elV5NGdnamlVRG10XzNVWkM2bjlkM2ZPMm9BX0dkcnJ2MjhMZmRkNzJCTGc2VTJRVC05M2gyRDV4VWZPc1JSU1pJ0gFvQVVfeXFMT05GV1lDWlpEaHFkS29WaDNrMEZUYnQ3UUh2Rnh6ZkRnRU9tRXBfbjFKbnJKMS1ibUJzVHZPa0JuYzN6bDFaekp2Z2h0QTBxdkV6TW9OTDBlOWU3SEdwLThPTTUxVzF4VWRKS05reEdZ?oc=5</guid>
-<pubDate>Wed, 23 Dec 2026 15:54:29 +0900</pubDate>
-<category>글로벌E</category>
-<description><![CDATA[일본 세이부·프린스 호텔즈의 위탁 예약 시스템이 침해돼 약 1,800건의 정보가 유출됐을 가능성이 보도됐어요.]]></description>
 </item>
 </channel>
 </rss>
