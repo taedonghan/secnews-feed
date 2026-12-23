@@ -4,8 +4,24 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Thu, 24 Dec 2026 01:39:24 +0900</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 01:54:39 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🎮 [후속] 웹젠 '뮤 온라인·썬 클래식' 글로벌도 외부 침입 징후…비밀번호 변경 권고</title>
+<link>https://www.nbntv.co.kr/news/articleView.html?idxno=4029645</link>
+<guid isPermaLink="false">https://www.nbntv.co.kr/news/articleView.html?idxno=4029645</guid>
+<pubDate>Thu, 24 Dec 2026 01:54:40 +0900</pubDate>
+<category>내외경제TV</category>
+<description><![CDATA[뮤 모나크에 이어 뮤 온라인·썬 클래식 글로벌 빌드에서도 외부 침입 징후가 확인돼 23일 비밀번호 변경 권고 공지가 올라왔습니다. 이용자 측 무단 로그인·아이템 도난 제보도 잇따르고 있습니다.]]></description>
+</item>
+<item>
+<title>🌐 🛡️ WhatsApp 세션·쿠키·비밀번호 탈취 'WA Sync' 악성코드 캠페인 공개</title>
+<link>https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html</guid>
+<pubDate>Thu, 24 Dec 2026 01:54:39 +0900</pubDate>
+<category>The Hacker News</category>
+<description><![CDATA[아태·동남아 중소기업에 가짜 업무 문서를 보내 ManageEngine 에이전트를 설치한 뒤 WA Extractor·WA Sync로 WhatsApp Web 세션·쿠키·저장 비밀번호를 탈취하는 공격이 공개됐습니다.]]></description>
+</item>
 <item>
 <title>🇨🇦 💻 캐나다 사이버보안센터, Adobe AEM·Photoshop 등 보안 권고(AV26-1300)</title>
 <link>https://cyber.gc.ca/en/alerts-advisories/adobe-security-advisory-av26-1300</link>
@@ -85,22 +101,6 @@
 <pubDate>Wed, 23 Dec 2026 22:09:27 +0900</pubDate>
 <category>The Hacker News</category>
 <description><![CDATA[지난주 침해로 유출된 자격증명이 비인가 접근에 쓰였고 DB 26곳 백업(8.4MB) 노출도 확인됐어요. Redis Cloud 로그인 추측 공격은 차단했으며 서명 키 교체·MFA를 권고했어요.]]></description>
-</item>
-<item>
-<title>🌐 📱 해외 뉴스 사이트 9곳서 아이폰 해킹 'DarkSword' 유포…지갑·비밀번호 탈취</title>
-<link>https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html</link>
-<guid isPermaLink="false">https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html</guid>
-<pubDate>Wed, 23 Dec 2026 21:09:27 +0900</pubDate>
-<category>The Hacker News</category>
-<description><![CDATA[UAE 칼리즈타임스 등 6개국 언론사 9곳의 변조된 JS를 통해 iOS 18.7.2 이하 아이폰을 노리는 Coruna·DarkSword 익스플로잇이 유포됐다. 감염 시 메시지·키체인 비밀번호·암호화폐 지갑을 탈취한다.]]></description>
-</item>
-<item>
-<title>🇺🇸 🏛️ Rhysida, 美 체스터필드 경찰서 1.84TB 탈취 주장(미확인)</title>
-<link>https://www.ransomware.live/id/Q2hlc3RlcmZpZWxkIFRvd25zaGlwIFBvbGljZSBEZXBhcnRtZW50QHJoeXNpZGE</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/Q2hlc3RlcmZpZWxkIFRvd25zaGlwIFBvbGljZSBEZXBhcnRtZW50QHJoeXNpZGE</guid>
-<pubDate>Wed, 23 Dec 2026 20:09:21 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[사회보장번호(SSN) 6.5만 건, 생년월일 80만 건, 운전면허 24.5만 건과 경찰관 개인정보·범죄 피해자 이메일 등 11만4천 파일(1.84TB) 유출을 주장했다. 공개 시한은 12월 30일이다.]]></description>
 </item>
 </channel>
 </rss>
