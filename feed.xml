@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Thu, 24 Dec 2026 04:24:27 +0900</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 04:39:40 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇨🇦 💻 캐나다 사이버보안센터, MongoDB Ops Manager 취약점 권고(AV26-1301)</title>
+<link>https://cyber.gc.ca/en/alerts-advisories/mongodb-security-advisory-av26-1301</link>
+<guid isPermaLink="false">https://cyber.gc.ca/en/alerts-advisories/mongodb-security-advisory-av26-1301</guid>
+<pubDate>Thu, 24 Dec 2026 04:39:40 +0900</pubDate>
+<category>Canadian Centre for Cyber Security</category>
+<description><![CDATA[캐나다 사이버보안센터가 MongoDB Ops Manager 8.0.29 이하 및 9.0.3 이하 버전에 영향을 미치는 보안 취약점을 공지했습니다. 관리자는 최신 패치 적용과 보안 점검이 권고됩니다.]]></description>
+</item>
 <item>
 <title>🇰🇷 🏢 Vexy ransomware, 서울 영등포구 Sunset Ripples Wedding 1.79TB 암호화 주장(미확인)</title>
 <link>https://www.ransomware.live/id/U3Vuc2V0IFJpcHBsZXMgV2VkZGluZ0BWZXh5IFJhbnNvbXdhcmU</link>
@@ -93,14 +101,6 @@
 <pubDate>Thu, 24 Dec 2026 01:54:39 +0900</pubDate>
 <category>The Hacker News</category>
 <description><![CDATA[아태·동남아 중소기업에 가짜 업무 문서를 보내 ManageEngine 에이전트를 설치한 뒤 WA Extractor·WA Sync로 WhatsApp Web 세션·쿠키·저장 비밀번호를 탈취하는 공격이 공개됐습니다.]]></description>
-</item>
-<item>
-<title>🇨🇦 💻 캐나다 사이버보안센터, Adobe AEM·Photoshop 등 보안 권고(AV26-1300)</title>
-<link>https://cyber.gc.ca/en/alerts-advisories/adobe-security-advisory-av26-1300</link>
-<guid isPermaLink="false">https://cyber.gc.ca/en/alerts-advisories/adobe-security-advisory-av26-1300</guid>
-<pubDate>Thu, 24 Dec 2026 01:39:24 +0900</pubDate>
-<category>Canadian Centre for Cyber Security</category>
-<description><![CDATA[Adobe Experience Manager(6.5·Forms)·DNG SDK·Photoshop 2026(27.11.2 이하)·2027(28.1 이하) 취약점이 공지됐습니다. 최신 보안 업데이트 적용이 권고됩니다.]]></description>
 </item>
 </channel>
 </rss>
