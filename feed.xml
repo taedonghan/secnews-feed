@@ -4,8 +4,24 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Thu, 24 Dec 2026 10:55:08 +0900</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 11:24:24 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇺🇸 💻 [후속] 스타2 악성코드 탐지…블리자드 맵 삭제·계정 차단</title>
+<link>https://www.yna.co.kr/view/AKR20261224067900017</link>
+<guid isPermaLink="false">https://www.yna.co.kr/view/AKR20261224067900017</guid>
+<pubDate>Thu, 24 Dec 2026 11:24:25 +0900</pubDate>
+<category>연합뉴스</category>
+<description><![CDATA[블리자드가 아케이드 맵 게시를 일시 중단하고 위반 계정을 차단. 파일 실행 증거는 미발견이라 밝혔으나 SOOP은 경기를 연기.]]></description>
+</item>
+<item>
+<title>🇰🇷 🏦 은행연합회 해킹…대출모집인 5만9천여 명 주민번호 등 유출</title>
+<link>https://www.yna.co.kr/view/AKR20261224070500002</link>
+<guid isPermaLink="false">https://www.yna.co.kr/view/AKR20261224070500002</guid>
+<pubDate>Thu, 24 Dec 2026 11:24:24 +0900</pubDate>
+<category>연합뉴스</category>
+<description><![CDATA[22일 대출모집인 조회 시스템 외부 침해로 성명·주민번호·연락처·증빙서류 등이 유출. 공격 IP 차단 및 관계기관 신고·개별 통지 완료.]]></description>
+</item>
 <item>
 <title>🇺🇸 🏢 Everest, 美 보험사·로펌 등 14곳 동시 등재(미확인)</title>
 <link>https://www.ransomware.live/id/U291dGhlcm4gT2FrIEluc3VyYW5jZUBldmVyZXN0</link>
@@ -85,22 +101,6 @@
 <pubDate>Thu, 24 Dec 2026 06:10:44 +0900</pubDate>
 <category>BleepingComputer</category>
 <description><![CDATA[제3자 마케팅 플랫폼 Yotpo 침해 여파로 카시오 일본·미국·영국 온라인 스토어 고객 기록 약 135만 건(이름·이메일·전화번호)이 노출됐을 가능성이 확인됐습니다. 카드정보는 영향이 없습니다.]]></description>
-</item>
-<item>
-<title>🇰🇷 💻 더화이트커뮤니케이션(TWC) 개발용 PC 침해…상담원 계정·클라우드 유출 정황</title>
-<link>https://www.globale.co.kr/news/articleView.html?idxno=42463</link>
-<guid isPermaLink="false">https://www.globale.co.kr/news/articleView.html?idxno=42463</guid>
-<pubDate>Thu, 24 Dec 2026 06:10:43 +0900</pubDate>
-<category>글로벌E</category>
-<description><![CDATA[AI 고객상담 SaaS 기업 TWC가 20일 개발용 PC 침입 뒤 운영 시스템·클라우드 무단 접속을 확인했습니다. 고객사 담당자·상담원 계정·토큰·OTP가 유출됐고 상담 고객 전화번호·상담 내역 유출 가능성도 조사 중입니다.]]></description>
-</item>
-<item>
-<title>🇪🇸 💳 TakeOver, 스페인 보험사 Pelayo Seguros 120GB·201만 건 탈취 주장(미확인)</title>
-<link>https://www.ransomware.live/id/UGVsYXlvIFNlZ3Vyb3NAVGFrZU92ZXI</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/UGVsYXlvIFNlZ3Vyb3NAVGFrZU92ZXI</guid>
-<pubDate>Thu, 24 Dec 2026 05:25:21 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[신생 그룹 TakeOver가 스페인 대형 상호보험사 Pelayo Seguros의 DB 120GB(주민번호 201만 명·은행 계좌 21만 개·결제 695만 건) 탈취와 운영 결제망 접근을 주장하며 5 BTC/666 XMR을 요구했습니다. 실제 피해 여부는 미확인입니다.]]></description>
 </item>
 </channel>
 </rss>
