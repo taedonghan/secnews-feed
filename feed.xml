@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Thu, 24 Dec 2026 19:39:38 +0900</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 20:09:25 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 💳 [후속] KOCES 해킹 여파…신한카드 고객 재발급 안내·일산백병원도 피해</title>
+<link>http://www.4th.kr/news/articleView.html?idxno=2124933</link>
+<guid isPermaLink="false">http://www.4th.kr/news/articleView.html?idxno=2124933</guid>
+<pubDate>Thu, 24 Dec 2026 20:09:25 +0900</pubDate>
+<category>포쓰저널</category>
+<description><![CDATA[VAN사 한국신용카드결제 해킹으로 카드번호 유출 정황이 확인돼 신한카드가 재발급 안내 문자를 발송했으며, 부정사용 피해는 전액 보상 방침입니다.]]></description>
+</item>
 <item>
 <title>🇰🇷 🏥 [후속] 부산·해운대백병원도 환자정보 유출…카드번호 복호화 시도 확인</title>
 <link>https://n.news.naver.com/mnews/article/658/0000164904</link>
@@ -93,14 +101,6 @@
 <pubDate>Thu, 24 Dec 2026 14:54:26 +0900</pubDate>
 <category>Aretiq AI</category>
 <description><![CDATA[facileManager(CVSS 10.0, 무인증 SSH 키 탈취)·Open WebUI(9.6)·esm.sh(9.2)·Heimdall·Directus·Webmin 등 6개 제품 취약점 업데이트 권고.]]></description>
-</item>
-<item>
-<title>🇹🇼 🏭 어드밴텍, 3개월 새 두 번째 사이버 공격 공시…젠틀맨 1TB 주장</title>
-<link>https://it.chosun.com/news/articleView.html?idxno=3000000004112</link>
-<guid isPermaLink="false">https://it.chosun.com/news/articleView.html?idxno=3000000004112</guid>
-<pubDate>Thu, 24 Dec 2026 14:39:31 +0900</pubDate>
-<category>IT조선</category>
-<description><![CDATA[대만 산업용 컴퓨터 기업 어드밴텍이 23일 보안 침해를 공시했다. 16일 젠틀맨이 1TB 확보를 주장했으나 연관 여부는 미언급, 중대 영향은 없다고 밝혔다.]]></description>
 </item>
 </channel>
 </rss>
