@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Fri, 25 Dec 2026 02:39:36 +0900</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 02:54:21 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🎓 [후속] 극동대, 추가 유출 정황…주민번호 포함 입시·생활관 11만여 건</title>
+<link>https://www.dailysecu.com/news/articleView.html?idxno=210491</link>
+<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210491</guid>
+<pubDate>Fri, 25 Dec 2026 02:54:21 +0900</pubDate>
+<category>데일리시큐</category>
+<description><![CDATA[지난 9일 학생역량강화시스템 유출 공개 후 전수 점검 과정에서 입시시스템(2015~2027학년도, 9만1,529행·주민등록번호·보호자 정보 포함)과 생활관(2만5,603건) 추가 유출 정황 확인(실제 인원 미확정). 접근 차단 및 신고 진행 중.]]></description>
+</item>
 <item>
 <title>🇺🇸 🏢 Falcon, 美 나스닥 상장사 Conduent 데이터 공개 예고(미확인)</title>
 <link>https://www.ransomware.live/id/Q29uZHVlbnQgSW5jb3Jwb3JhdGVkQEZhbGNvbg</link>
@@ -93,14 +101,6 @@
 <pubDate>Fri, 25 Dec 2026 00:09:40 +0900</pubDate>
 <category>Ransomware.live</category>
 <description><![CDATA[랜섬웨어 그룹 Booba Project가 LA 공공기관 lahsa.org 데이터 326GB 탈취를 주장하며 유출 사이트에 등재(세부 항목 미공개).]]></description>
-</item>
-<item>
-<title>🌐 💻 Vercel AI 프레임워크 'eve' 무인증 RCE 취약점(CVSS 9.3)</title>
-<link>https://apiiro.com/blog/vercel-eve-unauthenticated-rce-self-hosted-ai-agents</link>
-<guid isPermaLink="false">https://apiiro.com/blog/vercel-eve-unauthenticated-rce-self-hosted-ai-agents</guid>
-<pubDate>Thu, 24 Dec 2026 23:54:41 +0900</pubDate>
-<category>Apiiro</category>
-<description><![CDATA[자체 호스팅 eve 0.7.0~0.82.0 워크플로우 경로 인증 누락(GHSA-jhmh-wq24-gp3p). 0.83.0 이상 업그레이드 및 외부 접근 차단 권고.]]></description>
 </item>
 </channel>
 </rss>
