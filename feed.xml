@@ -4,8 +4,24 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Thu, 24 Dec 2026 17:09:56 +0900</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 17:39:38 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 💳 퀀트 플랫폼 뉴지스탁 해킹…전 서비스 중단·개인정보 유출 가능성</title>
+<link>https://news-s.kr/view.html?id=L261224172136e3af</link>
+<guid isPermaLink="false">https://news-s.kr/view.html?id=L261224172136e3af</guid>
+<pubDate>Thu, 24 Dec 2026 17:39:39 +0900</pubDate>
+<category>뉴스S</category>
+<description><![CDATA[20~21일 비인가 접근으로 회원정보(아이디·이름·인증정보·관심종목 등) 조회 요청을 확인해 젠포트 등 전 서비스를 중단하고 토큰 무효화·KISA 신고 후 선제 통지했다. 올해 두 번째 침해다.]]></description>
+</item>
+<item>
+<title>🇰🇷 🏢 [후속] 건라(Gunra), 커리어넷 내부·회원 데이터 샘플 공개</title>
+<link>https://www.boannews.com/news/articleView.html?idxno=148240</link>
+<guid isPermaLink="false">https://www.boannews.com/news/articleView.html?idxno=148240</guid>
+<pubDate>Thu, 24 Dec 2026 17:39:38 +0900</pubDate>
+<category>보안뉴스</category>
+<description><![CDATA[협상 기한이 지나자 다크웹에 개인 회원(ID·이름·생년월일·연락처·이메일·주소) 리스트와 내부 데이터 캡처 6장을 올렸다. 2024년 160만 명 유출 이후 또다시 피해를 입었다.]]></description>
+</item>
 <item>
 <title>🇸🇬 🏥 싱가포르 NHG Health 해킹…약 110만 명 개인정보 무단 접근</title>
 <link>https://www.channelnewsasia.com/singapore/nhg-cybersecurity-incident-personal-data-synpaxe-6735791</link>
@@ -85,22 +101,6 @@
 <pubDate>Thu, 24 Dec 2026 13:39:27 +0900</pubDate>
 <category>내외경제TV</category>
 <description><![CDATA[16일 랜섬웨어 공격으로 서버가 마비돼 복구 중 임직원·수분양자·협력사 정보 유출 정황을 확인하고 개보위·KISA에 신고했다. 규모는 미공개다.]]></description>
-</item>
-<item>
-<title>🇬🇧 🏛️ 영국 집권 노동당 데이터 침해…당원·지지자 개인정보 일부 무단 접근</title>
-<link>https://www.boannews.com/news/articleView.html?idxno=148191</link>
-<guid isPermaLink="false">https://www.boannews.com/news/articleView.html?idxno=148191</guid>
-<pubDate>Thu, 24 Dec 2026 13:39:26 +0900</pubDate>
-<category>보안뉴스</category>
-<description><![CDATA[22일 침해 확인 후 온라인 선거운동·당원 관리 도구를 중단하고 NCSC·ICO에 신고했다. 핵심 후원·금융 시스템은 무사하며 피해 인원은 비공개다.]]></description>
-</item>
-<item>
-<title>🇰🇷 💻 대웅제약 그룹사 아이디에스앤트러스트 ERP 침해…임직원·협력사 정보 유출 가능성</title>
-<link>https://www.dailysecu.com/news/articleView.html?idxno=210474</link>
-<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210474</guid>
-<pubDate>Thu, 24 Dec 2026 13:39:25 +0900</pubDate>
-<category>데일리시큐</category>
-<description><![CDATA[12월 11일 ERP 침해 정황을 확인해 감염 서버를 분리하고 KISA에 신고했다. 임직원·협력사 연락처 등 유출 가능성이 있으나 반출 여부·피해 인원은 조사 중이다.]]></description>
 </item>
 </channel>
 </rss>
