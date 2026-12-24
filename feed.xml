@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Thu, 24 Dec 2026 16:54:26 +0900</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 17:09:56 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇸🇬 🏥 싱가포르 NHG Health 해킹…약 110만 명 개인정보 무단 접근</title>
+<link>https://www.channelnewsasia.com/singapore/nhg-cybersecurity-incident-personal-data-synpaxe-6735791</link>
+<guid isPermaLink="false">https://www.channelnewsasia.com/singapore/nhg-cybersecurity-incident-personal-data-synpaxe-6735791</guid>
+<pubDate>Thu, 24 Dec 2026 17:09:56 +0900</pubDate>
+<category>CNA</category>
+<description><![CDATA[외부 CRM 설문 벤더 취약점과 세션 키 악용으로 8~9월 3차례 이름·연락처·NRIC·만성질환 코드에 접근됐다. 진료기록·금융정보는 미포함, 경찰·당국 신고.]]></description>
+</item>
 <item>
 <title>🇰🇷 🏛️ 남양주시 교통약자이동지원센터 개인정보·백업 훼손…서비스 일시 중단</title>
 <link>https://www.dailysecu.com/news/articleView.html?idxno=210487</link>
@@ -93,14 +101,6 @@
 <pubDate>Thu, 24 Dec 2026 13:39:25 +0900</pubDate>
 <category>데일리시큐</category>
 <description><![CDATA[12월 11일 ERP 침해 정황을 확인해 감염 서버를 분리하고 KISA에 신고했다. 임직원·협력사 연락처 등 유출 가능성이 있으나 반출 여부·피해 인원은 조사 중이다.]]></description>
-</item>
-<item>
-<title>🇰🇷 💳 [후속] 현대카드 84만 건 유출, 2016년 외주 API 개발 오류 확인</title>
-<link>https://www.news1.kr/finance/general-finance/6397880</link>
-<guid isPermaLink="false">https://www.news1.kr/finance/general-finance/6397880</guid>
-<pubDate>Thu, 24 Dec 2026 13:25:14 +0900</pubDate>
-<category>뉴스1</category>
-<description><![CDATA[개보위 제출 자료에 따르면 2016년 외주 개발한 적립률 조회 API 응답에 점주 개인정보 6종이 과다 노출됐으며 12월 4일 반복 호출로 약 84만 건이 수집됐다.]]></description>
 </item>
 </channel>
 </rss>
