@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Thu, 24 Dec 2026 20:54:26 +0900</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 21:09:38 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🏛️ 부산교통공사 도시철도 모바일 앱 개인정보 유출 가능성 공지</title>
+<link>https://www.newsis.com/view/NISX20261224_0003923785</link>
+<guid isPermaLink="false">https://www.newsis.com/view/NISX20261224_0003923785</guid>
+<pubDate>Thu, 24 Dec 2026 21:09:37 +0900</pubDate>
+<category>뉴시스</category>
+<description><![CDATA[23일 불법 접근으로 이름·생년월일·ID·연락처·이메일·CI·비밀번호 유출 의심 정황이 확인돼 네트워크를 격리하고 조사 중입니다.]]></description>
+</item>
 <item>
 <title>🇰🇷 🏥 [후속] 서울대병원 유출, 2014년 결제분은 카드번호·유효기간도 포함</title>
 <link>https://www.sedaily.com/article/20130982</link>
@@ -93,14 +101,6 @@
 <pubDate>Thu, 24 Dec 2026 15:39:40 +0900</pubDate>
 <category>데일리시큐</category>
 <description><![CDATA[MS 웹서버 취약점(NemesIIS) 악용으로 행정·경찰망 장애 및 자료 탈취 확인. INC가 범행 주장, 피해 범위 조사 중.]]></description>
-</item>
-<item>
-<title>🇺🇸 💻 Quantum CatDV 제로데이 2건 실제 악용…CISA KEV 4건 등재</title>
-<link>https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html</link>
-<guid isPermaLink="false">https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html</guid>
-<pubDate>Thu, 24 Dec 2026 15:24:58 +0900</pubDate>
-<category>The Hacker News</category>
-<description><![CDATA[공격자가 CatDV 무인증 관리자 생성(CVE-2026-156441)·SQLi(156442)를 악용해 파일 쓰기. Movable Type 2건 포함 KEV 등재.]]></description>
 </item>
 </channel>
 </rss>
