@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Thu, 24 Dec 2026 20:24:28 +0900</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 20:54:26 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🏥 [후속] 서울대병원 유출, 2014년 결제분은 카드번호·유효기간도 포함</title>
+<link>https://www.sedaily.com/article/20130982</link>
+<guid isPermaLink="false">https://www.sedaily.com/article/20130982</guid>
+<pubDate>Thu, 24 Dec 2026 20:54:26 +0900</pubDate>
+<category>서울경제</category>
+<description><![CDATA[한국결제네트웍스가 사고 11일 만에 통보하고 웹서비스를 중단했으며, 2014년 결제분은 카드번호·유효기간까지 유출된 사실이 추가 확인됐습니다.]]></description>
+</item>
 <item>
 <title>🇰🇷 🏥 서울대병원 환자 개인정보 유출…한국결제네트웍스 해킹</title>
 <link>https://www.yna.co.kr/view/AKR20261224170700002</link>
@@ -93,14 +101,6 @@
 <pubDate>Thu, 24 Dec 2026 15:24:58 +0900</pubDate>
 <category>The Hacker News</category>
 <description><![CDATA[공격자가 CatDV 무인증 관리자 생성(CVE-2026-156441)·SQLi(156442)를 악용해 파일 쓰기. Movable Type 2건 포함 KEV 등재.]]></description>
-</item>
-<item>
-<title>🇰🇷 🏢 [후속] 본그룹 &quot;랜섬웨어 공격, 개인정보 유출 없음 확인&quot;</title>
-<link>https://www.yna.co.kr/view/AKR20261224109900030</link>
-<guid isPermaLink="false">https://www.yna.co.kr/view/AKR20261224109900030</guid>
-<pubDate>Thu, 24 Dec 2026 15:09:26 +0900</pubDate>
-<category>연합뉴스</category>
-<description><![CDATA[12일 랜섬웨어 공격에 대해 외부 전문기관 정밀 조사 결과 개인정보 외부 유출 사실이 없는 것으로 확인. 후속 보안 체계 강화 예정.]]></description>
 </item>
 </channel>
 </rss>
