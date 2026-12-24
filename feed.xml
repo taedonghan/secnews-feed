@@ -4,8 +4,32 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Thu, 24 Dec 2026 13:25:14 +0900</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 13:39:25 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🏭 삼환기업 사내 서버 랜섬웨어 마비…고객·협력사 개인정보 유출 의심</title>
+<link>https://www.nbntv.co.kr/news/articleView.html?idxno=4029684</link>
+<guid isPermaLink="false">https://www.nbntv.co.kr/news/articleView.html?idxno=4029684</guid>
+<pubDate>Thu, 24 Dec 2026 13:39:27 +0900</pubDate>
+<category>내외경제TV</category>
+<description><![CDATA[16일 랜섬웨어 공격으로 서버가 마비돼 복구 중 임직원·수분양자·협력사 정보 유출 정황을 확인하고 개보위·KISA에 신고했다. 규모는 미공개다.]]></description>
+</item>
+<item>
+<title>🇬🇧 🏛️ 영국 집권 노동당 데이터 침해…당원·지지자 개인정보 일부 무단 접근</title>
+<link>https://www.boannews.com/news/articleView.html?idxno=148191</link>
+<guid isPermaLink="false">https://www.boannews.com/news/articleView.html?idxno=148191</guid>
+<pubDate>Thu, 24 Dec 2026 13:39:26 +0900</pubDate>
+<category>보안뉴스</category>
+<description><![CDATA[22일 침해 확인 후 온라인 선거운동·당원 관리 도구를 중단하고 NCSC·ICO에 신고했다. 핵심 후원·금융 시스템은 무사하며 피해 인원은 비공개다.]]></description>
+</item>
+<item>
+<title>🇰🇷 💻 대웅제약 그룹사 아이디에스앤트러스트 ERP 침해…임직원·협력사 정보 유출 가능성</title>
+<link>https://www.dailysecu.com/news/articleView.html?idxno=210474</link>
+<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210474</guid>
+<pubDate>Thu, 24 Dec 2026 13:39:25 +0900</pubDate>
+<category>데일리시큐</category>
+<description><![CDATA[12월 11일 ERP 침해 정황을 확인해 감염 서버를 분리하고 KISA에 신고했다. 임직원·협력사 연락처 등 유출 가능성이 있으나 반출 여부·피해 인원은 조사 중이다.]]></description>
+</item>
 <item>
 <title>🇰🇷 💳 [후속] 현대카드 84만 건 유출, 2016년 외주 API 개발 오류 확인</title>
 <link>https://www.news1.kr/finance/general-finance/6397880</link>
@@ -77,30 +101,6 @@
 <pubDate>Thu, 24 Dec 2026 10:10:14 +0900</pubDate>
 <category>보안뉴스</category>
 <description><![CDATA[MS가 이반티 ITSM 앱 계정을 노린 '스톰-3429'의 AI 도구 자동화 공격을 포착했습니다. 자격증명 DB 접근과 고객 수백 곳 침입 시도가 확인돼 이반티가 전 고객에게 자격증명 교체를 권고했습니다.]]></description>
-</item>
-<item>
-<title>🇬🇧 💳 피델리티 인터내셔널 해킹…英 개인투자자 개인정보 유출</title>
-<link>https://www.news2day.co.kr/article/20261224500036</link>
-<guid isPermaLink="false">https://www.news2day.co.kr/article/20261224500036</guid>
-<pubDate>Thu, 24 Dec 2026 09:24:23 +0900</pubDate>
-<category>뉴스투데이</category>
-<description><![CDATA[글로벌 자산운용사 피델리티 인터내셔널의 영국 이메일 발송 플랫폼이 해킹돼 이름·이메일·생년월일·우편번호가 유출됐습니다. 현지 매체는 피해자를 수만 명으로 추정하며, 계좌·비밀번호·자산은 안전하고 한국 고객 피해는 미확인 상태입니다.]]></description>
-</item>
-<item>
-<title>🌐 💻 PyPI 패키지 'pyxcp' 공급망 침해…GitHub 전반 악성코드 유포 확인</title>
-<link>https://socket.dev/blog/pyxcp-compromise</link>
-<guid isPermaLink="false">https://socket.dev/blog/pyxcp-compromise</guid>
-<pubDate>Thu, 24 Dec 2026 09:09:30 +0900</pubDate>
-<category>Socket</category>
-<description><![CDATA[자동차·임베디드용 Python 패키지 pyxcp(0.31.1·0.31.2, 현재 삭제)가 침해돼 리눅스 환경 import 시 악성 페이로드를 내려받는 것으로 확인됐습니다. 메인테이너 GitHub 저장소 24곳이 시크릿 탈취·Windows 악성 로더(UCX) 유포에 악용됐으며, 동일 바이너리가 다수 외부 저장소에서도 확산 중입니다.]]></description>
-</item>
-<item>
-<title>🇰🇷 🎓 [후속] 콴다, 11만5천여 명 추가 유출…누적 12만4천여 명(13배)</title>
-<link>https://www.inews24.com/view/9991647</link>
-<guid isPermaLink="false">https://www.inews24.com/view/9991647</guid>
-<pubDate>Thu, 24 Dec 2026 08:54:54 +0900</pubDate>
-<category>아이뉴스24</category>
-<description><![CDATA[AI 학습 플랫폼 콴다(매스프레소)에서 개발·테스트 서버(11만5,226명)와 내부 프로그램(32명) 접근통제 허점으로 11만5,258명이 추가 유출됐습니다. 기존 9,490명 포함 누적 12만4,748명이며, 비밀번호·연락처·금융정보는 제외됐습니다.]]></description>
 </item>
 </channel>
 </rss>
