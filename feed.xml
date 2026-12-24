@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Thu, 24 Dec 2026 14:39:31 +0900</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 14:54:26 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🌐 💻 Open WebUI·facileManager·Webmin 등 고위험 취약점 7건 패치 권고</title>
+<link>https://aretiq.ai/bulletins/2026-12-24/</link>
+<guid isPermaLink="false">https://aretiq.ai/bulletins/2026-12-24/</guid>
+<pubDate>Thu, 24 Dec 2026 14:54:26 +0900</pubDate>
+<category>Aretiq AI</category>
+<description><![CDATA[facileManager(CVSS 10.0, 무인증 SSH 키 탈취)·Open WebUI(9.6)·esm.sh(9.2)·Heimdall·Directus·Webmin 등 6개 제품 취약점 업데이트 권고.]]></description>
+</item>
 <item>
 <title>🇹🇼 🏭 어드밴텍, 3개월 새 두 번째 사이버 공격 공시…젠틀맨 1TB 주장</title>
 <link>https://it.chosun.com/news/articleView.html?idxno=3000000004112</link>
@@ -93,14 +101,6 @@
 <pubDate>Thu, 24 Dec 2026 10:55:09 +0900</pubDate>
 <category>Ransomware.live</category>
 <description><![CDATA[랜섬웨어 그룹 Everest가 Southern Oak Insurance·Raines Feldman Littrell 등 미국 보험·법률·의료장비 14곳을 동시 등재. 유출 규모·진위 미확인.]]></description>
-</item>
-<item>
-<title>🇰🇷 🏢 왓챠, 선물하기 정보 1,289건·회원 계정 1명 유출</title>
-<link>https://www.ddaily.co.kr/page/view/2026122410364901185</link>
-<guid isPermaLink="false">https://www.ddaily.co.kr/page/view/2026122410364901185</guid>
-<pubDate>Thu, 24 Dec 2026 10:55:08 +0900</pubDate>
-<category>디지털데일리</category>
-<description><![CDATA[21일 외부 공격으로 회원 694명의 선물하기 정보 1,289건과 TV 로그인 무작위 입력을 통한 회원 1명 계정 유출. 22일 KISA 신고·조치 완료.]]></description>
 </item>
 </channel>
 </rss>
