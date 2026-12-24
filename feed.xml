@@ -4,8 +4,24 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Thu, 24 Dec 2026 10:10:14 +0900</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 10:55:08 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇺🇸 🏢 Everest, 美 보험사·로펌 등 14곳 동시 등재(미확인)</title>
+<link>https://www.ransomware.live/id/U291dGhlcm4gT2FrIEluc3VyYW5jZUBldmVyZXN0</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/U291dGhlcm4gT2FrIEluc3VyYW5jZUBldmVyZXN0</guid>
+<pubDate>Thu, 24 Dec 2026 10:55:09 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[랜섬웨어 그룹 Everest가 Southern Oak Insurance·Raines Feldman Littrell 등 미국 보험·법률·의료장비 14곳을 동시 등재. 유출 규모·진위 미확인.]]></description>
+</item>
+<item>
+<title>🇰🇷 🏢 왓챠, 선물하기 정보 1,289건·회원 계정 1명 유출</title>
+<link>https://www.ddaily.co.kr/page/view/2026122410364901185</link>
+<guid isPermaLink="false">https://www.ddaily.co.kr/page/view/2026122410364901185</guid>
+<pubDate>Thu, 24 Dec 2026 10:55:08 +0900</pubDate>
+<category>디지털데일리</category>
+<description><![CDATA[21일 외부 공격으로 회원 694명의 선물하기 정보 1,289건과 TV 로그인 무작위 입력을 통한 회원 1명 계정 유출. 22일 KISA 신고·조치 완료.]]></description>
+</item>
 <item>
 <title>🇰🇷 💻 델인터내셔널, API 접근통제 미흡으로 1만6천여 명 유출…과징금 6.3억</title>
 <link>https://www.yna.co.kr/view/AKR20261224032400530</link>
@@ -85,22 +101,6 @@
 <pubDate>Thu, 24 Dec 2026 05:25:21 +0900</pubDate>
 <category>Ransomware.live</category>
 <description><![CDATA[신생 그룹 TakeOver가 스페인 대형 상호보험사 Pelayo Seguros의 DB 120GB(주민번호 201만 명·은행 계좌 21만 개·결제 695만 건) 탈취와 운영 결제망 접근을 주장하며 5 BTC/666 XMR을 요구했습니다. 실제 피해 여부는 미확인입니다.]]></description>
-</item>
-<item>
-<title>🇦🇺 🏛️ 호주 정부 기관들, 연말 해킹 대비 온라인 서비스 선제 중단</title>
-<link>https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/</link>
-<guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/</guid>
-<pubDate>Thu, 24 Dec 2026 05:25:20 +0900</pubDate>
-<category>BleepingComputer</category>
-<description><![CDATA[호주 신호국(ASD)이 사고 신고 70% 급증을 경고함에 따라 증권투자위원회(ASIC)·고용부(DEWR)가 1월 4일까지 일부 온라인 포털·등록 서비스를 예방 차원에서 일시 중단했습니다. 현재 확인된 정부 침해 사고는 없습니다.]]></description>
-</item>
-<item>
-<title>🇷🇺 🏭 RookLocker, 러 철도 제어·연구기관 NIITKD 255GB 공개·2TB 추가 예고(미확인)</title>
-<link>https://www.ransomware.live/id/TklJVEtEQFJvb2tMb2NrZXI</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/TklJVEtEQFJvb2tMb2NrZXI</guid>
-<pubDate>Thu, 24 Dec 2026 05:09:38 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[신생 랜섬웨어 그룹 RookLocker가 러시아 철도 기술·진단·제어 시스템 연구설계사 NIITKD의 데이터 255GB 탈취 및 추가 약 2TB 공개를 예고했습니다. 실제 피해 여부는 미확인입니다.]]></description>
 </item>
 </channel>
 </rss>
