@@ -4,8 +4,24 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Thu, 24 Dec 2026 23:09:21 +0900</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 23:24:37 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🌐 🏦 Lockbit5, 서아프리카개발은행(boad.org) 257GB 탈취 주장(미확인)</title>
+<link>https://www.ransomware.live/id/Ym9hZC5vcmdAbG9ja2JpdDU</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/Ym9hZC5vcmdAbG9ja2JpdDU</guid>
+<pubDate>Thu, 24 Dec 2026 23:24:37 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[랜섬웨어 그룹 Lockbit5가 파일 21만여 개·257GB 유출을 주장하며 피해 명단에 등재. 실제 피해 범위는 미확인.]]></description>
+</item>
+<item>
+<title>🇰🇷 🏛️ 국민체육진흥공단 사이버 침해 정황…서버 65대 보안 위협 명시</title>
+<link>https://www.dailysecu.com/news/articleView.html?idxno=210488</link>
+<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210488</guid>
+<pubDate>Thu, 24 Dec 2026 23:24:36 +0900</pubDate>
+<category>데일리시큐</category>
+<description><![CDATA[외부 인력 모집 공고에 서버 230대 중 65대 위협 발견, 웹셸·백도어 제거 및 인증정보 교체·EDR 구축 등 침해 후속 업무 명시.]]></description>
+</item>
 <item>
 <title>🇯🇵 🛒 KFC 재팬, 외부 분석 서비스 해킹으로 최대 1,745만 명 유출 우려</title>
 <link>https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/</link>
@@ -85,22 +101,6 @@
 <pubDate>Thu, 24 Dec 2026 17:39:39 +0900</pubDate>
 <category>뉴스S</category>
 <description><![CDATA[20~21일 비인가 접근으로 회원정보(아이디·이름·인증정보·관심종목 등) 조회 요청을 확인해 젠포트 등 전 서비스를 중단하고 토큰 무효화·KISA 신고 후 선제 통지했다. 올해 두 번째 침해다.]]></description>
-</item>
-<item>
-<title>🇰🇷 🏢 [후속] 건라(Gunra), 커리어넷 내부·회원 데이터 샘플 공개</title>
-<link>https://www.boannews.com/news/articleView.html?idxno=148240</link>
-<guid isPermaLink="false">https://www.boannews.com/news/articleView.html?idxno=148240</guid>
-<pubDate>Thu, 24 Dec 2026 17:39:38 +0900</pubDate>
-<category>보안뉴스</category>
-<description><![CDATA[협상 기한이 지나자 다크웹에 개인 회원(ID·이름·생년월일·연락처·이메일·주소) 리스트와 내부 데이터 캡처 6장을 올렸다. 2024년 160만 명 유출 이후 또다시 피해를 입었다.]]></description>
-</item>
-<item>
-<title>🇸🇬 🏥 싱가포르 NHG Health 해킹…약 110만 명 개인정보 무단 접근</title>
-<link>https://www.channelnewsasia.com/singapore/nhg-cybersecurity-incident-personal-data-synpaxe-6735791</link>
-<guid isPermaLink="false">https://www.channelnewsasia.com/singapore/nhg-cybersecurity-incident-personal-data-synpaxe-6735791</guid>
-<pubDate>Thu, 24 Dec 2026 17:09:56 +0900</pubDate>
-<category>CNA</category>
-<description><![CDATA[외부 CRM 설문 벤더 취약점과 세션 키 악용으로 8~9월 3차례 이름·연락처·NRIC·만성질환 코드에 접근됐다. 진료기록·금융정보는 미포함, 경찰·당국 신고.]]></description>
 </item>
 </channel>
 </rss>
