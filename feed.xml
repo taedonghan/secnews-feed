@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Thu, 24 Dec 2026 22:24:26 +0900</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 23:09:21 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇯🇵 🛒 KFC 재팬, 외부 분석 서비스 해킹으로 최대 1,745만 명 유출 우려</title>
+<link>https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/</link>
+<guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/</guid>
+<pubDate>Thu, 24 Dec 2026 23:09:21 +0900</pubDate>
+<category>BleepingComputer</category>
+<description><![CDATA[외부 클라우드 분석 서비스 침해로 앱 회원·임직원 최대 1,745만 명의 이름·연락처·이메일·KFC 카드번호 등 유출 우려. 카드정보·비밀번호는 미보유, 선불카드 일부 중단.]]></description>
+</item>
 <item>
 <title>🇺🇸 🏥 Rhysida, 美 University Hospitals 362GB 탈취 주장(미확인)</title>
 <link>https://www.ransomware.live/id/VW5pdmVyc2l0eSBIb3NwaXRhbHMgSGVhbHRoIFN5c3RlbUByaHlzaWRh</link>
@@ -93,14 +101,6 @@
 <pubDate>Thu, 24 Dec 2026 17:09:56 +0900</pubDate>
 <category>CNA</category>
 <description><![CDATA[외부 CRM 설문 벤더 취약점과 세션 키 악용으로 8~9월 3차례 이름·연락처·NRIC·만성질환 코드에 접근됐다. 진료기록·금융정보는 미포함, 경찰·당국 신고.]]></description>
-</item>
-<item>
-<title>🇰🇷 🏛️ 남양주시 교통약자이동지원센터 개인정보·백업 훼손…서비스 일시 중단</title>
-<link>https://www.dailysecu.com/news/articleView.html?idxno=210487</link>
-<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210487</guid>
-<pubDate>Thu, 24 Dec 2026 16:54:26 +0900</pubDate>
-<category>데일리시큐</category>
-<description><![CDATA[19일 서버 교체 중 바우처택시 관제 데이터와 백업이 손상돼 이용자 장애·이동정보 등이 훼손됐다. 22일 복구 후 개보위에 신고했으며 유출 정황은 없다.]]></description>
 </item>
 </channel>
 </rss>
