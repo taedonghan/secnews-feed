@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Thu, 24 Dec 2026 17:39:38 +0900</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 18:39:38 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🌐 💻 Trellix HX 치명적 취약점 3건 실제 악용…CVSS 10.0 명령 실행 포함</title>
+<link>https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html</guid>
+<pubDate>Thu, 24 Dec 2026 18:39:38 +0900</pubDate>
+<category>The Hacker News</category>
+<description><![CDATA[인증 우회·SSRF(CVE-2026-13403 등)가 무인증 원격 악용돼 EU KEV에 등재됐으며, Trellix는 긴급 패치와 외부 노출 차단을 권고했습니다.]]></description>
+</item>
 <item>
 <title>🇰🇷 💳 퀀트 플랫폼 뉴지스탁 해킹…전 서비스 중단·개인정보 유출 가능성</title>
 <link>https://news-s.kr/view.html?id=L261224172136e3af</link>
@@ -93,14 +101,6 @@
 <pubDate>Thu, 24 Dec 2026 13:54:17 +0900</pubDate>
 <category>디지털데일리</category>
 <description><![CDATA[12월 4일 외부 공격으로 세미나·행사 안내용 연락처 파일(성명·이메일·연락처)이 유출됐다. 계정 차단·전사 비밀번호 변경·MFA 강화 후 KISA·개보위에 신고했다.]]></description>
-</item>
-<item>
-<title>🇰🇷 🏭 삼환기업 사내 서버 랜섬웨어 마비…고객·협력사 개인정보 유출 의심</title>
-<link>https://www.nbntv.co.kr/news/articleView.html?idxno=4029684</link>
-<guid isPermaLink="false">https://www.nbntv.co.kr/news/articleView.html?idxno=4029684</guid>
-<pubDate>Thu, 24 Dec 2026 13:39:27 +0900</pubDate>
-<category>내외경제TV</category>
-<description><![CDATA[16일 랜섬웨어 공격으로 서버가 마비돼 복구 중 임직원·수분양자·협력사 정보 유출 정황을 확인하고 개보위·KISA에 신고했다. 규모는 미공개다.]]></description>
 </item>
 </channel>
 </rss>
