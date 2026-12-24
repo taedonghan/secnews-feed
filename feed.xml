@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Fri, 25 Dec 2026 00:09:40 +0900</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 00:24:26 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇬🇧 🛒 Interlock, 영국 아시안 마트 Oseyo(GKSS Limited) 침해 주장(미확인)</title>
+<link>https://www.ransomware.live/id/R0tTUyBMaW1pdGVkQGludGVybG9jaw</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/R0tTUyBMaW1pdGVkQGludGVybG9jaw</guid>
+<pubDate>Fri, 25 Dec 2026 00:24:26 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[랜섬웨어 그룹 Interlock이 영국 아시안 슈퍼마켓 체인 Oseyo 운영사 GKSS Limited의 고객·임직원·공급사 개인정보 탈취를 주장하며 유출 사이트에 등재(용량 미공개).]]></description>
+</item>
 <item>
 <title>🇺🇸 🏥 Booba Project, 美 Access Health Louisiana 95GB 탈취 주장(미확인)</title>
 <link>https://www.ransomware.live/id/QWNjZXNzIEhlYWx0aCBMb3Vpc2lhbmFAQm9vYmEgUHJvamVjdA</link>
@@ -93,14 +101,6 @@
 <pubDate>Thu, 24 Dec 2026 22:24:26 +0900</pubDate>
 <category>Ransomware.live</category>
 <description><![CDATA[10월 21~22일 연구·설문 플랫폼 침해로 2011~2026년 파일 65만건·서명 동의서·사망진단서 등을 탈취했다고 주장했습니다(25일 공개 예고).]]></description>
-</item>
-<item>
-<title>🌐 💻 PaperCut NG·MF 서버, AI 활용 제로데이 공격 표적…패치 28일 배포 예정</title>
-<link>https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/</link>
-<guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/</guid>
-<pubDate>Thu, 24 Dec 2026 22:09:37 +0900</pubDate>
-<category>BleepingComputer</category>
-<description><![CDATA[인터넷 노출 서버 대상 다단계 공격이 확인돼 28일 23:00 UTC 패치 전까지 외부 접근 차단을 권고했습니다(24 이하 백포트 불가).]]></description>
 </item>
 </channel>
 </rss>
