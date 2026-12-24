@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Thu, 24 Dec 2026 15:39:40 +0900</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 16:24:39 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🏥 [후속] 국제성모병원도 환자번호 유출…한국신용카드결제 해킹 피해 확산</title>
+<link>https://www.dailysecu.com/news/articleView.html?idxno=210486</link>
+<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210486</guid>
+<pubDate>Thu, 24 Dec 2026 16:24:39 +0900</pubDate>
+<category>데일리시큐</category>
+<description><![CDATA[한국신용카드결제(KOCES) 스마트RPA 해킹 여파로 2020.7~2025.12 결제 고객 일부의 환자번호가 유출됐다. 사고 9일 뒤 통보됐으며 피해 인원·카드번호 유출 여부는 미공개다.]]></description>
+</item>
 <item>
 <title>🇺🇸 🏛️ 미 오마하·더글러스카운티 공동 행정망 랜섬웨어…자료 탈취 확인</title>
 <link>https://www.dailysecu.com/news/articleView.html?idxno=210481</link>
@@ -93,14 +101,6 @@
 <pubDate>Thu, 24 Dec 2026 13:09:28 +0900</pubDate>
 <category>내일신문</category>
 <description><![CDATA[KBS는 유출된 가맹점주 은행명·계좌번호 암호화가 풀렸고 한전 해커와 동일인이라 보도. 현대카드는 조사 중이며 해제 여부는 미확인이라 밝혔다.]]></description>
-</item>
-<item>
-<title>🇰🇷 💻 [후속] KT클라우드 비즈오피스 해킹…차병원·에어프레미아 등 영향권</title>
-<link>https://www.thelec.kr/news/articleView.html?idxno=67371</link>
-<guid isPermaLink="false">https://www.thelec.kr/news/articleView.html?idxno=67371</guid>
-<pubDate>Thu, 24 Dec 2026 11:39:30 +0900</pubDate>
-<category>디일렉</category>
-<description><![CDATA[이메일 7만7천여 건·연락처 300여 건 무단 조회 시도(반출 차단). SQL 인젝션 추정 속 개발사 가온아이와 책임 공방.]]></description>
 </item>
 </channel>
 </rss>
