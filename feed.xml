@@ -4,8 +4,32 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Fri, 25 Dec 2026 03:39:20 +0900</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 07:09:48 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🌐 💳 오닉스(XCN) 60억 개 공격 시도…99.85% 차단·전액 보전 방침</title>
+<link>https://bloomingbit.io/feed/news/127321</link>
+<guid isPermaLink="false">https://bloomingbit.io/feed/news/127321</guid>
+<pubDate>Fri, 25 Dec 2026 07:09:50 +0900</pubDate>
+<category>블루밍비트</category>
+<description><![CDATA[유출된 0.15%는 전액 보전 예정이며 개인 지갑 해킹과 무관. 브리지 및 업비트·빗썸 입출금 일시 중단.]]></description>
+</item>
+<item>
+<title>🌐 💳 버터네트워크 Router V3 해킹…약 317만 달러 탈취</title>
+<link>https://cointelegraph-kr.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million</link>
+<guid isPermaLink="false">https://cointelegraph-kr.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million</guid>
+<pubDate>Fri, 25 Dec 2026 07:09:49 +0900</pubDate>
+<category>코인텔레그래프</category>
+<description><![CDATA[이더리움·BNB·트론 등 지갑 승인 권한 악용해 약 317만 달러 유출. 모든 체인에서 Router V3 승인 취소 권고.]]></description>
+</item>
+<item>
+<title>🌐 💳 월렛커넥트 침해로 일부 이용자 개인정보 유출</title>
+<link>https://blockchainseoul.kr/article/38991</link>
+<guid isPermaLink="false">https://blockchainseoul.kr/article/38991</guid>
+<pubDate>Fri, 25 Dec 2026 07:09:48 +0900</pubDate>
+<category>코인니스·블록체인서울</category>
+<description><![CDATA[사이버 공격으로 결제(Pay) 이용자 정보와 대시보드 연락처 일부 노출 확인. 지갑·거래 피해 징후는 없으며 피싱 주의 당부.]]></description>
+</item>
 <item>
 <title>🇺🇸 🏢 Eclipse, 글로벌 자동차 시트 제조사 Adient 침해 주장(미확인)</title>
 <link>https://www.ransomware.live/id/QWRpZW50IFVTIExMQ0BFY2xpcHNl</link>
@@ -77,30 +101,6 @@
 <pubDate>Fri, 25 Dec 2026 01:39:40 +0900</pubDate>
 <category>Ransomware.live</category>
 <description><![CDATA[신흥 그룹 Redwire가 Intermountain Health 환자 7.7만 명(성명·연락처·주소·수술/출산 일정·결제정보) 및 내부 자료 10.9만 건 탈취 주장(26일 공개 예고·미확인).]]></description>
-</item>
-<item>
-<title>🇺🇸 💳 Redwire, 美 학자금금융 Navient 110만 건 탈취 주장(미확인)</title>
-<link>https://www.ransomware.live/id/TmF2aWVudEBSZWR3aXJl</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/TmF2aWVudEBSZWR3aXJl</guid>
-<pubDate>Fri, 25 Dec 2026 01:39:39 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[신흥 랜섬웨어 그룹 Redwire가 Navient 차주 금융기록 110만 건(신용점수·소득·부채비율·상환/연체 이력) 보유를 주장하며 26일 공개 예고(미확인).]]></description>
-</item>
-<item>
-<title>🌐 💻 Grafana SQL Expressions RCE 취약점 공개(CVE-2026-142621, CVSS 9.2)</title>
-<link>https://grafana.com/security/security-advisories/cve-2026-142621/</link>
-<guid isPermaLink="false">https://grafana.com/security/security-advisories/cve-2026-142621/</guid>
-<pubDate>Fri, 25 Dec 2026 00:54:47 +0900</pubDate>
-<category>Grafana / Canadian Centre for Cyber Security</category>
-<description><![CDATA[Grafana OSS·Enterprise의 SQL Expressions 경합 조건으로 메모리 손상 및 원격 코드 실행(RCE) 가능. Viewer 권한(익명 허용 시 무인증) 악용 가능, 13.1.0부터 기본 활성(12.4.18·13.0.16·13.1.13·13.2.9·13.3.4·13.4.1 미만 영향).]]></description>
-</item>
-<item>
-<title>🇬🇧 🛒 Interlock, 영국 아시안 마트 Oseyo(GKSS Limited) 침해 주장(미확인)</title>
-<link>https://www.ransomware.live/id/R0tTUyBMaW1pdGVkQGludGVybG9jaw</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/R0tTUyBMaW1pdGVkQGludGVybG9jaw</guid>
-<pubDate>Fri, 25 Dec 2026 00:24:26 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[랜섬웨어 그룹 Interlock이 영국 아시안 슈퍼마켓 체인 Oseyo 운영사 GKSS Limited의 고객·임직원·공급사 개인정보 탈취를 주장하며 유출 사이트에 등재(용량 미공개).]]></description>
 </item>
 </channel>
 </rss>
