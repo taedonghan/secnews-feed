@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Fri, 25 Dec 2026 00:24:26 +0900</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 00:54:47 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🌐 💻 Grafana SQL Expressions RCE 취약점 공개(CVE-2026-142621, CVSS 9.2)</title>
+<link>https://grafana.com/security/security-advisories/cve-2026-142621/</link>
+<guid isPermaLink="false">https://grafana.com/security/security-advisories/cve-2026-142621/</guid>
+<pubDate>Fri, 25 Dec 2026 00:54:47 +0900</pubDate>
+<category>Grafana / Canadian Centre for Cyber Security</category>
+<description><![CDATA[Grafana OSS·Enterprise의 SQL Expressions 경합 조건으로 메모리 손상 및 원격 코드 실행(RCE) 가능. Viewer 권한(익명 허용 시 무인증) 악용 가능, 13.1.0부터 기본 활성(12.4.18·13.0.16·13.1.13·13.2.9·13.3.4·13.4.1 미만 영향).]]></description>
+</item>
 <item>
 <title>🇬🇧 🛒 Interlock, 영국 아시안 마트 Oseyo(GKSS Limited) 침해 주장(미확인)</title>
 <link>https://www.ransomware.live/id/R0tTUyBMaW1pdGVkQGludGVybG9jaw</link>
@@ -93,14 +101,6 @@
 <pubDate>Thu, 24 Dec 2026 23:09:21 +0900</pubDate>
 <category>BleepingComputer</category>
 <description><![CDATA[외부 클라우드 분석 서비스 침해로 앱 회원·임직원 최대 1,745만 명의 이름·연락처·이메일·KFC 카드번호 등 유출 우려. 카드정보·비밀번호는 미보유, 선불카드 일부 중단.]]></description>
-</item>
-<item>
-<title>🇺🇸 🏥 Rhysida, 美 University Hospitals 362GB 탈취 주장(미확인)</title>
-<link>https://www.ransomware.live/id/VW5pdmVyc2l0eSBIb3NwaXRhbHMgSGVhbHRoIFN5c3RlbUByaHlzaWRh</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/VW5pdmVyc2l0eSBIb3NwaXRhbHMgSGVhbHRoIFN5c3RlbUByaHlzaWRh</guid>
-<pubDate>Thu, 24 Dec 2026 22:24:26 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[10월 21~22일 연구·설문 플랫폼 침해로 2011~2026년 파일 65만건·서명 동의서·사망진단서 등을 탈취했다고 주장했습니다(25일 공개 예고).]]></description>
 </item>
 </channel>
 </rss>
