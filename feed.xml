@@ -4,8 +4,24 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Thu, 24 Dec 2026 23:24:37 +0900</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 23:39:47 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🌐 💳 세금·사회보장 등 8개국 300여 결제 페이지에 카드 스키머 삽입</title>
+<link>https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html</guid>
+<pubDate>Thu, 24 Dec 2026 23:39:48 +0900</pubDate>
+<category>The Hacker News</category>
+<description><![CDATA[PartyLine 캠페인이 서드파티 스크립트·CDN을 통해 300여 결제 페이지에 WebRTC 기반 카드 탈취 로더를 삽입(30일간 106만회 이상 요청).]]></description>
+</item>
+<item>
+<title>🇯🇵 🏢 日 토요코인 등 629개 호텔 위탁 시스템 해킹…한국인 피해 우려</title>
+<link>https://www.dailysecu.com/news/articleView.html?idxno=210489</link>
+<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210489</guid>
+<pubDate>Thu, 24 Dec 2026 23:39:47 +0900</pubDate>
+<category>데일리시큐</category>
+<description><![CDATA[위탁사 액티밸류즈 시스템 침해로 210개 기업·629개 시설 영향. 고객 이름·연락처·이메일·문의내용 유출 가능성, 사칭 피싱 주의.]]></description>
+</item>
 <item>
 <title>🌐 🏦 Lockbit5, 서아프리카개발은행(boad.org) 257GB 탈취 주장(미확인)</title>
 <link>https://www.ransomware.live/id/Ym9hZC5vcmdAbG9ja2JpdDU</link>
@@ -85,22 +101,6 @@
 <pubDate>Thu, 24 Dec 2026 19:39:38 +0900</pubDate>
 <category>국제신문</category>
 <description><![CDATA[KOCES 스마트RPA 해킹 여파로 고객번호·이름·카드번호가 유출됐으며, 암호화된 카드번호의 복호화 시도가 확인돼 규모를 파악 중입니다.]]></description>
-</item>
-<item>
-<title>🌐 💻 Trellix HX 치명적 취약점 3건 실제 악용…CVSS 10.0 명령 실행 포함</title>
-<link>https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html</link>
-<guid isPermaLink="false">https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html</guid>
-<pubDate>Thu, 24 Dec 2026 18:39:38 +0900</pubDate>
-<category>The Hacker News</category>
-<description><![CDATA[인증 우회·SSRF(CVE-2026-13403 등)가 무인증 원격 악용돼 EU KEV에 등재됐으며, Trellix는 긴급 패치와 외부 노출 차단을 권고했습니다.]]></description>
-</item>
-<item>
-<title>🇰🇷 💳 퀀트 플랫폼 뉴지스탁 해킹…전 서비스 중단·개인정보 유출 가능성</title>
-<link>https://news-s.kr/view.html?id=L261224172136e3af</link>
-<guid isPermaLink="false">https://news-s.kr/view.html?id=L261224172136e3af</guid>
-<pubDate>Thu, 24 Dec 2026 17:39:39 +0900</pubDate>
-<category>뉴스S</category>
-<description><![CDATA[20~21일 비인가 접근으로 회원정보(아이디·이름·인증정보·관심종목 등) 조회 요청을 확인해 젠포트 등 전 서비스를 중단하고 토큰 무효화·KISA 신고 후 선제 통지했다. 올해 두 번째 침해다.]]></description>
 </item>
 </channel>
 </rss>
