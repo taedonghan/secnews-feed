@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Fri, 25 Dec 2026 03:09:30 +0900</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 03:39:20 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇺🇸 🏢 Eclipse, 글로벌 자동차 시트 제조사 Adient 침해 주장(미확인)</title>
+<link>https://www.ransomware.live/id/QWRpZW50IFVTIExMQ0BFY2xpcHNl</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/QWRpZW50IFVTIExMQ0BFY2xpcHNl</guid>
+<pubDate>Fri, 25 Dec 2026 03:39:20 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[랜섬웨어 그룹 Eclipse가 세계 최대 자동차 시트 제조사 Adient(매출 145억 달러, 직원 6.5만 명)의 인사·급여 포털 및 SQL DB(약 415GB 규모) 침해를 주장. 2027년 1월 2일 21:06 UTC를 공개 시한으로 예고(미확인).]]></description>
+</item>
 <item>
 <title>🇰🇷 🏢 대원엔터테인먼트 채널J, 관리자 페이지 45시간 노출…회원 정보 유출 우려</title>
 <link>https://www.dailysecu.com/news/articleView.html?idxno=210493</link>
@@ -93,14 +101,6 @@
 <pubDate>Fri, 25 Dec 2026 00:24:26 +0900</pubDate>
 <category>Ransomware.live</category>
 <description><![CDATA[랜섬웨어 그룹 Interlock이 영국 아시안 슈퍼마켓 체인 Oseyo 운영사 GKSS Limited의 고객·임직원·공급사 개인정보 탈취를 주장하며 유출 사이트에 등재(용량 미공개).]]></description>
-</item>
-<item>
-<title>🇺🇸 🏥 Booba Project, 美 Access Health Louisiana 95GB 탈취 주장(미확인)</title>
-<link>https://www.ransomware.live/id/QWNjZXNzIEhlYWx0aCBMb3Vpc2lhbmFAQm9vYmEgUHJvamVjdA</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/QWNjZXNzIEhlYWx0aCBMb3Vpc2lhbmFAQm9vYmEgUHJvamVjdA</guid>
-<pubDate>Fri, 25 Dec 2026 00:09:42 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[랜섬웨어 그룹 Booba Project가 미국 루이지애나 의료기관 accesshealthla.org 95GB 탈취를 주장하며 등재(세부 항목 미공개).]]></description>
 </item>
 </channel>
 </rss>
