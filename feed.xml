@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Thu, 24 Dec 2026 13:09:29 +0900</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 13:25:14 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 💳 [후속] 현대카드 84만 건 유출, 2016년 외주 API 개발 오류 확인</title>
+<link>https://www.news1.kr/finance/general-finance/6397880</link>
+<guid isPermaLink="false">https://www.news1.kr/finance/general-finance/6397880</guid>
+<pubDate>Thu, 24 Dec 2026 13:25:14 +0900</pubDate>
+<category>뉴스1</category>
+<description><![CDATA[개보위 제출 자료에 따르면 2016년 외주 개발한 적립률 조회 API 응답에 점주 개인정보 6종이 과다 노출됐으며 12월 4일 반복 호출로 약 84만 건이 수집됐다.]]></description>
+</item>
 <item>
 <title>🇰🇷 💳 [후속] 현대카드 유출 가맹점주 DB 암호화 해제 의혹…한전 해커 동일인</title>
 <link>https://www.naeil.com/news/read/613592</link>
@@ -93,14 +101,6 @@
 <pubDate>Thu, 24 Dec 2026 08:54:54 +0900</pubDate>
 <category>아이뉴스24</category>
 <description><![CDATA[AI 학습 플랫폼 콴다(매스프레소)에서 개발·테스트 서버(11만5,226명)와 내부 프로그램(32명) 접근통제 허점으로 11만5,258명이 추가 유출됐습니다. 기존 9,490명 포함 누적 12만4,748명이며, 비밀번호·연락처·금융정보는 제외됐습니다.]]></description>
-</item>
-<item>
-<title>🌐 🏭 Sanguis, 아람코 공급망 업체 ISCC·Jaroudi Group 5.2만 건 탈취 주장(미확인)</title>
-<link>https://www.ransomware.live/id/SVNDQyAvIEpBUk9VREkgR1JPVVBAU2FuZ3Vpcw</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/SVNDQyAvIEpBUk9VREkgR1JPVVBAU2FuZ3Vpcw</guid>
-<pubDate>Thu, 24 Dec 2026 08:09:22 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[신생 그룹 Sanguis가 아람코 공급망 계약업체(ISCC/Jaroudi Group)에서 고객사 2,772곳·이메일 4,493건·아람코 관련 유지보수 계약 19건 등 5.2만 건(247MB) 탈취를 주장하며 25만 달러를 요구했습니다. 신생 그룹 주장이므로 미확인 상태입니다.]]></description>
 </item>
 </channel>
 </rss>
