@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Thu, 24 Dec 2026 22:09:37 +0900</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 22:24:26 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇺🇸 🏥 Rhysida, 美 University Hospitals 362GB 탈취 주장(미확인)</title>
+<link>https://www.ransomware.live/id/VW5pdmVyc2l0eSBIb3NwaXRhbHMgSGVhbHRoIFN5c3RlbUByaHlzaWRh</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/VW5pdmVyc2l0eSBIb3NwaXRhbHMgSGVhbHRoIFN5c3RlbUByaHlzaWRh</guid>
+<pubDate>Thu, 24 Dec 2026 22:24:26 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[10월 21~22일 연구·설문 플랫폼 침해로 2011~2026년 파일 65만건·서명 동의서·사망진단서 등을 탈취했다고 주장했습니다(25일 공개 예고).]]></description>
+</item>
 <item>
 <title>🌐 💻 PaperCut NG·MF 서버, AI 활용 제로데이 공격 표적…패치 28일 배포 예정</title>
 <link>https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/</link>
@@ -93,14 +101,6 @@
 <pubDate>Thu, 24 Dec 2026 16:54:26 +0900</pubDate>
 <category>데일리시큐</category>
 <description><![CDATA[19일 서버 교체 중 바우처택시 관제 데이터와 백업이 손상돼 이용자 장애·이동정보 등이 훼손됐다. 22일 복구 후 개보위에 신고했으며 유출 정황은 없다.]]></description>
-</item>
-<item>
-<title>🇰🇷 🏥 [후속] 국제성모병원도 환자번호 유출…한국신용카드결제 해킹 피해 확산</title>
-<link>https://www.dailysecu.com/news/articleView.html?idxno=210486</link>
-<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210486</guid>
-<pubDate>Thu, 24 Dec 2026 16:24:39 +0900</pubDate>
-<category>데일리시큐</category>
-<description><![CDATA[한국신용카드결제(KOCES) 스마트RPA 해킹 여파로 2020.7~2025.12 결제 고객 일부의 환자번호가 유출됐다. 사고 9일 뒤 통보됐으며 피해 인원·카드번호 유출 여부는 미공개다.]]></description>
 </item>
 </channel>
 </rss>
