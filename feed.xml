@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Thu, 24 Dec 2026 21:09:38 +0900</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 22:09:37 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🌐 💻 PaperCut NG·MF 서버, AI 활용 제로데이 공격 표적…패치 28일 배포 예정</title>
+<link>https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/</link>
+<guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/</guid>
+<pubDate>Thu, 24 Dec 2026 22:09:37 +0900</pubDate>
+<category>BleepingComputer</category>
+<description><![CDATA[인터넷 노출 서버 대상 다단계 공격이 확인돼 28일 23:00 UTC 패치 전까지 외부 접근 차단을 권고했습니다(24 이하 백포트 불가).]]></description>
+</item>
 <item>
 <title>🇰🇷 🏛️ 부산교통공사 도시철도 모바일 앱 개인정보 유출 가능성 공지</title>
 <link>https://www.newsis.com/view/NISX20261224_0003923785</link>
@@ -93,14 +101,6 @@
 <pubDate>Thu, 24 Dec 2026 16:24:39 +0900</pubDate>
 <category>데일리시큐</category>
 <description><![CDATA[한국신용카드결제(KOCES) 스마트RPA 해킹 여파로 2020.7~2025.12 결제 고객 일부의 환자번호가 유출됐다. 사고 9일 뒤 통보됐으며 피해 인원·카드번호 유출 여부는 미공개다.]]></description>
-</item>
-<item>
-<title>🇺🇸 🏛️ 미 오마하·더글러스카운티 공동 행정망 랜섬웨어…자료 탈취 확인</title>
-<link>https://www.dailysecu.com/news/articleView.html?idxno=210481</link>
-<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210481</guid>
-<pubDate>Thu, 24 Dec 2026 15:39:40 +0900</pubDate>
-<category>데일리시큐</category>
-<description><![CDATA[MS 웹서버 취약점(NemesIIS) 악용으로 행정·경찰망 장애 및 자료 탈취 확인. INC가 범행 주장, 피해 범위 조사 중.]]></description>
 </item>
 </channel>
 </rss>
