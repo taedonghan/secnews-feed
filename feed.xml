@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Fri, 25 Dec 2026 07:24:27 +0900</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 08:24:24 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇺🇸 🏢 Falcon, 美 항공우주·방산 상장사 AAR CORP 데이터 공개 예고(미확인)</title>
+<link>https://www.ransomware.live/id/QUFSIENPUlBARmFsY29u</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/QUFSIENPUlBARmFsY29u</guid>
+<pubDate>Fri, 25 Dec 2026 08:24:24 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[랜섬웨어 그룹 Falcon이 뉴욕증권거래소 상장 항공우주·방산 기업 AAR CORP(NYSE: AIR)를 피해 명단에 올리고 12월 27일(UTC)까지 미응답 시 데이터를 공개하겠다고 예고했다(용량·항목 미공개).]]></description>
+</item>
 <item>
 <title>🌐 💻 PyPI 'AdalFlow' 1.1.5 공급망 공격…개발자 자격증명 탈취</title>
 <link>https://www.stepsecurity.io/blog/adalflow-pypi-supply-chain-attack</link>
@@ -93,14 +101,6 @@
 <pubDate>Fri, 25 Dec 2026 01:39:42 +0900</pubDate>
 <category>Ransomware.live</category>
 <description><![CDATA[신흥 그룹 Redwire가 미국 Blue Cross Blue Shield 계열 Regence의 의료 제공자 정보 700만 건(성명·NPI·전문과목·연락처·주소) 탈취 주장(26일 공개 예고·미확인).]]></description>
-</item>
-<item>
-<title>🇺🇸 🏥 Redwire, 美 Premier Inc 의료인 34.5만 명 주장(미확인)</title>
-<link>https://www.ransomware.live/id/UHJlbWllciBJbmNAUmVkd2lyZQ</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/UHJlbWllciBJbmNAUmVkd2lyZQ</guid>
-<pubDate>Fri, 25 Dec 2026 01:39:41 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[신흥 그룹 Redwire가 미국 의료 공동구매기관 Premier Inc 의료인 34.5만 명(성명·생년월일·면허번호·주소) 및 1,081개 병원 디렉터리 탈취 주장(26일 공개 예고·미확인).]]></description>
 </item>
 </channel>
 </rss>
