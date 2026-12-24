@@ -4,8 +4,32 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Thu, 24 Dec 2026 23:54:40 +0900</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 00:09:40 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇺🇸 🏥 Booba Project, 美 Access Health Louisiana 95GB 탈취 주장(미확인)</title>
+<link>https://www.ransomware.live/id/QWNjZXNzIEhlYWx0aCBMb3Vpc2lhbmFAQm9vYmEgUHJvamVjdA</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/QWNjZXNzIEhlYWx0aCBMb3Vpc2lhbmFAQm9vYmEgUHJvamVjdA</guid>
+<pubDate>Fri, 25 Dec 2026 00:09:42 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[랜섬웨어 그룹 Booba Project가 미국 루이지애나 의료기관 accesshealthla.org 95GB 탈취를 주장하며 등재(세부 항목 미공개).]]></description>
+</item>
+<item>
+<title>🇳🇱 🏥 Booba Project, 네덜란드 의료그룹 Lelie zorggroep 162GB 주장(미확인)</title>
+<link>https://www.ransomware.live/id/TGVsaWUgem9yZ2dyb2VwQEJvb2JhIFByb2plY3Q</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/TGVsaWUgem9yZ2dyb2VwQEJvb2JhIFByb2plY3Q</guid>
+<pubDate>Fri, 25 Dec 2026 00:09:41 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[랜섬웨어 그룹 Booba Project가 네덜란드 의료·요양기관 leliezorggroep.nl 162GB 탈취를 주장하며 등재(세부 항목 미공개).]]></description>
+</item>
+<item>
+<title>🇺🇸 🏛️ Booba Project, 美 LA 노숙인서비스국(LAHSA) 326GB 탈취 주장(미확인)</title>
+<link>https://www.ransomware.live/id/TG9zIEFuZ2VsZXMgSG9tZWxlc3MgU2VydmljZXMgQXV0aG9yaXR5QEJvb2JhIFByb2plY3Q</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/TG9zIEFuZ2VsZXMgSG9tZWxlc3MgU2VydmljZXMgQXV0aG9yaXR5QEJvb2JhIFByb2plY3Q</guid>
+<pubDate>Fri, 25 Dec 2026 00:09:40 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[랜섬웨어 그룹 Booba Project가 LA 공공기관 lahsa.org 데이터 326GB 탈취를 주장하며 유출 사이트에 등재(세부 항목 미공개).]]></description>
+</item>
 <item>
 <title>🌐 💻 Vercel AI 프레임워크 'eve' 무인증 RCE 취약점(CVSS 9.3)</title>
 <link>https://apiiro.com/blog/vercel-eve-unauthenticated-rce-self-hosted-ai-agents</link>
@@ -77,30 +101,6 @@
 <pubDate>Thu, 24 Dec 2026 22:09:37 +0900</pubDate>
 <category>BleepingComputer</category>
 <description><![CDATA[인터넷 노출 서버 대상 다단계 공격이 확인돼 28일 23:00 UTC 패치 전까지 외부 접근 차단을 권고했습니다(24 이하 백포트 불가).]]></description>
-</item>
-<item>
-<title>🇰🇷 🏛️ 부산교통공사 도시철도 모바일 앱 개인정보 유출 가능성 공지</title>
-<link>https://www.newsis.com/view/NISX20261224_0003923785</link>
-<guid isPermaLink="false">https://www.newsis.com/view/NISX20261224_0003923785</guid>
-<pubDate>Thu, 24 Dec 2026 21:09:37 +0900</pubDate>
-<category>뉴시스</category>
-<description><![CDATA[23일 불법 접근으로 이름·생년월일·ID·연락처·이메일·CI·비밀번호 유출 의심 정황이 확인돼 네트워크를 격리하고 조사 중입니다.]]></description>
-</item>
-<item>
-<title>🇰🇷 🏥 [후속] 서울대병원 유출, 2014년 결제분은 카드번호·유효기간도 포함</title>
-<link>https://www.sedaily.com/article/20130982</link>
-<guid isPermaLink="false">https://www.sedaily.com/article/20130982</guid>
-<pubDate>Thu, 24 Dec 2026 20:54:26 +0900</pubDate>
-<category>서울경제</category>
-<description><![CDATA[한국결제네트웍스가 사고 11일 만에 통보하고 웹서비스를 중단했으며, 2014년 결제분은 카드번호·유효기간까지 유출된 사실이 추가 확인됐습니다.]]></description>
-</item>
-<item>
-<title>🇰🇷 🏥 서울대병원 환자 개인정보 유출…한국결제네트웍스 해킹</title>
-<link>https://www.yna.co.kr/view/AKR20261224170700002</link>
-<guid isPermaLink="false">https://www.yna.co.kr/view/AKR20261224170700002</guid>
-<pubDate>Thu, 24 Dec 2026 20:24:28 +0900</pubDate>
-<category>연합뉴스</category>
-<description><![CDATA[위탁업체 한국결제네트웍스 침해로 올해 1~3월·8월 결제 환자의 번호·일부 카드번호가 유출됐으며, CVC와 진료정보는 제외됐습니다.]]></description>
 </item>
 </channel>
 </rss>
