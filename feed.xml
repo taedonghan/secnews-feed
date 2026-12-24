@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Thu, 24 Dec 2026 13:39:25 +0900</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 13:54:17 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 💻 클루커스 사내 업무시스템 해킹…마케팅 연락처 개인정보 유출</title>
+<link>https://www.ddaily.co.kr/page/view/2026122413294504916</link>
+<guid isPermaLink="false">https://www.ddaily.co.kr/page/view/2026122413294504916</guid>
+<pubDate>Thu, 24 Dec 2026 13:54:17 +0900</pubDate>
+<category>디지털데일리</category>
+<description><![CDATA[12월 4일 외부 공격으로 세미나·행사 안내용 연락처 파일(성명·이메일·연락처)이 유출됐다. 계정 차단·전사 비밀번호 변경·MFA 강화 후 KISA·개보위에 신고했다.]]></description>
+</item>
 <item>
 <title>🇰🇷 🏭 삼환기업 사내 서버 랜섬웨어 마비…고객·협력사 개인정보 유출 의심</title>
 <link>https://www.nbntv.co.kr/news/articleView.html?idxno=4029684</link>
@@ -93,14 +101,6 @@
 <pubDate>Thu, 24 Dec 2026 10:10:15 +0900</pubDate>
 <category>연합뉴스</category>
 <description><![CDATA[개인정보위가 2024년 2~5월 해커의 포털 API 호출로 고객 1만6,420명(이름·주소·주문·보증정보)이 유출된 델인터내셔널에 과징금 6억3,400만원을 부과했습니다. 호출량 10만 배 급증에도 한 달 넘게 방치했습니다.]]></description>
-</item>
-<item>
-<title>🇺🇸 💻 이반티 클라우드 ITSM 자격증명 탈취…MS 'AI 자동화 공격'</title>
-<link>https://www.boannews.com/news/articleView.html?idxno=148187</link>
-<guid isPermaLink="false">https://www.boannews.com/news/articleView.html?idxno=148187</guid>
-<pubDate>Thu, 24 Dec 2026 10:10:14 +0900</pubDate>
-<category>보안뉴스</category>
-<description><![CDATA[MS가 이반티 ITSM 앱 계정을 노린 '스톰-3429'의 AI 도구 자동화 공격을 포착했습니다. 자격증명 DB 접근과 고객 수백 곳 침입 시도가 확인돼 이반티가 전 고객에게 자격증명 교체를 권고했습니다.]]></description>
 </item>
 </channel>
 </rss>
