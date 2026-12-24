@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Thu, 24 Dec 2026 18:39:38 +0900</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 19:39:38 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🏥 [후속] 부산·해운대백병원도 환자정보 유출…카드번호 복호화 시도 확인</title>
+<link>https://n.news.naver.com/mnews/article/658/0000164904</link>
+<guid isPermaLink="false">https://n.news.naver.com/mnews/article/658/0000164904</guid>
+<pubDate>Thu, 24 Dec 2026 19:39:38 +0900</pubDate>
+<category>국제신문</category>
+<description><![CDATA[KOCES 스마트RPA 해킹 여파로 고객번호·이름·카드번호가 유출됐으며, 암호화된 카드번호의 복호화 시도가 확인돼 규모를 파악 중입니다.]]></description>
+</item>
 <item>
 <title>🌐 💻 Trellix HX 치명적 취약점 3건 실제 악용…CVSS 10.0 명령 실행 포함</title>
 <link>https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html</link>
@@ -93,14 +101,6 @@
 <pubDate>Thu, 24 Dec 2026 14:39:31 +0900</pubDate>
 <category>IT조선</category>
 <description><![CDATA[대만 산업용 컴퓨터 기업 어드밴텍이 23일 보안 침해를 공시했다. 16일 젠틀맨이 1TB 확보를 주장했으나 연관 여부는 미언급, 중대 영향은 없다고 밝혔다.]]></description>
-</item>
-<item>
-<title>🇰🇷 💻 클루커스 사내 업무시스템 해킹…마케팅 연락처 개인정보 유출</title>
-<link>https://www.ddaily.co.kr/page/view/2026122413294504916</link>
-<guid isPermaLink="false">https://www.ddaily.co.kr/page/view/2026122413294504916</guid>
-<pubDate>Thu, 24 Dec 2026 13:54:17 +0900</pubDate>
-<category>디지털데일리</category>
-<description><![CDATA[12월 4일 외부 공격으로 세미나·행사 안내용 연락처 파일(성명·이메일·연락처)이 유출됐다. 계정 차단·전사 비밀번호 변경·MFA 강화 후 KISA·개보위에 신고했다.]]></description>
 </item>
 </channel>
 </rss>
