@@ -4,8 +4,24 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Thu, 24 Dec 2026 09:24:23 +0900</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 10:10:14 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 💻 델인터내셔널, API 접근통제 미흡으로 1만6천여 명 유출…과징금 6.3억</title>
+<link>https://www.yna.co.kr/view/AKR20261224032400530</link>
+<guid isPermaLink="false">https://www.yna.co.kr/view/AKR20261224032400530</guid>
+<pubDate>Thu, 24 Dec 2026 10:10:15 +0900</pubDate>
+<category>연합뉴스</category>
+<description><![CDATA[개인정보위가 2024년 2~5월 해커의 포털 API 호출로 고객 1만6,420명(이름·주소·주문·보증정보)이 유출된 델인터내셔널에 과징금 6억3,400만원을 부과했습니다. 호출량 10만 배 급증에도 한 달 넘게 방치했습니다.]]></description>
+</item>
+<item>
+<title>🇺🇸 💻 이반티 클라우드 ITSM 자격증명 탈취…MS 'AI 자동화 공격'</title>
+<link>https://www.boannews.com/news/articleView.html?idxno=148187</link>
+<guid isPermaLink="false">https://www.boannews.com/news/articleView.html?idxno=148187</guid>
+<pubDate>Thu, 24 Dec 2026 10:10:14 +0900</pubDate>
+<category>보안뉴스</category>
+<description><![CDATA[MS가 이반티 ITSM 앱 계정을 노린 '스톰-3429'의 AI 도구 자동화 공격을 포착했습니다. 자격증명 DB 접근과 고객 수백 곳 침입 시도가 확인돼 이반티가 전 고객에게 자격증명 교체를 권고했습니다.]]></description>
+</item>
 <item>
 <title>🇬🇧 💳 피델리티 인터내셔널 해킹…英 개인투자자 개인정보 유출</title>
 <link>https://www.news2day.co.kr/article/20261224500036</link>
@@ -85,22 +101,6 @@
 <pubDate>Thu, 24 Dec 2026 05:09:38 +0900</pubDate>
 <category>Ransomware.live</category>
 <description><![CDATA[신생 랜섬웨어 그룹 RookLocker가 러시아 철도 기술·진단·제어 시스템 연구설계사 NIITKD의 데이터 255GB 탈취 및 추가 약 2TB 공개를 예고했습니다. 실제 피해 여부는 미확인입니다.]]></description>
-</item>
-<item>
-<title>🇨🇦 💻 캐나다 사이버보안센터, MongoDB Ops Manager 취약점 권고(AV26-1301)</title>
-<link>https://cyber.gc.ca/en/alerts-advisories/mongodb-security-advisory-av26-1301</link>
-<guid isPermaLink="false">https://cyber.gc.ca/en/alerts-advisories/mongodb-security-advisory-av26-1301</guid>
-<pubDate>Thu, 24 Dec 2026 04:39:40 +0900</pubDate>
-<category>Canadian Centre for Cyber Security</category>
-<description><![CDATA[캐나다 사이버보안센터가 MongoDB Ops Manager 8.0.29 이하 및 9.0.3 이하 버전에 영향을 미치는 보안 취약점을 공지했습니다. 관리자는 최신 패치 적용과 보안 점검이 권고됩니다.]]></description>
-</item>
-<item>
-<title>🇰🇷 🏢 Vexy ransomware, 서울 영등포구 Sunset Ripples Wedding 1.79TB 암호화 주장(미확인)</title>
-<link>https://www.ransomware.live/id/U3Vuc2V0IFJpcHBsZXMgV2VkZGluZ0BWZXh5IFJhbnNvbXdhcmU</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/U3Vuc2V0IFJpcHBsZXMgV2VkZGluZ0BWZXh5IFJhbnNvbXdhcmU</guid>
-<pubDate>Thu, 24 Dec 2026 04:24:27 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[랜섬웨어 그룹 Vexy가 서울 영등포구 소재 웨딩·스냅 사진 업체 Sunset Ripples Wedding의 데이터 1.79TB 암호화(유출 여부 불명)를 주장했습니다. 실제 피해 여부는 미확인입니다.]]></description>
 </item>
 </channel>
 </rss>
