@@ -4,8 +4,24 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Fri, 25 Dec 2026 02:54:21 +0900</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 03:09:30 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🏢 대원엔터테인먼트 채널J, 관리자 페이지 45시간 노출…회원 정보 유출 우려</title>
+<link>https://www.dailysecu.com/news/articleView.html?idxno=210493</link>
+<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210493</guid>
+<pubDate>Fri, 25 Dec 2026 03:09:30 +0900</pubDate>
+<category>데일리시큐</category>
+<description><![CDATA[로그인 방식 변경 과정의 인증 오류로 21일 13시~23일 10시까지 약 45시간 관리자 페이지 외부 노출. 이름·생년월일·성별·연락처·주소·이메일 유출 우려. 24일 개보위 신고 완료 및 회원제 종료 연기.]]></description>
+</item>
+<item>
+<title>🇰🇷 🏢 [후속] 커리어넷, 개인정보 유출 공식 확인…이력서·AI 검사 결과 포함</title>
+<link>https://www.dailysecu.com/news/articleView.html?idxno=210494</link>
+<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210494</guid>
+<pubDate>Fri, 25 Dec 2026 03:09:29 +0900</pubDate>
+<category>데일리시큐</category>
+<description><![CDATA[랜섬웨어 그룹 건라(Gunra)의 50GB 탈취 주장 이후 커리어넷이 실제 개인정보 유출을 공식 공지(24일). 취업포털 '커리어'(회원정보·이력서·해시 비밀번호)와 AI 직무역량검사 'C16'(회원정보·검사 결과·해시 비밀번호) 피해 발생(주민번호 미수집, 인원 미공개).]]></description>
+</item>
 <item>
 <title>🇰🇷 🎓 [후속] 극동대, 추가 유출 정황…주민번호 포함 입시·생활관 11만여 건</title>
 <link>https://www.dailysecu.com/news/articleView.html?idxno=210491</link>
@@ -85,22 +101,6 @@
 <pubDate>Fri, 25 Dec 2026 00:09:42 +0900</pubDate>
 <category>Ransomware.live</category>
 <description><![CDATA[랜섬웨어 그룹 Booba Project가 미국 루이지애나 의료기관 accesshealthla.org 95GB 탈취를 주장하며 등재(세부 항목 미공개).]]></description>
-</item>
-<item>
-<title>🇳🇱 🏥 Booba Project, 네덜란드 의료그룹 Lelie zorggroep 162GB 주장(미확인)</title>
-<link>https://www.ransomware.live/id/TGVsaWUgem9yZ2dyb2VwQEJvb2JhIFByb2plY3Q</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/TGVsaWUgem9yZ2dyb2VwQEJvb2JhIFByb2plY3Q</guid>
-<pubDate>Fri, 25 Dec 2026 00:09:41 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[랜섬웨어 그룹 Booba Project가 네덜란드 의료·요양기관 leliezorggroep.nl 162GB 탈취를 주장하며 등재(세부 항목 미공개).]]></description>
-</item>
-<item>
-<title>🇺🇸 🏛️ Booba Project, 美 LA 노숙인서비스국(LAHSA) 326GB 탈취 주장(미확인)</title>
-<link>https://www.ransomware.live/id/TG9zIEFuZ2VsZXMgSG9tZWxlc3MgU2VydmljZXMgQXV0aG9yaXR5QEJvb2JhIFByb2plY3Q</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/TG9zIEFuZ2VsZXMgSG9tZWxlc3MgU2VydmljZXMgQXV0aG9yaXR5QEJvb2JhIFByb2plY3Q</guid>
-<pubDate>Fri, 25 Dec 2026 00:09:40 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[랜섬웨어 그룹 Booba Project가 LA 공공기관 lahsa.org 데이터 326GB 탈취를 주장하며 유출 사이트에 등재(세부 항목 미공개).]]></description>
 </item>
 </channel>
 </rss>
