@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Fri, 25 Dec 2026 07:09:48 +0900</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 07:24:27 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🌐 💻 PyPI 'AdalFlow' 1.1.5 공급망 공격…개발자 자격증명 탈취</title>
+<link>https://www.stepsecurity.io/blog/adalflow-pypi-supply-chain-attack</link>
+<guid isPermaLink="false">https://www.stepsecurity.io/blog/adalflow-pypi-supply-chain-attack</guid>
+<pubDate>Fri, 25 Dec 2026 07:24:27 +0900</pubDate>
+<category>StepSecurity</category>
+<description><![CDATA[LLM 프레임워크 AdalFlow 1.1.5에 백도어 삽입. AI API 키·클라우드·SSH·지갑 정보 탈취하므로 설치 금지 및 키 교체 권고.]]></description>
+</item>
 <item>
 <title>🌐 💳 오닉스(XCN) 60억 개 공격 시도…99.85% 차단·전액 보전 방침</title>
 <link>https://bloomingbit.io/feed/news/127321</link>
@@ -93,14 +101,6 @@
 <pubDate>Fri, 25 Dec 2026 01:39:41 +0900</pubDate>
 <category>Ransomware.live</category>
 <description><![CDATA[신흥 그룹 Redwire가 미국 의료 공동구매기관 Premier Inc 의료인 34.5만 명(성명·생년월일·면허번호·주소) 및 1,081개 병원 디렉터리 탈취 주장(26일 공개 예고·미확인).]]></description>
-</item>
-<item>
-<title>🇺🇸 🏥 Redwire, 美 Intermountain Health 환자 7.7만 명 주장(미확인)</title>
-<link>https://www.ransomware.live/id/SW50ZXJtb3VudGFpbiBIZWFsdGhAUmVkd2lyZQ</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/SW50ZXJtb3VudGFpbiBIZWFsdGhAUmVkd2lyZQ</guid>
-<pubDate>Fri, 25 Dec 2026 01:39:40 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[신흥 그룹 Redwire가 Intermountain Health 환자 7.7만 명(성명·연락처·주소·수술/출산 일정·결제정보) 및 내부 자료 10.9만 건 탈취 주장(26일 공개 예고·미확인).]]></description>
 </item>
 </channel>
 </rss>
