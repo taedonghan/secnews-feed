@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Thu, 24 Dec 2026 15:09:26 +0900</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 15:24:58 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇺🇸 💻 Quantum CatDV 제로데이 2건 실제 악용…CISA KEV 4건 등재</title>
+<link>https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html</guid>
+<pubDate>Thu, 24 Dec 2026 15:24:58 +0900</pubDate>
+<category>The Hacker News</category>
+<description><![CDATA[공격자가 CatDV 무인증 관리자 생성(CVE-2026-156441)·SQLi(156442)를 악용해 파일 쓰기. Movable Type 2건 포함 KEV 등재.]]></description>
+</item>
 <item>
 <title>🇰🇷 🏢 [후속] 본그룹 &quot;랜섬웨어 공격, 개인정보 유출 없음 확인&quot;</title>
 <link>https://www.yna.co.kr/view/AKR20261224109900030</link>
@@ -93,14 +101,6 @@
 <pubDate>Thu, 24 Dec 2026 11:24:25 +0900</pubDate>
 <category>연합뉴스</category>
 <description><![CDATA[블리자드가 아케이드 맵 게시를 일시 중단하고 위반 계정을 차단. 파일 실행 증거는 미발견이라 밝혔으나 SOOP은 경기를 연기.]]></description>
-</item>
-<item>
-<title>🇰🇷 🏦 은행연합회 해킹…대출모집인 5만9천여 명 주민번호 등 유출</title>
-<link>https://www.yna.co.kr/view/AKR20261224070500002</link>
-<guid isPermaLink="false">https://www.yna.co.kr/view/AKR20261224070500002</guid>
-<pubDate>Thu, 24 Dec 2026 11:24:24 +0900</pubDate>
-<category>연합뉴스</category>
-<description><![CDATA[22일 대출모집인 조회 시스템 외부 침해로 성명·주민번호·연락처·증빙서류 등이 유출. 공격 IP 차단 및 관계기관 신고·개별 통지 완료.]]></description>
 </item>
 </channel>
 </rss>
