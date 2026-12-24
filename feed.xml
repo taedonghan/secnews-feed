@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Thu, 24 Dec 2026 20:09:25 +0900</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 20:24:28 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🏥 서울대병원 환자 개인정보 유출…한국결제네트웍스 해킹</title>
+<link>https://www.yna.co.kr/view/AKR20261224170700002</link>
+<guid isPermaLink="false">https://www.yna.co.kr/view/AKR20261224170700002</guid>
+<pubDate>Thu, 24 Dec 2026 20:24:28 +0900</pubDate>
+<category>연합뉴스</category>
+<description><![CDATA[위탁업체 한국결제네트웍스 침해로 올해 1~3월·8월 결제 환자의 번호·일부 카드번호가 유출됐으며, CVC와 진료정보는 제외됐습니다.]]></description>
+</item>
 <item>
 <title>🇰🇷 💳 [후속] KOCES 해킹 여파…신한카드 고객 재발급 안내·일산백병원도 피해</title>
 <link>http://www.4th.kr/news/articleView.html?idxno=2124933</link>
@@ -93,14 +101,6 @@
 <pubDate>Thu, 24 Dec 2026 15:09:26 +0900</pubDate>
 <category>연합뉴스</category>
 <description><![CDATA[12일 랜섬웨어 공격에 대해 외부 전문기관 정밀 조사 결과 개인정보 외부 유출 사실이 없는 것으로 확인. 후속 보안 체계 강화 예정.]]></description>
-</item>
-<item>
-<title>🌐 💻 Open WebUI·facileManager·Webmin 등 고위험 취약점 7건 패치 권고</title>
-<link>https://aretiq.ai/bulletins/2026-12-24/</link>
-<guid isPermaLink="false">https://aretiq.ai/bulletins/2026-12-24/</guid>
-<pubDate>Thu, 24 Dec 2026 14:54:26 +0900</pubDate>
-<category>Aretiq AI</category>
-<description><![CDATA[facileManager(CVSS 10.0, 무인증 SSH 키 탈취)·Open WebUI(9.6)·esm.sh(9.2)·Heimdall·Directus·Webmin 등 6개 제품 취약점 업데이트 권고.]]></description>
 </item>
 </channel>
 </rss>
