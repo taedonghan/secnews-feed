@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Thu, 24 Dec 2026 14:54:26 +0900</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 15:09:26 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🏢 [후속] 본그룹 &quot;랜섬웨어 공격, 개인정보 유출 없음 확인&quot;</title>
+<link>https://www.yna.co.kr/view/AKR20261224109900030</link>
+<guid isPermaLink="false">https://www.yna.co.kr/view/AKR20261224109900030</guid>
+<pubDate>Thu, 24 Dec 2026 15:09:26 +0900</pubDate>
+<category>연합뉴스</category>
+<description><![CDATA[12일 랜섬웨어 공격에 대해 외부 전문기관 정밀 조사 결과 개인정보 외부 유출 사실이 없는 것으로 확인. 후속 보안 체계 강화 예정.]]></description>
+</item>
 <item>
 <title>🌐 💻 Open WebUI·facileManager·Webmin 등 고위험 취약점 7건 패치 권고</title>
 <link>https://aretiq.ai/bulletins/2026-12-24/</link>
@@ -93,14 +101,6 @@
 <pubDate>Thu, 24 Dec 2026 11:24:24 +0900</pubDate>
 <category>연합뉴스</category>
 <description><![CDATA[22일 대출모집인 조회 시스템 외부 침해로 성명·주민번호·연락처·증빙서류 등이 유출. 공격 IP 차단 및 관계기관 신고·개별 통지 완료.]]></description>
-</item>
-<item>
-<title>🇺🇸 🏢 Everest, 美 보험사·로펌 등 14곳 동시 등재(미확인)</title>
-<link>https://www.ransomware.live/id/U291dGhlcm4gT2FrIEluc3VyYW5jZUBldmVyZXN0</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/U291dGhlcm4gT2FrIEluc3VyYW5jZUBldmVyZXN0</guid>
-<pubDate>Thu, 24 Dec 2026 10:55:09 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[랜섬웨어 그룹 Everest가 Southern Oak Insurance·Raines Feldman Littrell 등 미국 보험·법률·의료장비 14곳을 동시 등재. 유출 규모·진위 미확인.]]></description>
 </item>
 </channel>
 </rss>
