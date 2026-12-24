@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Thu, 24 Dec 2026 08:54:54 +0900</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 09:09:30 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🌐 💻 PyPI 패키지 'pyxcp' 공급망 침해…GitHub 전반 악성코드 유포 확인</title>
+<link>https://socket.dev/blog/pyxcp-compromise</link>
+<guid isPermaLink="false">https://socket.dev/blog/pyxcp-compromise</guid>
+<pubDate>Thu, 24 Dec 2026 09:09:30 +0900</pubDate>
+<category>Socket</category>
+<description><![CDATA[자동차·임베디드용 Python 패키지 pyxcp(0.31.1·0.31.2, 현재 삭제)가 침해돼 리눅스 환경 import 시 악성 페이로드를 내려받는 것으로 확인됐습니다. 메인테이너 GitHub 저장소 24곳이 시크릿 탈취·Windows 악성 로더(UCX) 유포에 악용됐으며, 동일 바이너리가 다수 외부 저장소에서도 확산 중입니다.]]></description>
+</item>
 <item>
 <title>🇰🇷 🎓 [후속] 콴다, 11만5천여 명 추가 유출…누적 12만4천여 명(13배)</title>
 <link>https://www.inews24.com/view/9991647</link>
@@ -93,14 +101,6 @@
 <pubDate>Thu, 24 Dec 2026 03:40:09 +0900</pubDate>
 <category>Ransomware.live</category>
 <description><![CDATA[랜섬웨어 그룹 N0n이 알파벳(유튜브 뮤직 542만 건 주장)·도어대시·리프트·맥케슨·HUMAN Security(817GB 주장) 등 21개 기업을 동시 등재했습니다. 과거·서드파티 데이터가 섞여 있으며 실제 침해 여부는 미확인입니다.]]></description>
-</item>
-<item>
-<title>🌐 💻 웹 표준 기구 W3C 해킹…전체 계정 비밀번호 초기화</title>
-<link>https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/</link>
-<guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/</guid>
-<pubDate>Thu, 24 Dec 2026 03:40:08 +0900</pubDate>
-<category>BleepingComputer</category>
-<description><![CDATA[W3C가 12월 19~20일 Nu HTML Checker의 RCE 취약점 악용으로 침해당해 계정 해시·회원 DB·이메일·소스코드 노출 가능성이 있어 전체 비밀번호를 초기화했습니다. 공개 표준 문서는 변조되지 않았습니다.]]></description>
 </item>
 </channel>
 </rss>
