@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Thu, 24 Dec 2026 15:24:58 +0900</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 15:39:40 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇺🇸 🏛️ 미 오마하·더글러스카운티 공동 행정망 랜섬웨어…자료 탈취 확인</title>
+<link>https://www.dailysecu.com/news/articleView.html?idxno=210481</link>
+<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210481</guid>
+<pubDate>Thu, 24 Dec 2026 15:39:40 +0900</pubDate>
+<category>데일리시큐</category>
+<description><![CDATA[MS 웹서버 취약점(NemesIIS) 악용으로 행정·경찰망 장애 및 자료 탈취 확인. INC가 범행 주장, 피해 범위 조사 중.]]></description>
+</item>
 <item>
 <title>🇺🇸 💻 Quantum CatDV 제로데이 2건 실제 악용…CISA KEV 4건 등재</title>
 <link>https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html</link>
@@ -93,14 +101,6 @@
 <pubDate>Thu, 24 Dec 2026 11:39:30 +0900</pubDate>
 <category>디일렉</category>
 <description><![CDATA[이메일 7만7천여 건·연락처 300여 건 무단 조회 시도(반출 차단). SQL 인젝션 추정 속 개발사 가온아이와 책임 공방.]]></description>
-</item>
-<item>
-<title>🇺🇸 💻 [후속] 스타2 악성코드 탐지…블리자드 맵 삭제·계정 차단</title>
-<link>https://www.yna.co.kr/view/AKR20261224067900017</link>
-<guid isPermaLink="false">https://www.yna.co.kr/view/AKR20261224067900017</guid>
-<pubDate>Thu, 24 Dec 2026 11:24:25 +0900</pubDate>
-<category>연합뉴스</category>
-<description><![CDATA[블리자드가 아케이드 맵 게시를 일시 중단하고 위반 계정을 차단. 파일 실행 증거는 미발견이라 밝혔으나 SOOP은 경기를 연기.]]></description>
 </item>
 </channel>
 </rss>
