@@ -4,8 +4,24 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Fri, 25 Dec 2026 15:09:35 +0900</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 15:25:27 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🌐 💻 Debian·Ubuntu 'anacron'서 root 백도어(CVE-2026-159651) 발견</title>
+<link>https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html</guid>
+<pubDate>Fri, 25 Dec 2026 15:25:28 +0900</pubDate>
+<category>The Hacker News</category>
+<description><![CDATA[구글이 2025년 12월 삽입된 anacron 2.3-46~2.3-53의 root 백도어를 발견했습니다. Ubuntu 26.10 등에 포함됐으며 2.3-53.1에서 제거됐습니다.]]></description>
+</item>
+<item>
+<title>🌐 💻 [후속] Adoptium 유출 키로 Temurin 17 링크 변조…다운로드 API 중단</title>
+<link>https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html</guid>
+<pubDate>Fri, 25 Dec 2026 15:25:27 +0900</pubDate>
+<category>The Hacker News</category>
+<description><![CDATA[유출된 서명 키로 Temurin 17 마켓플레이스 링크가 약 4분간 외부 주소로 변조됐습니다. Adoptium은 시크릿을 교체하고 다운로드 API를 일시 중단했습니다.]]></description>
+</item>
 <item>
 <title>🌐 💻 악성 AI 에이전트 스킬 9,100여 개, skills.sh 인기 상위 장악…윈도우 정보 탈취</title>
 <link>https://www.boannews.com/news/articleView.html?idxno=148164</link>
@@ -85,22 +101,6 @@
 <pubDate>Fri, 25 Dec 2026 10:40:01 +0900</pubDate>
 <category>연합뉴스</category>
 <description><![CDATA[2019년 국내 대학·기업 4곳 시스템 720대를 암호화하고 65BTC를 갈취한 혐의를 받는 우크라 국적 조직원이 25일 조지아에서 국내 송환됐습니다.]]></description>
-</item>
-<item>
-<title>🇺🇸 🏢 Falcon, 美 항공우주·방산 상장사 AAR CORP 데이터 공개 예고(미확인)</title>
-<link>https://www.ransomware.live/id/QUFSIENPUlBARmFsY29u</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/QUFSIENPUlBARmFsY29u</guid>
-<pubDate>Fri, 25 Dec 2026 08:24:24 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[랜섬웨어 그룹 Falcon이 뉴욕증권거래소 상장 항공우주·방산 기업 AAR CORP(NYSE: AIR)를 피해 명단에 올리고 12월 27일(UTC)까지 미응답 시 데이터를 공개하겠다고 예고했다(용량·항목 미공개).]]></description>
-</item>
-<item>
-<title>🌐 💻 PyPI 'AdalFlow' 1.1.5 공급망 공격…개발자 자격증명 탈취</title>
-<link>https://www.stepsecurity.io/blog/adalflow-pypi-supply-chain-attack</link>
-<guid isPermaLink="false">https://www.stepsecurity.io/blog/adalflow-pypi-supply-chain-attack</guid>
-<pubDate>Fri, 25 Dec 2026 07:24:27 +0900</pubDate>
-<category>StepSecurity</category>
-<description><![CDATA[LLM 프레임워크 AdalFlow 1.1.5에 백도어 삽입. AI API 키·클라우드·SSH·지갑 정보 탈취하므로 설치 금지 및 키 교체 권고.]]></description>
 </item>
 </channel>
 </rss>
