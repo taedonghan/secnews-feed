@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Fri, 25 Dec 2026 13:39:21 +0900</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 13:54:19 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🏢 웅진 SAP B1 Help 서비스 악성코드 감염…개인정보 유출 가능성 공지</title>
+<link>https://www.nbntv.co.kr/news/articleView.html?idxno=4029728</link>
+<guid isPermaLink="false">https://www.nbntv.co.kr/news/articleView.html?idxno=4029728</guid>
+<pubDate>Fri, 25 Dec 2026 13:54:19 +0900</pubDate>
+<category>내외경제TV</category>
+<description><![CDATA[12월 17일 서버 과부하 점검 중 감염을 확인했으며 이용자 이름·휴대전화·이메일 유출 가능성이 안내됐습니다(실제 유출 미확인, 임직원 건과 별건).]]></description>
+</item>
 <item>
 <title>🇺🇸 🏢 Whitearmor, 북미 대형 철도사 CSX 18만 건 탈취 주장(미확인)</title>
 <link>https://www.ransomware.live/id/Q1NYIEdyb3VwQFdoaXRlYXJtb3I</link>
@@ -93,14 +101,6 @@
 <pubDate>Fri, 25 Dec 2026 03:09:30 +0900</pubDate>
 <category>데일리시큐</category>
 <description><![CDATA[로그인 방식 변경 과정의 인증 오류로 21일 13시~23일 10시까지 약 45시간 관리자 페이지 외부 노출. 이름·생년월일·성별·연락처·주소·이메일 유출 우려. 24일 개보위 신고 완료 및 회원제 종료 연기.]]></description>
-</item>
-<item>
-<title>🇰🇷 🏢 [후속] 커리어넷, 개인정보 유출 공식 확인…이력서·AI 검사 결과 포함</title>
-<link>https://www.dailysecu.com/news/articleView.html?idxno=210494</link>
-<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210494</guid>
-<pubDate>Fri, 25 Dec 2026 03:09:29 +0900</pubDate>
-<category>데일리시큐</category>
-<description><![CDATA[랜섬웨어 그룹 건라(Gunra)의 50GB 탈취 주장 이후 커리어넷이 실제 개인정보 유출을 공식 공지(24일). 취업포털 '커리어'(회원정보·이력서·해시 비밀번호)와 AI 직무역량검사 'C16'(회원정보·검사 결과·해시 비밀번호) 피해 발생(주민번호 미수집, 인원 미공개).]]></description>
 </item>
 </channel>
 </rss>
