@@ -4,8 +4,32 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Sat, 26 Dec 2026 01:24:34 +0900</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 01:54:34 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 ☁️ [후속] 네이버클라우드, 민간·금융·공공 전체 고객 임시 인증키 무효화</title>
+<link>https://www.thelec.kr/news/articleView.html?idxno=67409</link>
+<guid isPermaLink="false">https://www.thelec.kr/news/articleView.html?idxno=67409</guid>
+<pubDate>Sat, 26 Dec 2026 01:54:36 +0900</pubDate>
+<category>디일렉</category>
+<description><![CDATA[공공 NKS 해킹 후 25일 전체 고객의 기존 임시 인증키(STS)를 일괄 비활성화하고, API를 통한 접근키·하위계정 생성·수정 기능을 일시 제한했습니다.]]></description>
+</item>
+<item>
+<title>🇮🇹 💳 이탈리아 결제사 Nexi 해킹…카드 정보·일부 CVV 유출 확인</title>
+<link>https://www.channelnewsasia.com/business/hackers-stole-payment-data-in-cyber-incident-italys-nexi-company-blog-says-6737161</link>
+<guid isPermaLink="false">https://www.channelnewsasia.com/business/hackers-stole-payment-data-in-cyber-incident-italys-nexi-company-blog-says-6737161</guid>
+<pubDate>Sat, 26 Dec 2026 01:54:35 +0900</pubDate>
+<category>CNA</category>
+<description><![CDATA[10일 인지한 침해 사고로 카드 정보를 포함한 결제 거래 데이터가 탈취됐고 일부 CVV·연락처도 유출됐습니다. 사고 봉쇄 및 당국 통보를 마쳤습니다.]]></description>
+</item>
+<item>
+<title>🌐 💻 Adminer 로그인 전 RCE 결함(9.8점) 패치…공식 도커는 취약 버전 유지</title>
+<link>https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html</guid>
+<pubDate>Sat, 26 Dec 2026 01:54:34 +0900</pubDate>
+<category>The Hacker News</category>
+<description><![CDATA[DB 관리 도구 Adminer 6.3.4가 로그인 전 원격코드 실행(GHSA-ppcf-545x-q33p)을 수정했으나, 공식 Docker latest는 취약한 6.3.2를 유지 중입니다.]]></description>
+</item>
 <item>
 <title>🌐 💻 Proxmox VE 'spiceterm' 치명적 결함(CVE-2026-157312, CVSS 9.9)…호스트 root 탈취</title>
 <link>https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root</link>
@@ -77,30 +101,6 @@
 <pubDate>Fri, 25 Dec 2026 19:54:38 +0900</pubDate>
 <category>뉴스S</category>
 <description><![CDATA[25일 저녁 브라이언임팩트 공식 홈페이지(brianimpact.org)의 제목·검색설명·SNS 미리보기가 'Hacked by CoupDeGrace'로 변조됐습니다. 본문은 정상 노출되며 개인정보·기부자 정보 유출 여부는 확인되지 않았습니다.]]></description>
-</item>
-<item>
-<title>🌐 💻 🇰🇷 ☁️ [후속] 네이버클라우드 공공기관용 NKS 해킹…관리자 이메일·전화번호 유출</title>
-<link>https://www.yna.co.kr/view/AKR20261225061400017</link>
-<guid isPermaLink="false">https://www.yna.co.kr/view/AKR20261225061400017</guid>
-<pubDate>Fri, 25 Dec 2026 19:54:37 +0900</pubDate>
-<category>연합뉴스</category>
-<description><![CDATA[네이버클라우드가 23일 공공기관용 관리형 쿠버네티스(NKS) 비정상 접근으로 일부 고객사 관리자 이메일·전화번호가 유출됐다고 확인했습니다. 서비스 이용자 피해는 없으며 접근 차단과 인증 수단 파기를 마쳤습니다.]]></description>
-</item>
-<item>
-<title>🌐 💻 🇰🇷 ☁️ [단독] 네이버클라우드, 23일 침해사고 발생…KISA 조사 착수</title>
-<link>https://www.dailysecu.com/news/articleView.html?idxno=210496</link>
-<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210496</guid>
-<pubDate>Fri, 25 Dec 2026 17:39:33 +0900</pubDate>
-<category>데일리시큐</category>
-<description><![CDATA[KISA가 12월 23일 네이버클라우드에서 침해사고가 발생해 조사 중임을 확인했습니다. 공격 경로와 고객사 영향, 개인정보 유출 여부는 아직 확인되지 않았으며 공공 전용 클라우드는 물리적으로 분리 운영 중입니다.]]></description>
-</item>
-<item>
-<title>🌐 💻 🇯🇵 🏛️ 일본 행정 포털 '마이나포털' 해킹…약 30만 명 정보 유출 우려</title>
-<link>https://www.ytn.co.kr/_ln/0104_202612251636332570</link>
-<guid isPermaLink="false">https://www.ytn.co.kr/_ln/0104_202612251636332570</guid>
-<pubDate>Fri, 25 Dec 2026 16:54:53 +0900</pubDate>
-<category>YTN</category>
-<description><![CDATA[일본 디지털청이 19일 행정 포털 '마이나포털' 부정 접속을 포착해 서비스를 중단했다. 기본정보 약 30만 명·마이넘버 약 9천 명·신청서 기재 계좌번호 약 1만1천 명 유출이 우려되며, 내년 1월 중 복구가 목표다.]]></description>
 </item>
 </channel>
 </rss>
