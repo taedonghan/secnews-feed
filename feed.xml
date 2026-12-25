@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Sat, 26 Dec 2026 03:10:57 +0900</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 03:39:23 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🌐 🏭 Rhysida, 화학사 Krypton Chemists ERP 1,070만 행·고객 DB 탈취 주장(미확인)</title>
+<link>https://www.ransomware.live/id/S3J5cHRvbiBDaGVtaXN0c0ByaHlzaWRh</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/S3J5cHRvbiBDaGVtaXN0c0ByaHlzaWRh</guid>
+<pubDate>Sat, 26 Dec 2026 03:39:23 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[40개국 고객사 653곳 DB, ERP 1,070만 행, 2026년 주문 2,637만 유로·가격표·회계·SDS 탈취를 주장했습니다. 공개 마감은 내년 1월 1일(UTC), 실제 유출 미확인입니다.]]></description>
+</item>
 <item>
 <title>🇫🇷 📣 N0n, 佛 광고 대기업 Publicis Groupe 등재…소비자 데이터 유출 주장(미확인)</title>
 <link>https://www.ransomware.live/id/UHVibGljaXMgR3JvdXBlQE4wbg</link>
@@ -93,14 +101,6 @@
 <pubDate>Fri, 25 Dec 2026 23:09:48 +0900</pubDate>
 <category>Ransomware.live</category>
 <description><![CDATA[Majinahanashi가 파리 인근 코르메유앙파리지 시(132.9GB 주장)와 해외 기업 3곳 등 4곳을 유출 사이트에 동시 게시했습니다. 실제 유출 여부는 아직 확인되지 않았습니다.]]></description>
-</item>
-<item>
-<title>🌐 🏢 Thegentlemen, 美 Rexel USA·의료·학교 등 24곳 동시 등재(미확인)</title>
-<link>https://www.ransomware.live/group/thegentlemen</link>
-<guid isPermaLink="false">https://www.ransomware.live/group/thegentlemen</guid>
-<pubDate>Fri, 25 Dec 2026 23:09:47 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[랜섬웨어 그룹 Thegentlemen이 미 Rexel USA(연매출 €7.4bn), Sante Health(회원 4.6만 명), SouthGobi Resources, Hardin County Schools 등 24곳을 유출 사이트에 동시 게시했습니다. 실제 침해·유출 규모는 미확인입니다.]]></description>
 </item>
 </channel>
 </rss>
