@@ -4,8 +4,24 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Fri, 25 Dec 2026 23:40:01 +0900</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 01:09:30 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇵🇭 🏛️ Qilin, 필리핀 전력공사 PSALM 등재 주장(미확인)</title>
+<link>https://www.ransomware.live/id/UFNBTE0gQ29ycG9yYXRpb25AcWlsaW4</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/UFNBTE0gQ29ycG9yYXRpb25AcWlsaW4</guid>
+<pubDate>Sat, 26 Dec 2026 01:09:31 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[필리핀 정부 산하 전력 자산·부채 관리 기관(psalm.gov.ph)을 유출 사이트에 등재했습니다. 그룹 측 세부 주장·유출 규모는 미공개 상태입니다.]]></description>
+</item>
+<item>
+<title>🇺🇸 🏥 Rhysida, 美 인공호흡기 제조사 Ventec Life Systems 161GB 탈취 주장(미확인)</title>
+<link>https://www.ransomware.live/id/VmVudGVjIExpZmUgU3lzdGVtc0ByaHlzaWRh</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/VmVudGVjIExpZmUgU3lzdGVtc0ByaHlzaWRh</guid>
+<pubDate>Sat, 26 Dec 2026 01:09:30 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[휴대용 인공호흡기 제조사(현 React Health)의 ERP·품질·생산 테스트 DB 등 1,267개 파일(161GB)을 11월 탈취했다고 주장했습니다. 공개 마감은 1월 1일입니다.]]></description>
+</item>
 <item>
 <title>🇰🇷 🏥 삼성소리샘복지관, 전산 랜섬웨어 감염 의심…개인정보 유출 조사 중</title>
 <link>https://www.nbntv.co.kr/news/articleView.html?idxno=4029738</link>
@@ -85,22 +101,6 @@
 <pubDate>Fri, 25 Dec 2026 16:54:52 +0900</pubDate>
 <category>연합뉴스</category>
 <description><![CDATA[호주 재무부·고용노사관계부·증권투자위원회·국세청이 연휴 보안 공백을 노린 AI 해킹 대비로 23일부터 내년 1월 4일까지 온라인 서비스를 중단했다. 이달 기관·기업 90여 곳이 피해를 봤으며 은행권도 보안 인력 휴가를 취소했다.]]></description>
-</item>
-<item>
-<title>🌐 💻 🇺🇸 🛒 Emperador, 美 인스타카트 내부 데이터 74MB 탈취 주장(미확인)</title>
-<link>https://www.ransomware.live/id/SW5zdGFjYXJ0QGVtcGVyYWRvcg</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/SW5zdGFjYXJ0QGVtcGVyYWRvcg</guid>
-<pubDate>Fri, 25 Dec 2026 16:24:32 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[랜섬웨어 그룹 Emperador가 임직원 2.8만 명의 슬랙 정보, 세일즈포스 CRM·고객 불만 기록, 인증 정보 등을 탈취했다며 40만 달러(XMR)를 요구했습니다. 실제 유출 여부는 미확인입니다.]]></description>
-</item>
-<item>
-<title>🌐 💻 Debian·Ubuntu 'anacron'서 root 백도어(CVE-2026-159651) 발견</title>
-<link>https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html</link>
-<guid isPermaLink="false">https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html</guid>
-<pubDate>Fri, 25 Dec 2026 15:25:28 +0900</pubDate>
-<category>The Hacker News</category>
-<description><![CDATA[구글이 2025년 12월 삽입된 anacron 2.3-46~2.3-53의 root 백도어를 발견했습니다. Ubuntu 26.10 등에 포함됐으며 2.3-53.1에서 제거됐습니다.]]></description>
 </item>
 </channel>
 </rss>
