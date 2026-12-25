@@ -4,8 +4,24 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Fri, 25 Dec 2026 14:54:39 +0900</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 15:09:35 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🌐 💻 악성 AI 에이전트 스킬 9,100여 개, skills.sh 인기 상위 장악…윈도우 정보 탈취</title>
+<link>https://www.boannews.com/news/articleView.html?idxno=148164</link>
+<guid isPermaLink="false">https://www.boannews.com/news/articleView.html?idxno=148164</guid>
+<pubDate>Fri, 25 Dec 2026 15:09:36 +0900</pubDate>
+<category>보안뉴스</category>
+<description><![CDATA[JFrog가 surge.sh·깃허브에서 악성 스킬 9,100여 개를 발견했습니다. 설치 시 dxgibudget.exe를 심어 비밀번호·지갑·스팀/로블록스 세션을 탈취합니다.]]></description>
+</item>
+<item>
+<title>🇰🇷 🏛️ [후속] 관세청 세관신고 웹, 22일 해킹 인지…성명·여권번호 일부 노출 추정</title>
+<link>https://www.yna.co.kr/view/AKR20261225038051002</link>
+<guid isPermaLink="false">https://www.yna.co.kr/view/AKR20261225038051002</guid>
+<pubDate>Fri, 25 Dec 2026 15:09:35 +0900</pubDate>
+<category>연합뉴스</category>
+<description><![CDATA[22일 AI 해킹 정황을 확인해 긴급 차단했습니다. 약 86만 명의 성명·생년월일·여권번호 앞 3자리·세관신고 내역·동반 가족 수·승무원 여부 유출이 추정됩니다.]]></description>
+</item>
 <item>
 <title>🇪🇸 🏭 스페인 전력사 엔데사, IT 협력업체 해킹으로 고객정보 유출</title>
 <link>https://www.endesa.com/en/incidence</link>
@@ -85,22 +101,6 @@
 <pubDate>Fri, 25 Dec 2026 07:24:27 +0900</pubDate>
 <category>StepSecurity</category>
 <description><![CDATA[LLM 프레임워크 AdalFlow 1.1.5에 백도어 삽입. AI API 키·클라우드·SSH·지갑 정보 탈취하므로 설치 금지 및 키 교체 권고.]]></description>
-</item>
-<item>
-<title>🌐 💳 오닉스(XCN) 60억 개 공격 시도…99.85% 차단·전액 보전 방침</title>
-<link>https://bloomingbit.io/feed/news/127321</link>
-<guid isPermaLink="false">https://bloomingbit.io/feed/news/127321</guid>
-<pubDate>Fri, 25 Dec 2026 07:09:50 +0900</pubDate>
-<category>블루밍비트</category>
-<description><![CDATA[유출된 0.15%는 전액 보전 예정이며 개인 지갑 해킹과 무관. 브리지 및 업비트·빗썸 입출금 일시 중단.]]></description>
-</item>
-<item>
-<title>🌐 💳 버터네트워크 Router V3 해킹…약 317만 달러 탈취</title>
-<link>https://cointelegraph-kr.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million</link>
-<guid isPermaLink="false">https://cointelegraph-kr.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million</guid>
-<pubDate>Fri, 25 Dec 2026 07:09:49 +0900</pubDate>
-<category>코인텔레그래프</category>
-<description><![CDATA[이더리움·BNB·트론 등 지갑 승인 권한 악용해 약 317만 달러 유출. 모든 체인에서 Router V3 승인 취소 권고.]]></description>
 </item>
 </channel>
 </rss>
