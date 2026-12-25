@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Fri, 25 Dec 2026 23:24:52 +0900</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 23:40:01 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🏥 삼성소리샘복지관, 전산 랜섬웨어 감염 의심…개인정보 유출 조사 중</title>
+<link>https://www.nbntv.co.kr/news/articleView.html?idxno=4029738</link>
+<guid isPermaLink="false">https://www.nbntv.co.kr/news/articleView.html?idxno=4029738</guid>
+<pubDate>Fri, 25 Dec 2026 23:40:01 +0900</pubDate>
+<category>내외경제TV</category>
+<description><![CDATA[서울삼성원 운영 청각장애인 복지기관 삼성소리샘복지관이 24일 내부 전산시스템 랜섬웨어 감염 의심 정황을 확인해 25일 선제 안내했습니다. 유출 여부·범위·항목은 미확인입니다.]]></description>
+</item>
 <item>
 <title>🌐 🏦 [후속] Thegentlemen, 아르헨티나 은행 2곳·부다페스트 16구 등 37곳 추가 등재(총 61곳, 미확인)</title>
 <link>https://www.ransomware.live/id/QmFuY28gRW50cmUgUmlvc0B0aGVnZW50bGVtZW4</link>
@@ -93,14 +101,6 @@
 <pubDate>Fri, 25 Dec 2026 15:25:28 +0900</pubDate>
 <category>The Hacker News</category>
 <description><![CDATA[구글이 2025년 12월 삽입된 anacron 2.3-46~2.3-53의 root 백도어를 발견했습니다. Ubuntu 26.10 등에 포함됐으며 2.3-53.1에서 제거됐습니다.]]></description>
-</item>
-<item>
-<title>🌐 💻 [후속] Adoptium 유출 키로 Temurin 17 링크 변조…다운로드 API 중단</title>
-<link>https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html</link>
-<guid isPermaLink="false">https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html</guid>
-<pubDate>Fri, 25 Dec 2026 15:25:27 +0900</pubDate>
-<category>The Hacker News</category>
-<description><![CDATA[유출된 서명 키로 Temurin 17 마켓플레이스 링크가 약 4분간 외부 주소로 변조됐습니다. Adoptium은 시크릿을 교체하고 다운로드 API를 일시 중단했습니다.]]></description>
 </item>
 </channel>
 </rss>
