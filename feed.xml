@@ -4,8 +4,24 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Fri, 25 Dec 2026 16:24:32 +0900</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 16:54:52 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🌐 💻 🇯🇵 🏛️ 일본 행정 포털 '마이나포털' 해킹…약 30만 명 정보 유출 우려</title>
+<link>https://www.ytn.co.kr/_ln/0104_202612251636332570</link>
+<guid isPermaLink="false">https://www.ytn.co.kr/_ln/0104_202612251636332570</guid>
+<pubDate>Fri, 25 Dec 2026 16:54:53 +0900</pubDate>
+<category>YTN</category>
+<description><![CDATA[일본 디지털청이 19일 행정 포털 '마이나포털' 부정 접속을 포착해 서비스를 중단했다. 기본정보 약 30만 명·마이넘버 약 9천 명·신청서 기재 계좌번호 약 1만1천 명 유출이 우려되며, 내년 1월 중 복구가 목표다.]]></description>
+</item>
+<item>
+<title>🌐 💻 🇦🇺 🏛️ [후속] 호주, 연휴 AI 해킹 대비 재무부·국세청 온라인 중단…이달 90여 곳 피해</title>
+<link>https://www.yna.co.kr/view/AKR20261225047100084</link>
+<guid isPermaLink="false">https://www.yna.co.kr/view/AKR20261225047100084</guid>
+<pubDate>Fri, 25 Dec 2026 16:54:52 +0900</pubDate>
+<category>연합뉴스</category>
+<description><![CDATA[호주 재무부·고용노사관계부·증권투자위원회·국세청이 연휴 보안 공백을 노린 AI 해킹 대비로 23일부터 내년 1월 4일까지 온라인 서비스를 중단했다. 이달 기관·기업 90여 곳이 피해를 봤으며 은행권도 보안 인력 휴가를 취소했다.]]></description>
+</item>
 <item>
 <title>🌐 💻 🇺🇸 🛒 Emperador, 美 인스타카트 내부 데이터 74MB 탈취 주장(미확인)</title>
 <link>https://www.ransomware.live/id/SW5zdGFjYXJ0QGVtcGVyYWRvcg</link>
@@ -85,22 +101,6 @@
 <pubDate>Fri, 25 Dec 2026 13:39:21 +0900</pubDate>
 <category>Ransomware.live</category>
 <description><![CDATA[직원 3만 명의 SSN·급여·계좌, 방문자·협력사·차량 정보 등 약 18만 건 유출을 주장하며 200만 달러를 요구했습니다. 사실 여부는 미확인입니다.]]></description>
-</item>
-<item>
-<title>🇺🇸 💻 [후속] 이반티 ITSM 클라우드 중단 장기화…복구 시점 미정</title>
-<link>https://www.boannews.com/news/articleView.html?idxno=148210</link>
-<guid isPermaLink="false">https://www.boannews.com/news/articleView.html?idxno=148210</guid>
-<pubDate>Fri, 25 Dec 2026 11:54:15 +0900</pubDate>
-<category>보안뉴스</category>
-<description><![CDATA[재해복구 설비 전환과 티켓 백업·내보내기가 모두 막힌 상태며, 자체 설치형 고객에도 익명 기능 차단과 자격증명 즉시 교체가 권고됐습니다.]]></description>
-</item>
-<item>
-<title>🇯🇵 🏢 日 경륜 총괄 JKA 해킹…8개 경륜장 중단·회원 정보 유출 우려</title>
-<link>https://www.itmedia.co.jp/news/article/2612/24/2000004368/</link>
-<guid isPermaLink="false">https://www.itmedia.co.jp/news/article/2612/24/2000004368/</guid>
-<pubDate>Fri, 25 Dec 2026 10:40:02 +0900</pubDate>
-<category>ITmedia NEWS</category>
-<description><![CDATA[기간시스템 부정 접속으로 24일 전국 8개 경륜장 경기가 중단됐고 공식 투표 회원(KEIRIN.JP) 주소·계좌번호 등 유출 가능성이 제기됐습니다.]]></description>
 </item>
 </channel>
 </rss>
