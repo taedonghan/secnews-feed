@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Fri, 25 Dec 2026 16:54:52 +0900</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 17:39:34 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🌐 💻 🇰🇷 ☁️ [단독] 네이버클라우드, 23일 침해사고 발생…KISA 조사 착수</title>
+<link>https://www.dailysecu.com/news/articleView.html?idxno=210496</link>
+<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210496</guid>
+<pubDate>Fri, 25 Dec 2026 17:39:33 +0900</pubDate>
+<category>데일리시큐</category>
+<description><![CDATA[KISA가 12월 23일 네이버클라우드에서 침해사고가 발생해 조사 중임을 확인했습니다. 공격 경로와 고객사 영향, 개인정보 유출 여부는 아직 확인되지 않았으며 공공 전용 클라우드는 물리적으로 분리 운영 중입니다.]]></description>
+</item>
 <item>
 <title>🌐 💻 🇯🇵 🏛️ 일본 행정 포털 '마이나포털' 해킹…약 30만 명 정보 유출 우려</title>
 <link>https://www.ytn.co.kr/_ln/0104_202612251636332570</link>
@@ -93,14 +101,6 @@
 <pubDate>Fri, 25 Dec 2026 13:54:19 +0900</pubDate>
 <category>내외경제TV</category>
 <description><![CDATA[12월 17일 서버 과부하 점검 중 감염을 확인했으며 이용자 이름·휴대전화·이메일 유출 가능성이 안내됐습니다(실제 유출 미확인, 임직원 건과 별건).]]></description>
-</item>
-<item>
-<title>🇺🇸 🏢 Whitearmor, 북미 대형 철도사 CSX 18만 건 탈취 주장(미확인)</title>
-<link>https://www.ransomware.live/id/Q1NYIEdyb3VwQFdoaXRlYXJtb3I</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/Q1NYIEdyb3VwQFdoaXRlYXJtb3I</guid>
-<pubDate>Fri, 25 Dec 2026 13:39:21 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[직원 3만 명의 SSN·급여·계좌, 방문자·협력사·차량 정보 등 약 18만 건 유출을 주장하며 200만 달러를 요구했습니다. 사실 여부는 미확인입니다.]]></description>
 </item>
 </channel>
 </rss>
