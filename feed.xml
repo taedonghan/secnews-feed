@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Fri, 25 Dec 2026 15:25:27 +0900</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 16:24:32 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🌐 💻 🇺🇸 🛒 Emperador, 美 인스타카트 내부 데이터 74MB 탈취 주장(미확인)</title>
+<link>https://www.ransomware.live/id/SW5zdGFjYXJ0QGVtcGVyYWRvcg</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/SW5zdGFjYXJ0QGVtcGVyYWRvcg</guid>
+<pubDate>Fri, 25 Dec 2026 16:24:32 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[랜섬웨어 그룹 Emperador가 임직원 2.8만 명의 슬랙 정보, 세일즈포스 CRM·고객 불만 기록, 인증 정보 등을 탈취했다며 40만 달러(XMR)를 요구했습니다. 실제 유출 여부는 미확인입니다.]]></description>
+</item>
 <item>
 <title>🌐 💻 Debian·Ubuntu 'anacron'서 root 백도어(CVE-2026-159651) 발견</title>
 <link>https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html</link>
@@ -93,14 +101,6 @@
 <pubDate>Fri, 25 Dec 2026 10:40:02 +0900</pubDate>
 <category>ITmedia NEWS</category>
 <description><![CDATA[기간시스템 부정 접속으로 24일 전국 8개 경륜장 경기가 중단됐고 공식 투표 회원(KEIRIN.JP) 주소·계좌번호 등 유출 가능성이 제기됐습니다.]]></description>
-</item>
-<item>
-<title>🇰🇷 🏛️ 국내 대학·기업 공격 '클롭' 랜섬웨어 조직원 7년 만에 송환</title>
-<link>https://www.yna.co.kr/view/AKR20261225011400004</link>
-<guid isPermaLink="false">https://www.yna.co.kr/view/AKR20261225011400004</guid>
-<pubDate>Fri, 25 Dec 2026 10:40:01 +0900</pubDate>
-<category>연합뉴스</category>
-<description><![CDATA[2019년 국내 대학·기업 4곳 시스템 720대를 암호화하고 65BTC를 갈취한 혐의를 받는 우크라 국적 조직원이 25일 조지아에서 국내 송환됐습니다.]]></description>
 </item>
 </channel>
 </rss>
