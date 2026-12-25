@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Sat, 26 Dec 2026 03:39:23 +0900</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 06:39:45 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇯🇵 🏢 일본골프협회(JGA) 해킹…프로·아마 선수 1만2,400명 정보 유출</title>
+<link>https://www.nikkansports.com/sports/golf/news/202612250000654.html</link>
+<guid isPermaLink="false">https://www.nikkansports.com/sports/golf/news/202612250000654.html</guid>
+<pubDate>Sat, 26 Dec 2026 06:39:45 +0900</pubDate>
+<category>닛칸스포츠</category>
+<description><![CDATA[공식 서버 침해로 12월 1~2일 프로·아마 선수 약 1만2,400명의 연락처·회원ID와 일부 상금 계좌정보가 유출됐습니다. 사이트는 공개 중단 상태입니다.]]></description>
+</item>
 <item>
 <title>🌐 🏭 Rhysida, 화학사 Krypton Chemists ERP 1,070만 행·고객 DB 탈취 주장(미확인)</title>
 <link>https://www.ransomware.live/id/S3J5cHRvbiBDaGVtaXN0c0ByaHlzaWRh</link>
@@ -93,14 +101,6 @@
 <pubDate>Fri, 25 Dec 2026 23:24:52 +0900</pubDate>
 <category>Ransomware.live</category>
 <description><![CDATA[직전 24곳에 이어 Banco Entre Rios(고객 70만+)·Banco Santa Cruz·부다페스트 16구(주민 7.1만)·다논 합작 Nutricia MMP 등 37곳이 추가 게시됐습니다. 실제 침해·유출 규모는 미확인입니다.]]></description>
-</item>
-<item>
-<title>🇫🇷 🏛️ Majinahanashi, 佛 코르메유앙파리지 시 등 4곳 동시 등재(132.9GB 주장, 미확인)</title>
-<link>https://www.ransomware.live/id/Q29ybWVpbGxlcy1lbi1QYXJpc2lzQE1hamluYWhhbmFzaGk</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/Q29ybWVpbGxlcy1lbi1QYXJpc2lzQE1hamluYWhhbmFzaGk</guid>
-<pubDate>Fri, 25 Dec 2026 23:09:48 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[Majinahanashi가 파리 인근 코르메유앙파리지 시(132.9GB 주장)와 해외 기업 3곳 등 4곳을 유출 사이트에 동시 게시했습니다. 실제 유출 여부는 아직 확인되지 않았습니다.]]></description>
 </item>
 </channel>
 </rss>
