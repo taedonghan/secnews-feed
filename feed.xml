@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Fri, 25 Dec 2026 11:54:15 +0900</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 13:39:21 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇺🇸 🏢 Whitearmor, 북미 대형 철도사 CSX 18만 건 탈취 주장(미확인)</title>
+<link>https://www.ransomware.live/id/Q1NYIEdyb3VwQFdoaXRlYXJtb3I</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/Q1NYIEdyb3VwQFdoaXRlYXJtb3I</guid>
+<pubDate>Fri, 25 Dec 2026 13:39:21 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[직원 3만 명의 SSN·급여·계좌, 방문자·협력사·차량 정보 등 약 18만 건 유출을 주장하며 200만 달러를 요구했습니다. 사실 여부는 미확인입니다.]]></description>
+</item>
 <item>
 <title>🇺🇸 💻 [후속] 이반티 ITSM 클라우드 중단 장기화…복구 시점 미정</title>
 <link>https://www.boannews.com/news/articleView.html?idxno=148210</link>
@@ -93,14 +101,6 @@
 <pubDate>Fri, 25 Dec 2026 03:09:29 +0900</pubDate>
 <category>데일리시큐</category>
 <description><![CDATA[랜섬웨어 그룹 건라(Gunra)의 50GB 탈취 주장 이후 커리어넷이 실제 개인정보 유출을 공식 공지(24일). 취업포털 '커리어'(회원정보·이력서·해시 비밀번호)와 AI 직무역량검사 'C16'(회원정보·검사 결과·해시 비밀번호) 피해 발생(주민번호 미수집, 인원 미공개).]]></description>
-</item>
-<item>
-<title>🇰🇷 🎓 [후속] 극동대, 추가 유출 정황…주민번호 포함 입시·생활관 11만여 건</title>
-<link>https://www.dailysecu.com/news/articleView.html?idxno=210491</link>
-<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210491</guid>
-<pubDate>Fri, 25 Dec 2026 02:54:21 +0900</pubDate>
-<category>데일리시큐</category>
-<description><![CDATA[지난 9일 학생역량강화시스템 유출 공개 후 전수 점검 과정에서 입시시스템(2015~2027학년도, 9만1,529행·주민등록번호·보호자 정보 포함)과 생활관(2만5,603건) 추가 유출 정황 확인(실제 인원 미확정). 접근 차단 및 신고 진행 중.]]></description>
 </item>
 </channel>
 </rss>
