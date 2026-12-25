@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Fri, 25 Dec 2026 13:54:19 +0900</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 14:39:18 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🎓 [후속] 연세대 홈페이지·학사정보시스템 접속 제한…개인정보 유출 가능성 안내</title>
+<link>https://www.dailysecu.com/news/articleView.html?idxno=210495</link>
+<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210495</guid>
+<pubDate>Fri, 25 Dec 2026 14:39:18 +0900</pubDate>
+<category>데일리시큐</category>
+<description><![CDATA[금전 요구 협박 메일 이후 교내망 외 접속이 제한돼 성적 발표를 앞둔 혼란이 커졌습니다. 일부 구성원 개인정보 유출 가능성을 안내하고 조사 중입니다.]]></description>
+</item>
 <item>
 <title>🇰🇷 🏢 웅진 SAP B1 Help 서비스 악성코드 감염…개인정보 유출 가능성 공지</title>
 <link>https://www.nbntv.co.kr/news/articleView.html?idxno=4029728</link>
@@ -93,14 +101,6 @@
 <pubDate>Fri, 25 Dec 2026 03:39:20 +0900</pubDate>
 <category>Ransomware.live</category>
 <description><![CDATA[랜섬웨어 그룹 Eclipse가 세계 최대 자동차 시트 제조사 Adient(매출 145억 달러, 직원 6.5만 명)의 인사·급여 포털 및 SQL DB(약 415GB 규모) 침해를 주장. 2027년 1월 2일 21:06 UTC를 공개 시한으로 예고(미확인).]]></description>
-</item>
-<item>
-<title>🇰🇷 🏢 대원엔터테인먼트 채널J, 관리자 페이지 45시간 노출…회원 정보 유출 우려</title>
-<link>https://www.dailysecu.com/news/articleView.html?idxno=210493</link>
-<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210493</guid>
-<pubDate>Fri, 25 Dec 2026 03:09:30 +0900</pubDate>
-<category>데일리시큐</category>
-<description><![CDATA[로그인 방식 변경 과정의 인증 오류로 21일 13시~23일 10시까지 약 45시간 관리자 페이지 외부 노출. 이름·생년월일·성별·연락처·주소·이메일 유출 우려. 24일 개보위 신고 완료 및 회원제 종료 연기.]]></description>
 </item>
 </channel>
 </rss>
