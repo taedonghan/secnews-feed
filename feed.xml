@@ -4,8 +4,32 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Fri, 25 Dec 2026 17:39:34 +0900</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 19:54:37 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🌐 💻 🌐 💻 wolfSSL 클라이언트 인증서(mTLS) 우회 결함 3건…CVE 없이 패치</title>
+<link>https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html</guid>
+<pubDate>Fri, 25 Dec 2026 19:54:39 +0900</pubDate>
+<category>The Hacker News</category>
+<description><![CDATA[nginx 연동 환경에서 mTLS 인증을 우회하는 wolfSSL 결함 3건(연구원 제안 심각도 9.1)이 공개됐습니다. wolfSSL 5.9.4·5.9.6에서 모두 수정됐으나 별도 CVE가 발급되지 않아 버전 확인과 5.9.6 이상 업데이트가 필요합니다.]]></description>
+</item>
+<item>
+<title>🌐 💻 🇰🇷 🏛️ [단독] 김범수 재단 '브라이언임팩트' 홈페이지 제목·SEO 변조 확인</title>
+<link>https://news-s.kr/view.html?id=L26122519123836d2</link>
+<guid isPermaLink="false">https://news-s.kr/view.html?id=L26122519123836d2</guid>
+<pubDate>Fri, 25 Dec 2026 19:54:38 +0900</pubDate>
+<category>뉴스S</category>
+<description><![CDATA[25일 저녁 브라이언임팩트 공식 홈페이지(brianimpact.org)의 제목·검색설명·SNS 미리보기가 'Hacked by CoupDeGrace'로 변조됐습니다. 본문은 정상 노출되며 개인정보·기부자 정보 유출 여부는 확인되지 않았습니다.]]></description>
+</item>
+<item>
+<title>🌐 💻 🇰🇷 ☁️ [후속] 네이버클라우드 공공기관용 NKS 해킹…관리자 이메일·전화번호 유출</title>
+<link>https://www.yna.co.kr/view/AKR20261225061400017</link>
+<guid isPermaLink="false">https://www.yna.co.kr/view/AKR20261225061400017</guid>
+<pubDate>Fri, 25 Dec 2026 19:54:37 +0900</pubDate>
+<category>연합뉴스</category>
+<description><![CDATA[네이버클라우드가 23일 공공기관용 관리형 쿠버네티스(NKS) 비정상 접근으로 일부 고객사 관리자 이메일·전화번호가 유출됐다고 확인했습니다. 서비스 이용자 피해는 없으며 접근 차단과 인증 수단 파기를 마쳤습니다.]]></description>
+</item>
 <item>
 <title>🌐 💻 🇰🇷 ☁️ [단독] 네이버클라우드, 23일 침해사고 발생…KISA 조사 착수</title>
 <link>https://www.dailysecu.com/news/articleView.html?idxno=210496</link>
@@ -77,30 +101,6 @@
 <pubDate>Fri, 25 Dec 2026 14:54:40 +0900</pubDate>
 <category>Endesa 공식 공지</category>
 <description><![CDATA[전자계약 서명 협력업체 침해로 고객 이름·신분증번호(DNI)·전화번호·이메일이 유출됐습니다. 은행 정보와 자체 인프라는 무사하며 올해 두 번째 유출입니다.]]></description>
-</item>
-<item>
-<title>🇰🇷 🏛️ [속보] 관세청 '여행자 세관신고' 웹 AI 해킹…86만 명 정보 유출 추정</title>
-<link>https://www.yna.co.kr/view/AKR20261225038000002</link>
-<guid isPermaLink="false">https://www.yna.co.kr/view/AKR20261225038000002</guid>
-<pubDate>Fri, 25 Dec 2026 14:54:39 +0900</pubDate>
-<category>연합뉴스</category>
-<description><![CDATA[관세청이 여행자 세관신고 웹페이지에 대한 AI 해킹으로 약 86만 명의 정보가 유출된 것으로 추정된다고 밝혔습니다. 세부 피해 항목과 경위는 조사 중입니다.]]></description>
-</item>
-<item>
-<title>🇰🇷 🎓 [후속] 연세대 홈페이지·학사정보시스템 접속 제한…개인정보 유출 가능성 안내</title>
-<link>https://www.dailysecu.com/news/articleView.html?idxno=210495</link>
-<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210495</guid>
-<pubDate>Fri, 25 Dec 2026 14:39:18 +0900</pubDate>
-<category>데일리시큐</category>
-<description><![CDATA[금전 요구 협박 메일 이후 교내망 외 접속이 제한돼 성적 발표를 앞둔 혼란이 커졌습니다. 일부 구성원 개인정보 유출 가능성을 안내하고 조사 중입니다.]]></description>
-</item>
-<item>
-<title>🇰🇷 🏢 웅진 SAP B1 Help 서비스 악성코드 감염…개인정보 유출 가능성 공지</title>
-<link>https://www.nbntv.co.kr/news/articleView.html?idxno=4029728</link>
-<guid isPermaLink="false">https://www.nbntv.co.kr/news/articleView.html?idxno=4029728</guid>
-<pubDate>Fri, 25 Dec 2026 13:54:19 +0900</pubDate>
-<category>내외경제TV</category>
-<description><![CDATA[12월 17일 서버 과부하 점검 중 감염을 확인했으며 이용자 이름·휴대전화·이메일 유출 가능성이 안내됐습니다(실제 유출 미확인, 임직원 건과 별건).]]></description>
 </item>
 </channel>
 </rss>
