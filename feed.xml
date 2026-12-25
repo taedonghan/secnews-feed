@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Sat, 26 Dec 2026 01:09:30 +0900</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 01:24:34 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🌐 💻 Proxmox VE 'spiceterm' 치명적 결함(CVE-2026-157312, CVSS 9.9)…호스트 root 탈취</title>
+<link>https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root</link>
+<guid isPermaLink="false">https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root</guid>
+<pubDate>Sat, 26 Dec 2026 01:24:34 +0900</pubDate>
+<category>StepSecurity</category>
+<description><![CDATA[컨테이너 SPICE 콘솔 권한(VM.Console)만으로 호스트에서 root 명령을 실행할 수 있는 정수 오버플로우가 발견됐습니다. VE 9는 spiceterm 3.4.3으로 패치(실제 악용 미보고)됐습니다.]]></description>
+</item>
 <item>
 <title>🇵🇭 🏛️ Qilin, 필리핀 전력공사 PSALM 등재 주장(미확인)</title>
 <link>https://www.ransomware.live/id/UFNBTE0gQ29ycG9yYXRpb25AcWlsaW4</link>
@@ -93,14 +101,6 @@
 <pubDate>Fri, 25 Dec 2026 16:54:53 +0900</pubDate>
 <category>YTN</category>
 <description><![CDATA[일본 디지털청이 19일 행정 포털 '마이나포털' 부정 접속을 포착해 서비스를 중단했다. 기본정보 약 30만 명·마이넘버 약 9천 명·신청서 기재 계좌번호 약 1만1천 명 유출이 우려되며, 내년 1월 중 복구가 목표다.]]></description>
-</item>
-<item>
-<title>🌐 💻 🇦🇺 🏛️ [후속] 호주, 연휴 AI 해킹 대비 재무부·국세청 온라인 중단…이달 90여 곳 피해</title>
-<link>https://www.yna.co.kr/view/AKR20261225047100084</link>
-<guid isPermaLink="false">https://www.yna.co.kr/view/AKR20261225047100084</guid>
-<pubDate>Fri, 25 Dec 2026 16:54:52 +0900</pubDate>
-<category>연합뉴스</category>
-<description><![CDATA[호주 재무부·고용노사관계부·증권투자위원회·국세청이 연휴 보안 공백을 노린 AI 해킹 대비로 23일부터 내년 1월 4일까지 온라인 서비스를 중단했다. 이달 기관·기업 90여 곳이 피해를 봤으며 은행권도 보안 인력 휴가를 취소했다.]]></description>
 </item>
 </channel>
 </rss>
