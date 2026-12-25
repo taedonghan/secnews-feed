@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Fri, 25 Dec 2026 23:24:36 +0900</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 23:24:52 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🌐 🏦 [후속] Thegentlemen, 아르헨티나 은행 2곳·부다페스트 16구 등 37곳 추가 등재(총 61곳, 미확인)</title>
+<link>https://www.ransomware.live/id/QmFuY28gRW50cmUgUmlvc0B0aGVnZW50bGVtZW4</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/QmFuY28gRW50cmUgUmlvc0B0aGVnZW50bGVtZW4</guid>
+<pubDate>Fri, 25 Dec 2026 23:24:52 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[직전 24곳에 이어 Banco Entre Rios(고객 70만+)·Banco Santa Cruz·부다페스트 16구(주민 7.1만)·다논 합작 Nutricia MMP 등 37곳이 추가 게시됐습니다. 실제 침해·유출 규모는 미확인입니다.]]></description>
+</item>
 <item>
 <title>🇫🇷 🏛️ Majinahanashi, 佛 코르메유앙파리지 시 등 4곳 동시 등재(132.9GB 주장, 미확인)</title>
 <link>https://www.ransomware.live/id/Q29ybWVpbGxlcy1lbi1QYXJpc2lzQE1hamluYWhhbmFzaGk</link>
@@ -93,14 +101,6 @@
 <pubDate>Fri, 25 Dec 2026 15:25:27 +0900</pubDate>
 <category>The Hacker News</category>
 <description><![CDATA[유출된 서명 키로 Temurin 17 마켓플레이스 링크가 약 4분간 외부 주소로 변조됐습니다. Adoptium은 시크릿을 교체하고 다운로드 API를 일시 중단했습니다.]]></description>
-</item>
-<item>
-<title>🌐 💻 악성 AI 에이전트 스킬 9,100여 개, skills.sh 인기 상위 장악…윈도우 정보 탈취</title>
-<link>https://www.boannews.com/news/articleView.html?idxno=148164</link>
-<guid isPermaLink="false">https://www.boannews.com/news/articleView.html?idxno=148164</guid>
-<pubDate>Fri, 25 Dec 2026 15:09:36 +0900</pubDate>
-<category>보안뉴스</category>
-<description><![CDATA[JFrog가 surge.sh·깃허브에서 악성 스킬 9,100여 개를 발견했습니다. 설치 시 dxgibudget.exe를 심어 비밀번호·지갑·스팀/로블록스 세션을 탈취합니다.]]></description>
 </item>
 </channel>
 </rss>
