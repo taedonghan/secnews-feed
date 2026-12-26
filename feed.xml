@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Sun, 27 Dec 2026 06:24:13 +0900</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 08:09:24 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 💻 서울대 교수, 클로드 미공개 연구 유출 의혹 제기</title>
+<link>https://www.yna.co.kr/view/AKR20261224165100017</link>
+<guid isPermaLink="false">https://www.yna.co.kr/view/AKR20261224165100017</guid>
+<pubDate>Sun, 27 Dec 2026 08:09:24 +0900</pubDate>
+<category>연합뉴스</category>
+<description><![CDATA[미공개 아이디어를 입력한 뒤 앤트로픽 직원에게 유사한 메일을 받았다며 사용 중단 선언. 인과관계는 미입증이며 NAIS는 독자 과학 AI를 추진 중.]]></description>
+</item>
 <item>
 <title>🇺🇸 🏥 美 도셔 메모리얼 병원, 랜섬웨어 156.61GB 유출 주장</title>
 <link>https://www.ransomware.live/id/RG9zaGVyIE1lbW9yaWFsIEhvc3BpdGFsQG9zaXJpcw</link>
@@ -93,14 +101,6 @@
 <pubDate>Sat, 26 Dec 2026 22:09:36 +0900</pubDate>
 <category>유초은행</category>
 <description><![CDATA[온라인 국제송금 무단 접속으로 송금인 379명·수취인 360명 유출 확인(등록 약 4만5천명 영향 가능성). 영문 성명·주소·계좌번호 포함, 서비스 일시 중단.]]></description>
-</item>
-<item>
-<title>🇯🇵 🏦 일본 스미토모생명 해킹…회원 2만9천명 유출·9천명 포인트 도용</title>
-<link>https://www.dailysecu.com/news/articleView.html?idxno=210508</link>
-<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210508</guid>
-<pubDate>Sat, 26 Dec 2026 20:24:29 +0900</pubDate>
-<category>데일리시큐</category>
-<description><![CDATA[바이탈리티 포인트 사이트(외부 유지보수) 침해로 회원번호·포인트·기프트코드 유출, 약 9천명 무단 교환. 운영 중단 및 포인트 전액 복구.]]></description>
 </item>
 </channel>
 </rss>
