@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Sat, 26 Dec 2026 14:09:19 +0900</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 14:54:25 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🌐 ⚠️ Authentik 인증 우회 취약점 공개(CVSS 9.4)…계정 탈취 가능</title>
+<link>https://www.vulncheck.com/advisories/authentik-before-2026.5.9-and-2026.8.7-authentication-bypass-via-federated-jwt-username-matching</link>
+<guid isPermaLink="false">https://www.vulncheck.com/advisories/authentik-before-2026.5.9-and-2026.8.7-authentication-bypass-via-federated-jwt-username-matching</guid>
+<pubDate>Sat, 26 Dec 2026 14:54:25 +0900</pubDate>
+<category>Aretiq AI</category>
+<description><![CDATA[오픈소스 인증 플랫폼 authentik(2026.5.9·2026.8.7 미만) OAuth2 JWT 처리에서 인증 우회 취약점(CVE-2026-160087)이 확인돼 즉시 업데이트가 권고됐다.]]></description>
+</item>
 <item>
 <title>🇯🇵 🏦 취리히생명 일본법인 해킹…고객·모집인 정보 최대 150만 건 유출</title>
 <link>https://www.itmedia.co.jp/news/article/2612/25/2000004408/</link>
@@ -93,14 +101,6 @@
 <pubDate>Sat, 26 Dec 2026 01:54:36 +0900</pubDate>
 <category>디일렉</category>
 <description><![CDATA[공공 NKS 해킹 후 25일 전체 고객의 기존 임시 인증키(STS)를 일괄 비활성화하고, API를 통한 접근키·하위계정 생성·수정 기능을 일시 제한했습니다.]]></description>
-</item>
-<item>
-<title>🇮🇹 💳 이탈리아 결제사 Nexi 해킹…카드 정보·일부 CVV 유출 확인</title>
-<link>https://www.channelnewsasia.com/business/hackers-stole-payment-data-in-cyber-incident-italys-nexi-company-blog-says-6737161</link>
-<guid isPermaLink="false">https://www.channelnewsasia.com/business/hackers-stole-payment-data-in-cyber-incident-italys-nexi-company-blog-says-6737161</guid>
-<pubDate>Sat, 26 Dec 2026 01:54:35 +0900</pubDate>
-<category>CNA</category>
-<description><![CDATA[10일 인지한 침해 사고로 카드 정보를 포함한 결제 거래 데이터가 탈취됐고 일부 CVV·연락처도 유출됐습니다. 사고 봉쇄 및 당국 통보를 마쳤습니다.]]></description>
 </item>
 </channel>
 </rss>
