@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Sat, 26 Dec 2026 09:39:26 +0900</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 10:54:21 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🎓 광주과학기술원(GIST) AI 플랫폼 해킹…이용자 329명 개인정보 유출</title>
+<link>https://www.dailysecu.com/news/articleView.html?idxno=210497</link>
+<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210497</guid>
+<pubDate>Sat, 26 Dec 2026 10:54:21 +0900</pubDate>
+<category>데일리시큐</category>
+<description><![CDATA[외부 공격자가 슈퍼컴퓨팅센터 OpenHPC 회원 DB를 무단 복사해 이름·아이디·연락처·소속 등이 유출됐으며, 시스템 차단과 관계기관 신고를 마쳤습니다.]]></description>
+</item>
 <item>
 <title>🇰🇷 🎓 중원대학교 해킹…주민번호·계좌번호 등 12개 항목 유출 추정</title>
 <link>https://www.boannews.com/news/articleView.html?idxno=148246</link>
@@ -93,14 +101,6 @@
 <pubDate>Sat, 26 Dec 2026 01:24:34 +0900</pubDate>
 <category>StepSecurity</category>
 <description><![CDATA[컨테이너 SPICE 콘솔 권한(VM.Console)만으로 호스트에서 root 명령을 실행할 수 있는 정수 오버플로우가 발견됐습니다. VE 9는 spiceterm 3.4.3으로 패치(실제 악용 미보고)됐습니다.]]></description>
-</item>
-<item>
-<title>🇵🇭 🏛️ Qilin, 필리핀 전력공사 PSALM 등재 주장(미확인)</title>
-<link>https://www.ransomware.live/id/UFNBTE0gQ29ycG9yYXRpb25AcWlsaW4</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/UFNBTE0gQ29ycG9yYXRpb25AcWlsaW4</guid>
-<pubDate>Sat, 26 Dec 2026 01:09:31 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[필리핀 정부 산하 전력 자산·부채 관리 기관(psalm.gov.ph)을 유출 사이트에 등재했습니다. 그룹 측 세부 주장·유출 규모는 미공개 상태입니다.]]></description>
 </item>
 </channel>
 </rss>
