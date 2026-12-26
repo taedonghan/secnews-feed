@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Sun, 27 Dec 2026 06:09:21 +0900</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 06:24:13 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇺🇸 🏥 美 도셔 메모리얼 병원, 랜섬웨어 156.61GB 유출 주장</title>
+<link>https://www.ransomware.live/id/RG9zaGVyIE1lbW9yaWFsIEhvc3BpdGFsQG9zaXJpcw</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/RG9zaGVyIE1lbW9yaWFsIEhvc3BpdGFsQG9zaXJpcw</guid>
+<pubDate>Sun, 27 Dec 2026 06:24:13 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[랜섬웨어 그룹 Osiris가 미국 도셔 메모리얼 병원에서 156.61GB 탈취를 주장하며 2027년 1월 2일 공개를 예고(미확인 주장).]]></description>
+</item>
 <item>
 <title>🇰🇷 🏛️ 노동부 산하기관 4년간 43만명 유출…안전보건공단 9만명 2년9개월 뒤 인지</title>
 <link>https://www.newsis.com/view/NISX20261224_0003922645</link>
@@ -93,14 +101,6 @@
 <pubDate>Sat, 26 Dec 2026 20:24:29 +0900</pubDate>
 <category>데일리시큐</category>
 <description><![CDATA[바이탈리티 포인트 사이트(외부 유지보수) 침해로 회원번호·포인트·기프트코드 유출, 약 9천명 무단 교환. 운영 중단 및 포인트 전액 복구.]]></description>
-</item>
-<item>
-<title>🇯🇵 🏢 카시오 위탁사 해킹…일·미·영 고객정보 135만여 건 유출 가능성</title>
-<link>https://www.dailysecu.com/news/articleView.html?idxno=210509</link>
-<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210509</guid>
-<pubDate>Sat, 26 Dec 2026 20:24:28 +0900</pubDate>
-<category>데일리시큐</category>
-<description><![CDATA[상품 후기 위탁사 미국 요트포 서버 무단 접근으로 이메일·이름·전화번호 등 135만867건 유출 가능성(카드 제외). 위탁 수집 중단 및 영·일 당국 신고.]]></description>
 </item>
 </channel>
 </rss>
