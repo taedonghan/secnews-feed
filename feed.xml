@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Sat, 26 Dec 2026 14:54:25 +0900</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 16:09:35 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🌐 🪙 북한 해커, AI 얼굴 위장 ‘페이스 스틸러’로 5천억 원대 가상화폐 탈취</title>
+<link>https://www.yna.co.kr/view/AKR20261226038100009</link>
+<guid isPermaLink="false">https://www.yna.co.kr/view/AKR20261226038100009</guid>
+<pubDate>Sat, 26 Dec 2026 16:09:34 +0900</pubDate>
+<category>연합뉴스</category>
+<description><![CDATA[WSJ 보도. 제미나이·챗GPT 등 AI 도구로 1,400여 명 정보를 탈취하고 4억 달러 이상을 훔쳤으며, 바이낸스 임원 2명 포함 직원 최소 5명 PC도 감염됐다.]]></description>
+</item>
 <item>
 <title>🌐 ⚠️ Authentik 인증 우회 취약점 공개(CVSS 9.4)…계정 탈취 가능</title>
 <link>https://www.vulncheck.com/advisories/authentik-before-2026.5.9-and-2026.8.7-authentication-bypass-via-federated-jwt-username-matching</link>
@@ -93,14 +101,6 @@
 <pubDate>Sat, 26 Dec 2026 02:54:20 +0900</pubDate>
 <category>The Hacker News</category>
 <description><![CDATA[입금 처리 버그가 악용돼 코인베이스 자체 현금이 탈취됐으며 패치 완료됐습니다. 고객 자금 피해는 없고 온체인에선 약 8,560만 달러 의심 출금이 포착(연관성 미확인)됐습니다.]]></description>
-</item>
-<item>
-<title>🇰🇷 ☁️ [후속] 네이버클라우드, 민간·금융·공공 전체 고객 임시 인증키 무효화</title>
-<link>https://www.thelec.kr/news/articleView.html?idxno=67409</link>
-<guid isPermaLink="false">https://www.thelec.kr/news/articleView.html?idxno=67409</guid>
-<pubDate>Sat, 26 Dec 2026 01:54:36 +0900</pubDate>
-<category>디일렉</category>
-<description><![CDATA[공공 NKS 해킹 후 25일 전체 고객의 기존 임시 인증키(STS)를 일괄 비활성화하고, API를 통한 접근키·하위계정 생성·수정 기능을 일시 제한했습니다.]]></description>
 </item>
 </channel>
 </rss>
