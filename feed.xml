@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Sat, 26 Dec 2026 18:09:42 +0900</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 18:39:23 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇮🇹 💳 [후속] 이탈리아 결제사 Nexi, 약 4만2천 건 거래 카드정보 유출 확인</title>
+<link>https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html</guid>
+<pubDate>Sat, 26 Dec 2026 18:39:23 +0900</pubDate>
+<category>The Hacker News</category>
+<description><![CDATA[25일 후속 공지에서 피해 규모를 약 4만2,000건 거래(연간 처리량의 0.0001%)로 밝혔다. 일부 CVV와 연락처가 포함됐으며, 영향 고객과 카드 네트워크에 통보를 마쳤다.]]></description>
+</item>
 <item>
 <title>🇰🇷 🏢 주식교육 플랫폼 ‘나주다 스쿨’ 해킹…회원 7,017명 정보 유출</title>
 <link>https://www.dailysecu.com/news/articleView.html?idxno=210503</link>
@@ -93,14 +101,6 @@
 <pubDate>Sat, 26 Dec 2026 06:39:45 +0900</pubDate>
 <category>닛칸스포츠</category>
 <description><![CDATA[공식 서버 침해로 12월 1~2일 프로·아마 선수 약 1만2,400명의 연락처·회원ID와 일부 상금 계좌정보가 유출됐습니다. 사이트는 공개 중단 상태입니다.]]></description>
-</item>
-<item>
-<title>🌐 🏭 Rhysida, 화학사 Krypton Chemists ERP 1,070만 행·고객 DB 탈취 주장(미확인)</title>
-<link>https://www.ransomware.live/id/S3J5cHRvbiBDaGVtaXN0c0ByaHlzaWRh</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/S3J5cHRvbiBDaGVtaXN0c0ByaHlzaWRh</guid>
-<pubDate>Sat, 26 Dec 2026 03:39:23 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[40개국 고객사 653곳 DB, ERP 1,070만 행, 2026년 주문 2,637만 유로·가격표·회계·SDS 탈취를 주장했습니다. 공개 마감은 내년 1월 1일(UTC), 실제 유출 미확인입니다.]]></description>
 </item>
 </channel>
 </rss>
