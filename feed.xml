@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Sat, 26 Dec 2026 08:39:22 +0900</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 09:10:02 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 💻 하이로컬, 해킹으로 회원·트레이너 지원자 정보 유출</title>
+<link>https://www.nbntv.co.kr/news/articleView.html?idxno=4029729</link>
+<guid isPermaLink="false">https://www.nbntv.co.kr/news/articleView.html?idxno=4029729</guid>
+<pubDate>Sat, 26 Dec 2026 09:10:01 +0900</pubDate>
+<category>내외경제TV</category>
+<description><![CDATA[내부 백업 파일이 내려받아지며 회원·지원자 개인정보(일부 PayPal·정산 정보 포함)가 유출돼 전 회원 로그아웃 및 KISA·개인정보위 신고를 마쳤습니다.]]></description>
+</item>
 <item>
 <title>🇰🇷 🎓 [후속] 콴다, 3차 공지 합산 18만여 명 정보 유출…보호자 연락처 포함</title>
 <link>https://www.edaily.co.kr/News/Read?newsId=01187366645682456</link>
@@ -93,14 +101,6 @@
 <pubDate>Sat, 26 Dec 2026 01:09:30 +0900</pubDate>
 <category>Ransomware.live</category>
 <description><![CDATA[휴대용 인공호흡기 제조사(현 React Health)의 ERP·품질·생산 테스트 DB 등 1,267개 파일(161GB)을 11월 탈취했다고 주장했습니다. 공개 마감은 1월 1일입니다.]]></description>
-</item>
-<item>
-<title>🇰🇷 🏥 삼성소리샘복지관, 전산 랜섬웨어 감염 의심…개인정보 유출 조사 중</title>
-<link>https://www.nbntv.co.kr/news/articleView.html?idxno=4029738</link>
-<guid isPermaLink="false">https://www.nbntv.co.kr/news/articleView.html?idxno=4029738</guid>
-<pubDate>Fri, 25 Dec 2026 23:40:01 +0900</pubDate>
-<category>내외경제TV</category>
-<description><![CDATA[서울삼성원 운영 청각장애인 복지기관 삼성소리샘복지관이 24일 내부 전산시스템 랜섬웨어 감염 의심 정황을 확인해 25일 선제 안내했습니다. 유출 여부·범위·항목은 미확인입니다.]]></description>
 </item>
 </channel>
 </rss>
