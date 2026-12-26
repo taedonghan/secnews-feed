@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Sat, 26 Dec 2026 22:09:36 +0900</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 00:39:23 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇺🇸 🪙 [후속] 코인베이스 해킹 자금 일부 바이비트 유입…공조 동결</title>
+<link>https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/</link>
+<guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/</guid>
+<pubDate>Sun, 27 Dec 2026 00:39:23 +0900</pubDate>
+<category>BleepingComputer</category>
+<description><![CDATA[코인베이스 공격자 연관 주소에서 약 60만4천 달러(USDC)가 바이비트 입금 주소 6곳으로 이체돼 공조 동결됐으며, 2개월 이상 사전 준비 정황이 포착됐습니다.]]></description>
+</item>
 <item>
 <title>🇯🇵 🏦 일본우정은행 국제송금 해킹…최대 4만5천명 정보 유출 가능성</title>
 <link>https://www.jp-bank.japanpost.jp/news/2026/news_id002656.html</link>
@@ -93,14 +101,6 @@
 <pubDate>Sat, 26 Dec 2026 12:39:22 +0900</pubDate>
 <category>뉴스1</category>
 <description><![CDATA[수도권 주요 대학에 해외 IP 랜섬웨어·웹셸 공격이 발생해 교육부가 전국 대학에 악성 IP 차단을 권고했다. 연세대·경희대는 교내 시스템 접속을 제한했다.]]></description>
-</item>
-<item>
-<title>🇰🇷 🎓 광주과학기술원(GIST) AI 플랫폼 해킹…이용자 329명 개인정보 유출</title>
-<link>https://www.dailysecu.com/news/articleView.html?idxno=210497</link>
-<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210497</guid>
-<pubDate>Sat, 26 Dec 2026 10:54:21 +0900</pubDate>
-<category>데일리시큐</category>
-<description><![CDATA[외부 공격자가 슈퍼컴퓨팅센터 OpenHPC 회원 DB를 무단 복사해 이름·아이디·연락처·소속 등이 유출됐으며, 시스템 차단과 관계기관 신고를 마쳤습니다.]]></description>
 </item>
 </channel>
 </rss>
