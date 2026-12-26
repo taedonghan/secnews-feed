@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Sun, 27 Dec 2026 05:39:33 +0900</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 06:09:21 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🏛️ 노동부 산하기관 4년간 43만명 유출…안전보건공단 9만명 2년9개월 뒤 인지</title>
+<link>https://www.newsis.com/view/NISX20261224_0003922645</link>
+<guid isPermaLink="false">https://www.newsis.com/view/NISX20261224_0003922645</guid>
+<pubDate>Sun, 27 Dec 2026 06:09:21 +0900</pubDate>
+<category>뉴시스</category>
+<description><![CDATA[2023~2026년 노동부 산하·소속기관 42건(43만5,289명) 유출. 안전보건공단은 8.9만명 반출을 2년 9개월 만에 인지했고 올해만 17건 발생.]]></description>
+</item>
 <item>
 <title>🇺🇸 🏥 美 건강보험 Blue KC, 88만 건(SSN 68만) 유출 주장</title>
 <link>https://www.ransomware.live/id/Qmx1ZSBLQ0BSZWR3aXJl</link>
@@ -93,14 +101,6 @@
 <pubDate>Sat, 26 Dec 2026 20:24:28 +0900</pubDate>
 <category>데일리시큐</category>
 <description><![CDATA[상품 후기 위탁사 미국 요트포 서버 무단 접근으로 이메일·이름·전화번호 등 135만867건 유출 가능성(카드 제외). 위탁 수집 중단 및 영·일 당국 신고.]]></description>
-</item>
-<item>
-<title>🌐 💻 안드로이드 TV박스 노린 ‘MOTT.ADB’ 봇넷 발견…83개국 IP 2,720개 확인</title>
-<link>https://www.dailysecu.com/news/articleView.html?idxno=210504</link>
-<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210504</guid>
-<pubDate>Sat, 26 Dec 2026 19:09:28 +0900</pubDate>
-<category>데일리시큐</category>
-<description><![CDATA[클라우드섹이 안드로이드 원격 점검(ADB) 기능을 악용해 디도스 공격을 수행하는 봇넷 서버를 분석했다. 미국 629개·일본 193개 등 83개국·지역 IP 2,720개가 확인됐다.]]></description>
 </item>
 </channel>
 </rss>
