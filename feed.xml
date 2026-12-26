@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Sat, 26 Dec 2026 10:54:21 +0900</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 12:39:22 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🎓 [후속] 연세대·경희대 잇단 해킹…교육부, 전국 대학에 보안 강화 긴급 권고</title>
+<link>https://www.news1.kr/society/incident-accident/6399031</link>
+<guid isPermaLink="false">https://www.news1.kr/society/incident-accident/6399031</guid>
+<pubDate>Sat, 26 Dec 2026 12:39:22 +0900</pubDate>
+<category>뉴스1</category>
+<description><![CDATA[수도권 주요 대학에 해외 IP 랜섬웨어·웹셸 공격이 발생해 교육부가 전국 대학에 악성 IP 차단을 권고했다. 연세대·경희대는 교내 시스템 접속을 제한했다.]]></description>
+</item>
 <item>
 <title>🇰🇷 🎓 광주과학기술원(GIST) AI 플랫폼 해킹…이용자 329명 개인정보 유출</title>
 <link>https://www.dailysecu.com/news/articleView.html?idxno=210497</link>
@@ -93,14 +101,6 @@
 <pubDate>Sat, 26 Dec 2026 01:54:34 +0900</pubDate>
 <category>The Hacker News</category>
 <description><![CDATA[DB 관리 도구 Adminer 6.3.4가 로그인 전 원격코드 실행(GHSA-ppcf-545x-q33p)을 수정했으나, 공식 Docker latest는 취약한 6.3.2를 유지 중입니다.]]></description>
-</item>
-<item>
-<title>🌐 💻 Proxmox VE 'spiceterm' 치명적 결함(CVE-2026-157312, CVSS 9.9)…호스트 root 탈취</title>
-<link>https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root</link>
-<guid isPermaLink="false">https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root</guid>
-<pubDate>Sat, 26 Dec 2026 01:24:34 +0900</pubDate>
-<category>StepSecurity</category>
-<description><![CDATA[컨테이너 SPICE 콘솔 권한(VM.Console)만으로 호스트에서 root 명령을 실행할 수 있는 정수 오버플로우가 발견됐습니다. VE 9는 spiceterm 3.4.3으로 패치(실제 악용 미보고)됐습니다.]]></description>
 </item>
 </channel>
 </rss>
