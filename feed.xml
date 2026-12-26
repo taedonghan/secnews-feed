@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Sun, 27 Dec 2026 00:39:23 +0900</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 00:54:40 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🏢 개인정보 컴플라이언스 서비스 ‘지키다(ZIKIDA)’ 유출…이름·휴대전화번호 노출</title>
+<link>https://news.google.com/rss/articles/CBMia0FVX3lxTE5sQlhRUVJYcU03RWdTZHpPaFhtajc1QjMxdlZ5THptX3hfSnJXQ2lfSkgtbk0yWlM4X2xHX2FnVU0yUVRWWUl3UHF6RXBvd2lPekhsODFGN05hNDRCSk5pbm5jNERyQ0JGV21N?oc=5</link>
+<guid isPermaLink="false">https://news.google.com/rss/articles/CBMia0FVX3lxTE5sQlhRUVJYcU03RWdTZHpPaFhtajc1QjMxdlZ5THptX3hfSnJXQ2lfSkgtbk0yWlM4X2xHX2FnVU0yUVRWWUl3UHF6RXBvd2lPekhsODFGN05hNDRCSk5pbm5jNERyQ0JGV21N?oc=5</guid>
+<pubDate>Sun, 27 Dec 2026 00:54:40 +0900</pubDate>
+<category>내외경제TV</category>
+<description><![CDATA[개인정보 보호·컴플라이언스 솔루션 지키다(ZIKIDA)에서 이름과 휴대전화번호가 유출됐다고 내외경제TV가 보도했습니다. 상세 규모·원인은 추가 확인 중입니다.]]></description>
+</item>
 <item>
 <title>🇺🇸 🪙 [후속] 코인베이스 해킹 자금 일부 바이비트 유입…공조 동결</title>
 <link>https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/</link>
@@ -93,14 +101,6 @@
 <pubDate>Sat, 26 Dec 2026 14:09:19 +0900</pubDate>
 <category>ITmedia</category>
 <description><![CDATA[12월 21~22일 고객·대리점 사이트 침해로 성명·주소·증권번호 등 최대 150만 건이 유출됐다(계좌·카드·건강정보 제외). 현재 양 사이트를 중단하고 조사 중이다.]]></description>
-</item>
-<item>
-<title>🇰🇷 🎓 [후속] 연세대·경희대 잇단 해킹…교육부, 전국 대학에 보안 강화 긴급 권고</title>
-<link>https://www.news1.kr/society/incident-accident/6399031</link>
-<guid isPermaLink="false">https://www.news1.kr/society/incident-accident/6399031</guid>
-<pubDate>Sat, 26 Dec 2026 12:39:22 +0900</pubDate>
-<category>뉴스1</category>
-<description><![CDATA[수도권 주요 대학에 해외 IP 랜섬웨어·웹셸 공격이 발생해 교육부가 전국 대학에 악성 IP 차단을 권고했다. 연세대·경희대는 교내 시스템 접속을 제한했다.]]></description>
 </item>
 </channel>
 </rss>
