@@ -4,8 +4,40 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Sun, 27 Dec 2026 02:24:36 +0900</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 05:39:33 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇺🇸 🏥 美 건강보험 Blue KC, 88만 건(SSN 68만) 유출 주장</title>
+<link>https://www.ransomware.live/id/Qmx1ZSBLQ0BSZWR3aXJl</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/Qmx1ZSBLQ0BSZWR3aXJl</guid>
+<pubDate>Sun, 27 Dec 2026 05:39:36 +0900</pubDate>
+<category>Ransomware.live (Redwire)</category>
+<description><![CDATA[신흥 그룹 Redwire가 가입자 71만 명(SSN 68만)과 처방 청구 기록 16.9만 건 확보를 주장했습니다(미확인).]]></description>
+</item>
+<item>
+<title>🇺🇸 🏥 美 섭식장애 치료기관 ERC, 380만 건 유출 주장</title>
+<link>https://www.ransomware.live/id/RWF0aW5nIFJlY292ZXJ5IENlbnRlckBSZWR3aXJl</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/RWF0aW5nIFJlY292ZXJ5IENlbnRlckBSZWR3aXJl</guid>
+<pubDate>Sun, 27 Dec 2026 05:39:35 +0900</pubDate>
+<category>Ransomware.live (Redwire)</category>
+<description><![CDATA[신흥 그룹 Redwire가 미성년자 포함 환자 9.3만 명 등 380만 건의 진료·결제 기록 확보를 주장했습니다(미확인).]]></description>
+</item>
+<item>
+<title>🇺🇸 🏥 美 노스다코타 블루크로스, 300만 건 유출 주장</title>
+<link>https://www.ransomware.live/id/Qmx1ZSBDcm9zcyBCbHVlIFNoaWVsZCBvZiBOb3J0aCBEYWtvdGFAUmVkd2lyZQ</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/Qmx1ZSBDcm9zcyBCbHVlIFNoaWVsZCBvZiBOb3J0aCBEYWtvdGFAUmVkd2lyZQ</guid>
+<pubDate>Sun, 27 Dec 2026 05:39:34 +0900</pubDate>
+<category>Ransomware.live (Redwire)</category>
+<description><![CDATA[신흥 그룹 Redwire가 연락처·가입자 등 300만 건 이상(일부 SSN 포함)을 확보했다고 주장했습니다(미확인).]]></description>
+</item>
+<item>
+<title>🇰🇷 🎓 [후속] OBSOFT, 연세대 실명 공개…420.86GB 유출 주장</title>
+<link>https://www.ransomware.live/id/WW9uc2VpIFVuaXZlcnNpdHlAT0JTT0ZU</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/WW9uc2VpIFVuaXZlcnNpdHlAT0JTT0ZU</guid>
+<pubDate>Sun, 27 Dec 2026 05:39:33 +0900</pubDate>
+<category>Ransomware.live (OBSOFT)</category>
+<description><![CDATA[랜섬웨어 그룹 OBSOFT가 24일 익명 등재했던 연세대학교 실명을 공개하고 420.86GB 유출을 주장했습니다(미확인 주장).]]></description>
+</item>
 <item>
 <title>🇦🇺 🏥 호주 보건 훈련기관 블루스톤 메디컬, 100GB 유출 주장</title>
 <link>https://www.ransomware.live/id/Qmx1ZSBTdG9uZUB0aGVnZW50bGVtZW4</link>
@@ -69,38 +101,6 @@
 <pubDate>Sat, 26 Dec 2026 19:09:28 +0900</pubDate>
 <category>데일리시큐</category>
 <description><![CDATA[클라우드섹이 안드로이드 원격 점검(ADB) 기능을 악용해 디도스 공격을 수행하는 봇넷 서버를 분석했다. 미국 629개·일본 193개 등 83개국·지역 IP 2,720개가 확인됐다.]]></description>
-</item>
-<item>
-<title>🇮🇹 💳 [후속] 이탈리아 결제사 Nexi, 약 4만2천 건 거래 카드정보 유출 확인</title>
-<link>https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html</link>
-<guid isPermaLink="false">https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html</guid>
-<pubDate>Sat, 26 Dec 2026 18:39:23 +0900</pubDate>
-<category>The Hacker News</category>
-<description><![CDATA[25일 후속 공지에서 피해 규모를 약 4만2,000건 거래(연간 처리량의 0.0001%)로 밝혔다. 일부 CVV와 연락처가 포함됐으며, 영향 고객과 카드 네트워크에 통보를 마쳤다.]]></description>
-</item>
-<item>
-<title>🇰🇷 🏢 주식교육 플랫폼 ‘나주다 스쿨’ 해킹…회원 7,017명 정보 유출</title>
-<link>https://www.dailysecu.com/news/articleView.html?idxno=210503</link>
-<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210503</guid>
-<pubDate>Sat, 26 Dec 2026 18:09:43 +0900</pubDate>
-<category>데일리시큐</category>
-<description><![CDATA[지난 17~18일 강좌 게시판 검색 취약점이 악용돼 회원 7,017명의 이름·이메일·생년월일 등 12개 항목과 현금영수증용 연락처 7,055건이 유출됐다. 비밀번호·카드정보는 제외됐다.]]></description>
-</item>
-<item>
-<title>🇰🇷 💻 카카오 자회사 디케이테크인 또 해킹…관리자 비밀번호 유출</title>
-<link>https://www.dailysecu.com/news/articleView.html?idxno=210500</link>
-<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210500</guid>
-<pubDate>Sat, 26 Dec 2026 18:09:42 +0900</pubDate>
-<category>데일리시큐</category>
-<description><![CDATA[지난 21일 스마트민원행정 시연용과 스마트마을방송 관리자 시스템에 불법 접근해 관리자 ID·비밀번호·권한정보 등이 유출됐다. 11월 카카오워크 침해사고 이후 한 달여 만의 추가 사고다.]]></description>
-</item>
-<item>
-<title>🌐 🪙 북한 해커, AI 얼굴 위장 ‘페이스 스틸러’로 5천억 원대 가상화폐 탈취</title>
-<link>https://www.yna.co.kr/view/AKR20261226038100009</link>
-<guid isPermaLink="false">https://www.yna.co.kr/view/AKR20261226038100009</guid>
-<pubDate>Sat, 26 Dec 2026 16:09:34 +0900</pubDate>
-<category>연합뉴스</category>
-<description><![CDATA[WSJ 보도. 제미나이·챗GPT 등 AI 도구로 1,400여 명 정보를 탈취하고 4억 달러 이상을 훔쳤으며, 바이낸스 임원 2명 포함 직원 최소 5명 PC도 감염됐다.]]></description>
 </item>
 </channel>
 </rss>
