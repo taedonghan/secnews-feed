@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Sat, 26 Dec 2026 12:39:22 +0900</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 14:09:19 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇯🇵 🏦 취리히생명 일본법인 해킹…고객·모집인 정보 최대 150만 건 유출</title>
+<link>https://www.itmedia.co.jp/news/article/2612/25/2000004408/</link>
+<guid isPermaLink="false">https://www.itmedia.co.jp/news/article/2612/25/2000004408/</guid>
+<pubDate>Sat, 26 Dec 2026 14:09:19 +0900</pubDate>
+<category>ITmedia</category>
+<description><![CDATA[12월 21~22일 고객·대리점 사이트 침해로 성명·주소·증권번호 등 최대 150만 건이 유출됐다(계좌·카드·건강정보 제외). 현재 양 사이트를 중단하고 조사 중이다.]]></description>
+</item>
 <item>
 <title>🇰🇷 🎓 [후속] 연세대·경희대 잇단 해킹…교육부, 전국 대학에 보안 강화 긴급 권고</title>
 <link>https://www.news1.kr/society/incident-accident/6399031</link>
@@ -93,14 +101,6 @@
 <pubDate>Sat, 26 Dec 2026 01:54:35 +0900</pubDate>
 <category>CNA</category>
 <description><![CDATA[10일 인지한 침해 사고로 카드 정보를 포함한 결제 거래 데이터가 탈취됐고 일부 CVV·연락처도 유출됐습니다. 사고 봉쇄 및 당국 통보를 마쳤습니다.]]></description>
-</item>
-<item>
-<title>🌐 💻 Adminer 로그인 전 RCE 결함(9.8점) 패치…공식 도커는 취약 버전 유지</title>
-<link>https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html</link>
-<guid isPermaLink="false">https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html</guid>
-<pubDate>Sat, 26 Dec 2026 01:54:34 +0900</pubDate>
-<category>The Hacker News</category>
-<description><![CDATA[DB 관리 도구 Adminer 6.3.4가 로그인 전 원격코드 실행(GHSA-ppcf-545x-q33p)을 수정했으나, 공식 Docker latest는 취약한 6.3.2를 유지 중입니다.]]></description>
 </item>
 </channel>
 </rss>
