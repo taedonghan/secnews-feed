@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Sat, 26 Dec 2026 18:39:23 +0900</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 19:09:28 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🌐 💻 안드로이드 TV박스 노린 ‘MOTT.ADB’ 봇넷 발견…83개국 IP 2,720개 확인</title>
+<link>https://www.dailysecu.com/news/articleView.html?idxno=210504</link>
+<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210504</guid>
+<pubDate>Sat, 26 Dec 2026 19:09:28 +0900</pubDate>
+<category>데일리시큐</category>
+<description><![CDATA[클라우드섹이 안드로이드 원격 점검(ADB) 기능을 악용해 디도스 공격을 수행하는 봇넷 서버를 분석했다. 미국 629개·일본 193개 등 83개국·지역 IP 2,720개가 확인됐다.]]></description>
+</item>
 <item>
 <title>🇮🇹 💳 [후속] 이탈리아 결제사 Nexi, 약 4만2천 건 거래 카드정보 유출 확인</title>
 <link>https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html</link>
@@ -93,14 +101,6 @@
 <pubDate>Sat, 26 Dec 2026 08:39:22 +0900</pubDate>
 <category>이데일리</category>
 <description><![CDATA[매스프레소 3차 공지로 공유 링크 등 5.5만 명 추가(합산 18만339명, 중복 미확인). 학생·보호자 연락처·AI 대화 노출, 37명 무단 로그인 확인.]]></description>
-</item>
-<item>
-<title>🇯🇵 🏢 일본골프협회(JGA) 해킹…프로·아마 선수 1만2,400명 정보 유출</title>
-<link>https://www.nikkansports.com/sports/golf/news/202612250000654.html</link>
-<guid isPermaLink="false">https://www.nikkansports.com/sports/golf/news/202612250000654.html</guid>
-<pubDate>Sat, 26 Dec 2026 06:39:45 +0900</pubDate>
-<category>닛칸스포츠</category>
-<description><![CDATA[공식 서버 침해로 12월 1~2일 프로·아마 선수 약 1만2,400명의 연락처·회원ID와 일부 상금 계좌정보가 유출됐습니다. 사이트는 공개 중단 상태입니다.]]></description>
 </item>
 </channel>
 </rss>
