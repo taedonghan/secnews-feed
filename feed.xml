@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Sun, 27 Dec 2026 16:24:18 +0900</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 17:24:13 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇨🇳 💳 중국 결제사 50곳 이상 AI 해킹…정산 계좌 침해</title>
+<link>https://www.channelnewsasia.com/east-asia/ai-hack-50-chinese-payment-firms-6738096</link>
+<guid isPermaLink="false">https://www.channelnewsasia.com/east-asia/ai-hack-50-chinese-payment-firms-6738096</guid>
+<pubDate>Sun, 27 Dec 2026 17:24:13 +0900</pubDate>
+<category>CNA</category>
+<description><![CDATA[내부 관리 시스템 취약점을 악용해 코드를 변조하고 은행 이체 지시를 보냈으며, 한 곳은 수백만 위안 피해를 입었다.]]></description>
+</item>
 <item>
 <title>🇰🇷 🏢 [후속] ㈜웅진, 전·현직 임직원 개인정보 유출 확인</title>
 <link>https://www.dailysecu.com/news/articleView.html?idxno=210521</link>
@@ -93,14 +101,6 @@
 <pubDate>Sun, 27 Dec 2026 10:54:26 +0900</pubDate>
 <category>Ransomware.live</category>
 <description><![CDATA[신흥 그룹 EXFS가 국내 기업 신영(www.shym.co.kr)에서 5.3TB를 탈취했다고 주장했습니다. 공식 확인 전 미확인 주장입니다.]]></description>
-</item>
-<item>
-<title>🇰🇷 🏢 법무법인(유한) 현, 다크웹 등재…247GB 탈취 주장</title>
-<link>https://www.ransomware.live/id/67KV66y067KV7J24KOycoO2VnCkg7ZiEQEVYRlM</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/67KV66y067KV7J24KOycoO2VnCkg7ZiEQEVYRlM</guid>
-<pubDate>Sun, 27 Dec 2026 10:54:25 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[신흥 그룹 EXFS가 국내 로펌 법무법인(유한) 현(hyunlaw.co.kr)에서 247GB를 탈취했다고 주장했습니다. 공식 확인 전 미확인 주장입니다.]]></description>
 </item>
 </channel>
 </rss>
