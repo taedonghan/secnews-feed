@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Mon, 28 Dec 2026 06:54:15 +0900</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 07:24:19 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇫🇷 💻 프랑스 미스트랄AI, 사이버 공격 받아 샌드박스 환경 일부 피해</title>
+<link>https://www.edaily.co.kr/News/Read?newsId=01830246645683112&amp;mediaCodeNo=257</link>
+<guid isPermaLink="false">https://www.edaily.co.kr/News/Read?newsId=01830246645683112&amp;mediaCodeNo=257</guid>
+<pubDate>Mon, 28 Dec 2026 07:24:19 +0900</pubDate>
+<category>이데일리</category>
+<description><![CDATA[프랑스 AI 기업 미스트랄AI가 지난 11월 3~4일 사이버 공격을 받아 샌드박스 환경 일부가 영향을 받은 사실이 AFP 보도로 전해졌습니다. 수시간 만에 수습됐으며 구체적인 피해 규모·정보 유출 여부는 미공개입니다.]]></description>
+</item>
 <item>
 <title>🇰🇷 💳 가상자산 거래소 4곳에 해킹 협박 8건…금감원 핫라인 구축</title>
 <link>https://www.yna.co.kr/view/AKR20261224146500002</link>
@@ -93,14 +101,6 @@
 <pubDate>Mon, 28 Dec 2026 00:39:16 +0900</pubDate>
 <category>CNA</category>
 <description><![CDATA[싱가포르 Maybank 웹뱅킹 침해로 고객 약 1,160명이 영향을 받았고 138명에게서 22만7,000 싱가포르달러가 무단 이체됐다. 웹뱅킹 일시 중단 및 전액 배상 예정.]]></description>
-</item>
-<item>
-<title>🇺🇸 🏭 반도체 기업 Aeonsemi 해킹 주장…M3rx “738GB·79만 파일 탈취”</title>
-<link>https://www.ransomware.live/id/YWVvbnNlbWkuY29tQG0zcng</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/YWVvbnNlbWkuY29tQG0zcng</guid>
-<pubDate>Sun, 27 Dec 2026 23:24:18 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[랜섬웨어 그룹 M3rx가 차량·로봇용 통신 반도체 기업 Aeonsemi에서 데이터 738GB(약 79만 개 파일) 탈취를 주장했다. 회사 확인은 아직 없다.]]></description>
 </item>
 </channel>
 </rss>
