@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Sun, 27 Dec 2026 10:54:24 +0900</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 11:39:22 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🎓 [후속] 연세대 해킹, 주민번호·계좌번호 등 유출…수사 의뢰</title>
+<link>https://www.yna.co.kr/view/AKR20261227026000004</link>
+<guid isPermaLink="false">https://www.yna.co.kr/view/AKR20261227026000004</guid>
+<pubDate>Sun, 27 Dec 2026 11:39:22 +0900</pubDate>
+<category>연합뉴스</category>
+<description><![CDATA[24일 대표 홈페이지·연세포털 불법 접근으로 주민번호·계좌번호·연락처·학적정보 등이 유출돼 개별 통지 중이며, 경찰 수사를 의뢰했습니다.]]></description>
+</item>
 <item>
 <title>🇺🇸 🏢 美 로펌 덴턴스 시로테, 95GB 탈취·일부 공개 주장</title>
 <link>https://www.ransomware.live/id/RGVudG9ucyBTaXJvdGVAUlgwMFJY</link>
@@ -93,14 +101,6 @@
 <pubDate>Sun, 27 Dec 2026 09:39:21 +0900</pubDate>
 <category>보안뉴스</category>
 <description><![CDATA[호주사이버보안센터(ACSC)는 울워스 등 수십 곳 연쇄 해킹 배후로 국가가 아닌 해외 범죄 조직을 지목했습니다. 당국의 첫 배후 공식 언급입니다.]]></description>
-</item>
-<item>
-<title>🇰🇷 🏢 오리온 협력사 포털 해킹…주민번호 포함 개인정보 2,440건 유출</title>
-<link>https://www.edaily.co.kr/News/Read?newsId=01239846645682784</link>
-<guid isPermaLink="false">https://www.edaily.co.kr/News/Read?newsId=01239846645682784</guid>
-<pubDate>Sun, 27 Dec 2026 09:24:22 +0900</pubDate>
-<category>이데일리</category>
-<description><![CDATA[23~24일 상생협력포털과 내부 일부가 해킹돼 주민번호·연락처 등 2,440건(임직원 65건 포함)이 유출됐습니다. 서버 격리·권한 회수 및 신고를 마쳤습니다.]]></description>
 </item>
 </channel>
 </rss>
