@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Sun, 27 Dec 2026 15:09:18 +0900</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 15:39:57 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🏭 [단독] 삼성전자 DS 협력사 해킹…사내 클라우드 1,625건 유출</title>
+<link>https://www.hani.co.kr/arti/economy/economy_general/1293821.html</link>
+<guid isPermaLink="false">https://www.hani.co.kr/arti/economy/economy_general/1293821.html</guid>
+<pubDate>Sun, 27 Dec 2026 15:39:57 +0900</pubDate>
+<category>한겨레</category>
+<description><![CDATA[협력사 저장소에서 탈취된 인증서로 임직원 전화번호 등 1,625건이 53시간 유출됐다. 인증서 교체·외부 차단 후 개인정보위가 조사 중이다.]]></description>
+</item>
 <item>
 <title>🇬🇧 💳 피델리티인터내셔널 이메일 플랫폼 해킹…고객 정보 유출</title>
 <link>https://www.boannews.com/news/articleView.html?idxno=148218</link>
@@ -93,14 +101,6 @@
 <pubDate>Sun, 27 Dec 2026 10:39:17 +0900</pubDate>
 <category>지디넷코리아</category>
 <description><![CDATA[사르코지 전 대통령·텔레그램 창업자를 고객으로 둔 로펌 ‘다루아 빌레 마요 브로시에’가 사고를 인정하고 수사 중입니다. 탈취 주장은 아직 미확인입니다.]]></description>
-</item>
-<item>
-<title>🇦🇹 🏢 스마트홈 기업 Loxone, 고객·인사 정보 201.6GB 유출 주장</title>
-<link>https://www.ransomware.live/id/TG94b25lQFNhbXVyYWk</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/TG94b25lQFNhbXVyYWk</guid>
-<pubDate>Sun, 27 Dec 2026 10:24:33 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[신흥 그룹 Samurai가 Loxone의 CRM·인사·급여·SSO 로그인 등 201.6GB 탈취를 주장했습니다. 약 70일 전 공격 추정이며 미확인 주장입니다.]]></description>
 </item>
 </channel>
 </rss>
