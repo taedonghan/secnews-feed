@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Sun, 27 Dec 2026 15:39:57 +0900</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 16:09:12 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🏛️ [후속] 중수청, 공소청·법무부·거래소 등 5개 기관 해킹 수사 착수</title>
+<link>https://www.yna.co.kr/view/AKR20261227043300004</link>
+<guid isPermaLink="false">https://www.yna.co.kr/view/AKR20261227043300004</guid>
+<pubDate>Sun, 27 Dec 2026 16:09:12 +0900</pubDate>
+<category>연합뉴스</category>
+<description><![CDATA[공소청·법무부·한국거래소·산업은행·예탁결제원 해킹에 서울중수청이 내사·수사에 착수했다. G7 24/7망으로 해외 IP 보존을 요청했다.]]></description>
+</item>
 <item>
 <title>🇰🇷 🏭 [단독] 삼성전자 DS 협력사 해킹…사내 클라우드 1,625건 유출</title>
 <link>https://www.hani.co.kr/arti/economy/economy_general/1293821.html</link>
@@ -93,14 +101,6 @@
 <pubDate>Sun, 27 Dec 2026 10:54:24 +0900</pubDate>
 <category>데일리시큐</category>
 <description><![CDATA[11월 해킹당한 의료 플랫폼 굿닥이 27일 다크웹에 다시 올랐습니다. 기존 게시자(exfs)와 유사한 EXFS Team의 주장으로, 동일 데이터 재유포 여부는 미확인입니다.]]></description>
-</item>
-<item>
-<title>🇫🇷 🏢 프랑스 대형 로펌 해킹…아누비스 “991GB 탈취” 주장</title>
-<link>https://zdnet.co.kr/view/?no=20261227101547</link>
-<guid isPermaLink="false">https://zdnet.co.kr/view/?no=20261227101547</guid>
-<pubDate>Sun, 27 Dec 2026 10:39:17 +0900</pubDate>
-<category>지디넷코리아</category>
-<description><![CDATA[사르코지 전 대통령·텔레그램 창업자를 고객으로 둔 로펌 ‘다루아 빌레 마요 브로시에’가 사고를 인정하고 수사 중입니다. 탈취 주장은 아직 미확인입니다.]]></description>
 </item>
 </channel>
 </rss>
