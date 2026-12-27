@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Sun, 27 Dec 2026 22:54:43 +0900</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 23:24:18 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇺🇸 🏭 반도체 기업 Aeonsemi 해킹 주장…M3rx “738GB·79만 파일 탈취”</title>
+<link>https://www.ransomware.live/id/YWVvbnNlbWkuY29tQG0zcng</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/YWVvbnNlbWkuY29tQG0zcng</guid>
+<pubDate>Sun, 27 Dec 2026 23:24:18 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[랜섬웨어 그룹 M3rx가 차량·로봇용 통신 반도체 기업 Aeonsemi에서 데이터 738GB(약 79만 개 파일) 탈취를 주장했다. 회사 확인은 아직 없다.]]></description>
+</item>
 <item>
 <title>🇰🇷 💻 [후속] 티맥스티베로 GTIMS 침해…티맥스소프트와 시점·방식·항목 일치</title>
 <link>https://www.dailysecu.com/news/articleView.html?idxno=210531</link>
@@ -93,14 +101,6 @@
 <pubDate>Sun, 27 Dec 2026 18:24:17 +0900</pubDate>
 <category>데일리시큐</category>
 <description><![CDATA[12월 23일 외부 비정상 접근을 발견했으며, 성명은 미포함됐다고 밝혔으나 접속 차단·패치 후 KISA에 신고했다.]]></description>
-</item>
-<item>
-<title>🌐 🤖 탈취 의심 계정 18만건 AI 로그인 시도…도메인 344곳 ‘성공’</title>
-<link>https://www.dailysecu.com/news/articleView.html?idxno=210523</link>
-<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210523</guid>
-<pubDate>Sun, 27 Dec 2026 17:39:23 +0900</pubDate>
-<category>데일리시큐</category>
-<description><![CDATA[허드슨록이 노출된 ARTEX 서버에서 기록을 발견했으며, 실제 메일 열람이나 피해 계정 수는 확인되지 않았다.]]></description>
 </item>
 </channel>
 </rss>
