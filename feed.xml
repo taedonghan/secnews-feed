@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Sun, 27 Dec 2026 23:24:18 +0900</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 00:39:16 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇸🇬 🏦 싱가포르 Maybank 해킹…1,160명 영향·무단 이체 22.7만 달러</title>
+<link>https://www.channelnewsasia.com/singapore/maybank-cyber-breach-227000-unauthorised-fund-transfers-6738401</link>
+<guid isPermaLink="false">https://www.channelnewsasia.com/singapore/maybank-cyber-breach-227000-unauthorised-fund-transfers-6738401</guid>
+<pubDate>Mon, 28 Dec 2026 00:39:16 +0900</pubDate>
+<category>CNA</category>
+<description><![CDATA[싱가포르 Maybank 웹뱅킹 침해로 고객 약 1,160명이 영향을 받았고 138명에게서 22만7,000 싱가포르달러가 무단 이체됐다. 웹뱅킹 일시 중단 및 전액 배상 예정.]]></description>
+</item>
 <item>
 <title>🇺🇸 🏭 반도체 기업 Aeonsemi 해킹 주장…M3rx “738GB·79만 파일 탈취”</title>
 <link>https://www.ransomware.live/id/YWVvbnNlbWkuY29tQG0zcng</link>
@@ -93,14 +101,6 @@
 <pubDate>Sun, 27 Dec 2026 19:24:40 +0900</pubDate>
 <category>데일리시큐</category>
 <description><![CDATA[TMS 플릿튠 해킹으로 이유식 기업 푸드케어 클레 고객 배송지·공동현관 비번 추정 정보·출입방법이 유출됐으며(연락처·결제 제외), 규모는 미공개다.]]></description>
-</item>
-<item>
-<title>🇰🇷 🏥 의료기기 기업 스카이랩스 해킹…환자 리포트 343건 유출</title>
-<link>https://www.dailysecu.com/news/articleView.html?idxno=210525</link>
-<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210525</guid>
-<pubDate>Sun, 27 Dec 2026 18:24:17 +0900</pubDate>
-<category>데일리시큐</category>
-<description><![CDATA[12월 23일 외부 비정상 접근을 발견했으며, 성명은 미포함됐다고 밝혔으나 접속 차단·패치 후 KISA에 신고했다.]]></description>
 </item>
 </channel>
 </rss>
