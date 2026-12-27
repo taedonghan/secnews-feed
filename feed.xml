@@ -4,8 +4,24 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Sun, 27 Dec 2026 13:39:32 +0900</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 13:54:33 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇫🇷 🏭 프랑스 수도기업 수에즈 해킹…전국 웹사이트 27곳 마비</title>
+<link>https://www.jemin.com/news/articleView.html?idxno=855475</link>
+<guid isPermaLink="false">https://www.jemin.com/news/articleView.html?idxno=855475</guid>
+<pubDate>Sun, 27 Dec 2026 13:54:34 +0900</pubDate>
+<category>제민일보</category>
+<description><![CDATA[24일 공격으로 고객 포털·앱이 중단돼 요금 조회·결제가 차질을 빚고 있으며, 수돗물 공급은 정상이고 유출 여부는 미확인입니다.]]></description>
+</item>
+<item>
+<title>🇸🇬 🤖 싱가포르 당국 “연쇄 해킹에 AI 공격 도구 ARTEX 악용”</title>
+<link>https://www.channelnewsasia.com/singapore/data-breaches-singapore-involved-ai-enabled-tools-including-aofs-spf-csa-6738081</link>
+<guid isPermaLink="false">https://www.channelnewsasia.com/singapore/data-breaches-singapore-involved-ai-enabled-tools-including-aofs-spf-csa-6738081</guid>
+<pubDate>Sun, 27 Dec 2026 13:54:33 +0900</pubDate>
+<category>CNA</category>
+<description><![CDATA[SPF·CSA가 해외 공격자의 에이전틱 공격 프레임워크(ARTEX 등) 악용을 확인하고 일부 용의자 신원을 특정해 해외 공조 수사를 요청했습니다.]]></description>
+</item>
 <item>
 <title>🇰🇷 💳 토스·제휴사 임직원 4,507명 정보 유출…美 보안업체 나이트폴 해킹 여파</title>
 <link>https://www.hankyung.com/article/202612273869i</link>
@@ -85,22 +101,6 @@
 <pubDate>Sun, 27 Dec 2026 10:24:32 +0900</pubDate>
 <category>Ransomware.live</category>
 <description><![CDATA[신흥 그룹 Team13이 ORIX Asia Capital의 무암호 Veeam 백업과 SharePoint 파일 탈취를 주장했습니다. 아직 공식 확인되지 않은 주장입니다.]]></description>
-</item>
-<item>
-<title>🇨🇳 🏢 中 스킨케어 그룹 HBN, 고객 DB 1,050만 건 유출 주장</title>
-<link>https://www.ransomware.live/id/SEJOQFRlYW0xMw</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/SEJOQFRlYW0xMw</guid>
-<pubDate>Sun, 27 Dec 2026 10:24:31 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[신흥 그룹 Team13이 홍콩 상장 추진 기업 HBN의 R&D·재무·고객 마스터 DB 1,050만 건 탈취를 주장했습니다. 아직 공식 확인되지 않은 주장입니다.]]></description>
-</item>
-<item>
-<title>🌐 💻 오픈소스 ‘Open Mercato’ 메인테이너 계정 침해…CI 시크릿 32개 노출</title>
-<link>https://www.stepsecurity.io/blog/open-mercato-ci-incident-maintainer-account-ci-secrets-npm</link>
-<guid isPermaLink="false">https://www.stepsecurity.io/blog/open-mercato-ci-incident-maintainer-account-ci-secrets-npm</guid>
-<pubDate>Sun, 27 Dec 2026 10:24:30 +0900</pubDate>
-<category>StepSecurity</category>
-<description><![CDATA[6개 GitHub 저장소에 단명 PR이 올라와 npm 토큰과 코드서명 키 등 32개 시크릿이 공개 로그에 노출됐습니다. 관련 패키지 자동 업데이트 중단이 권고됐습니다.]]></description>
 </item>
 </channel>
 </rss>
