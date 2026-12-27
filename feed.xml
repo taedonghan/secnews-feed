@@ -4,8 +4,40 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Sun, 27 Dec 2026 09:39:21 +0900</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 10:24:30 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇦🇹 🏢 스마트홈 기업 Loxone, 고객·인사 정보 201.6GB 유출 주장</title>
+<link>https://www.ransomware.live/id/TG94b25lQFNhbXVyYWk</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/TG94b25lQFNhbXVyYWk</guid>
+<pubDate>Sun, 27 Dec 2026 10:24:33 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[신흥 그룹 Samurai가 Loxone의 CRM·인사·급여·SSO 로그인 등 201.6GB 탈취를 주장했습니다. 약 70일 전 공격 추정이며 미확인 주장입니다.]]></description>
+</item>
+<item>
+<title>🇭🇰 💳 日 오릭스그룹 홍콩 투자사, 백업·SharePoint 유출 주장</title>
+<link>https://www.ransomware.live/id/T1JJWCBBc2lhIENhcGl0YWwgTGltaXRlZEBUZWFtMTM</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/T1JJWCBBc2lhIENhcGl0YWwgTGltaXRlZEBUZWFtMTM</guid>
+<pubDate>Sun, 27 Dec 2026 10:24:32 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[신흥 그룹 Team13이 ORIX Asia Capital의 무암호 Veeam 백업과 SharePoint 파일 탈취를 주장했습니다. 아직 공식 확인되지 않은 주장입니다.]]></description>
+</item>
+<item>
+<title>🇨🇳 🏢 中 스킨케어 그룹 HBN, 고객 DB 1,050만 건 유출 주장</title>
+<link>https://www.ransomware.live/id/SEJOQFRlYW0xMw</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/SEJOQFRlYW0xMw</guid>
+<pubDate>Sun, 27 Dec 2026 10:24:31 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[신흥 그룹 Team13이 홍콩 상장 추진 기업 HBN의 R&D·재무·고객 마스터 DB 1,050만 건 탈취를 주장했습니다. 아직 공식 확인되지 않은 주장입니다.]]></description>
+</item>
+<item>
+<title>🌐 💻 오픈소스 ‘Open Mercato’ 메인테이너 계정 침해…CI 시크릿 32개 노출</title>
+<link>https://www.stepsecurity.io/blog/open-mercato-ci-incident-maintainer-account-ci-secrets-npm</link>
+<guid isPermaLink="false">https://www.stepsecurity.io/blog/open-mercato-ci-incident-maintainer-account-ci-secrets-npm</guid>
+<pubDate>Sun, 27 Dec 2026 10:24:30 +0900</pubDate>
+<category>StepSecurity</category>
+<description><![CDATA[6개 GitHub 저장소에 단명 PR이 올라와 npm 토큰과 코드서명 키 등 32개 시크릿이 공개 로그에 노출됐습니다. 관련 패키지 자동 업데이트 중단이 권고됐습니다.]]></description>
+</item>
 <item>
 <title>🇺🇸 💳 ‘노매드 브리지’ 289만 달러 탈취범, 미국 법원서 유죄 인정</title>
 <link>https://www.boannews.com/news/articleView.html?idxno=148216</link>
@@ -69,38 +101,6 @@
 <pubDate>Sun, 27 Dec 2026 05:39:35 +0900</pubDate>
 <category>Ransomware.live (Redwire)</category>
 <description><![CDATA[신흥 그룹 Redwire가 미성년자 포함 환자 9.3만 명 등 380만 건의 진료·결제 기록 확보를 주장했습니다(미확인).]]></description>
-</item>
-<item>
-<title>🇺🇸 🏥 美 노스다코타 블루크로스, 300만 건 유출 주장</title>
-<link>https://www.ransomware.live/id/Qmx1ZSBDcm9zcyBCbHVlIFNoaWVsZCBvZiBOb3J0aCBEYWtvdGFAUmVkd2lyZQ</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/Qmx1ZSBDcm9zcyBCbHVlIFNoaWVsZCBvZiBOb3J0aCBEYWtvdGFAUmVkd2lyZQ</guid>
-<pubDate>Sun, 27 Dec 2026 05:39:34 +0900</pubDate>
-<category>Ransomware.live (Redwire)</category>
-<description><![CDATA[신흥 그룹 Redwire가 연락처·가입자 등 300만 건 이상(일부 SSN 포함)을 확보했다고 주장했습니다(미확인).]]></description>
-</item>
-<item>
-<title>🇰🇷 🎓 [후속] OBSOFT, 연세대 실명 공개…420.86GB 유출 주장</title>
-<link>https://www.ransomware.live/id/WW9uc2VpIFVuaXZlcnNpdHlAT0JTT0ZU</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/WW9uc2VpIFVuaXZlcnNpdHlAT0JTT0ZU</guid>
-<pubDate>Sun, 27 Dec 2026 05:39:33 +0900</pubDate>
-<category>Ransomware.live (OBSOFT)</category>
-<description><![CDATA[랜섬웨어 그룹 OBSOFT가 24일 익명 등재했던 연세대학교 실명을 공개하고 420.86GB 유출을 주장했습니다(미확인 주장).]]></description>
-</item>
-<item>
-<title>🇦🇺 🏥 호주 보건 훈련기관 블루스톤 메디컬, 100GB 유출 주장</title>
-<link>https://www.ransomware.live/id/Qmx1ZSBTdG9uZUB0aGVnZW50bGVtZW4</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/Qmx1ZSBTdG9uZUB0aGVnZW50bGVtZW4</guid>
-<pubDate>Sun, 27 Dec 2026 02:24:37 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[Thegentlemen이 호주 퀸즐랜드 보건·의료 직업훈련기관 블루스톤 메디컬의 민감 파일 8만5,629개(100GB) 유출을 주장(미확인).]]></description>
-</item>
-<item>
-<title>🇺🇸 🎓 美 오하이오 학군 랜섬웨어…SSN·민감파일 80GB 유출 주장</title>
-<link>https://www.ransomware.live/id/TGlja2luZyBIZWlnaHRzIExvY2FsIFNjaG9vbCBEaXN0cmljdEB0aGVnZW50bGVtZW4</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/TGlja2luZyBIZWlnaHRzIExvY2FsIFNjaG9vbCBEaXN0cmljdEB0aGVnZW50bGVtZW4</guid>
-<pubDate>Sun, 27 Dec 2026 02:24:36 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[Thegentlemen이 오하이오 리킹 하이츠 학군(학생 5,465명)의 SSN 카드·생년월일 등 12만2,852개(80GB) 유출을 주장(미확인).]]></description>
 </item>
 </channel>
 </rss>
