@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Sun, 27 Dec 2026 19:24:40 +0900</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 19:39:20 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🔐 [후속] 지키다(ZIKIDA), 클라우드 비인가 접근으로 이름·이메일·전화번호 유출</title>
+<link>https://www.dailysecu.com/news/articleView.html?idxno=210527</link>
+<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210527</guid>
+<pubDate>Sun, 27 Dec 2026 19:39:20 +0900</pubDate>
+<category>데일리시큐</category>
+<description><![CDATA[12월 23일 새벽 클라우드 시스템 비인가 접근으로 이름·이메일·휴대전화번호 3개 항목이 유출됐다고 공지했으며, 규모와 클라우드 사업자는 미공개다.]]></description>
+</item>
 <item>
 <title>🇰🇷 🛒 플릿튠 해킹 불똥…푸드케어 고객 배송지·공동현관 출입정보 유출</title>
 <link>https://www.dailysecu.com/news/articleView.html?idxno=210526</link>
@@ -93,14 +101,6 @@
 <pubDate>Sun, 27 Dec 2026 13:39:32 +0900</pubDate>
 <category>한국경제</category>
 <description><![CDATA[24일 나이트폴 해킹으로 접근 키가 탈취됐으며, 토스 앱·금융 시스템 침해 정황은 없고 키 폐기 및 개보위·KISA 신고를 마쳤습니다.]]></description>
-</item>
-<item>
-<title>🇰🇷 ☁️ [후속] 네이버클라우드 해킹, 공공 200여 곳 영향…해커 형사고소</title>
-<link>https://www.yna.co.kr/view/AKR20261227029200017</link>
-<guid isPermaLink="false">https://www.yna.co.kr/view/AKR20261227029200017</guid>
-<pubDate>Sun, 27 Dec 2026 13:24:16 +0900</pubDate>
-<category>연합뉴스</category>
-<description><![CDATA[공공기관용 NKS 이용 고객사 200여 곳 관리 계정에 한정(이용자 피해 없음)됐으며, 성명불상 공격자를 상대로 형사고소를 추진합니다.]]></description>
 </item>
 </channel>
 </rss>
