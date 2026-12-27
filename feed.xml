@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Sun, 27 Dec 2026 22:09:26 +0900</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 22:54:43 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 💻 [후속] 티맥스티베로 GTIMS 침해…티맥스소프트와 시점·방식·항목 일치</title>
+<link>https://www.dailysecu.com/news/articleView.html?idxno=210531</link>
+<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210531</guid>
+<pubDate>Sun, 27 Dec 2026 22:54:43 +0900</pubDate>
+<category>데일리시큐</category>
+<description><![CDATA[티맥스티베로 GTIMS 비인가 DB 조회가 12월 21일 23:03경 발생해 티맥스소프트와 시점·방식·5개 항목이 일치한다. 동일 사건 여부는 공식 확인 전.]]></description>
+</item>
 <item>
 <title>🇰🇷 🛒 스펙트라 해킹 여파 교원웰스까지…카카오 상담 고객 성명 유출 가능성</title>
 <link>https://www.dailysecu.com/news/articleView.html?idxno=210529</link>
@@ -93,14 +101,6 @@
 <pubDate>Sun, 27 Dec 2026 17:39:23 +0900</pubDate>
 <category>데일리시큐</category>
 <description><![CDATA[허드슨록이 노출된 ARTEX 서버에서 기록을 발견했으며, 실제 메일 열람이나 피해 계정 수는 확인되지 않았다.]]></description>
-</item>
-<item>
-<title>🇨🇳 💳 중국 결제사 50곳 이상 AI 해킹…정산 계좌 침해</title>
-<link>https://www.channelnewsasia.com/east-asia/ai-hack-50-chinese-payment-firms-6738096</link>
-<guid isPermaLink="false">https://www.channelnewsasia.com/east-asia/ai-hack-50-chinese-payment-firms-6738096</guid>
-<pubDate>Sun, 27 Dec 2026 17:24:13 +0900</pubDate>
-<category>CNA</category>
-<description><![CDATA[내부 관리 시스템 취약점을 악용해 코드를 변조하고 은행 이체 지시를 보냈으며, 한 곳은 수백만 위안 피해를 입었다.]]></description>
 </item>
 </channel>
 </rss>
