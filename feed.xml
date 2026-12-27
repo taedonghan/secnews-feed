@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Mon, 28 Dec 2026 07:24:19 +0900</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 07:39:19 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🌐 💳 北 해커, 1년간 美 AI 활용해 1,400여명 해킹·4억 달러 탈취</title>
+<link>https://www.dailian.co.kr/news/view/1732395/</link>
+<guid isPermaLink="false">https://www.dailian.co.kr/news/view/1732395/</guid>
+<pubDate>Mon, 28 Dec 2026 07:39:19 +0900</pubDate>
+<category>데일리안</category>
+<description><![CDATA[WSJ 분석 결과 북한 해커들이 챗GPT·제미나이·클로드·그록을 악용해 1,400여 명의 정보와 4억 달러 이상 가상화폐를 탈취했습니다. FBI가 ‘페이스스틸러’로 명명한 수법에 바이낸스 임원 2명 포함 최소 5명도 피해를 봤습니다.]]></description>
+</item>
 <item>
 <title>🇫🇷 💻 프랑스 미스트랄AI, 사이버 공격 받아 샌드박스 환경 일부 피해</title>
 <link>https://www.edaily.co.kr/News/Read?newsId=01830246645683112&amp;mediaCodeNo=257</link>
@@ -93,14 +101,6 @@
 <pubDate>Mon, 28 Dec 2026 03:09:22 +0900</pubDate>
 <category>연합뉴스</category>
 <description><![CDATA[영국 보다폰이 22일 사이버 공격으로 고객 2만5천명의 일부 정보가 영향받았다고 밝혔습니다. 영향 시스템을 오프라인 전환했고 통신 서비스는 정상입니다.]]></description>
-</item>
-<item>
-<title>🇸🇬 🏦 싱가포르 Maybank 해킹…1,160명 영향·무단 이체 22.7만 달러</title>
-<link>https://www.channelnewsasia.com/singapore/maybank-cyber-breach-227000-unauthorised-fund-transfers-6738401</link>
-<guid isPermaLink="false">https://www.channelnewsasia.com/singapore/maybank-cyber-breach-227000-unauthorised-fund-transfers-6738401</guid>
-<pubDate>Mon, 28 Dec 2026 00:39:16 +0900</pubDate>
-<category>CNA</category>
-<description><![CDATA[싱가포르 Maybank 웹뱅킹 침해로 고객 약 1,160명이 영향을 받았고 138명에게서 22만7,000 싱가포르달러가 무단 이체됐다. 웹뱅킹 일시 중단 및 전액 배상 예정.]]></description>
 </item>
 </channel>
 </rss>
