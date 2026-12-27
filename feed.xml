@@ -4,8 +4,24 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Sun, 27 Dec 2026 21:09:35 +0900</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 22:09:26 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🛒 스펙트라 해킹 여파 교원웰스까지…카카오 상담 고객 성명 유출 가능성</title>
+<link>https://www.dailysecu.com/news/articleView.html?idxno=210529</link>
+<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210529</guid>
+<pubDate>Sun, 27 Dec 2026 22:09:27 +0900</pubDate>
+<category>데일리시큐</category>
+<description><![CDATA[상담 위탁사 스펙트라 침해 여파로 공식 카카오 채팅상담 고객의 암호화된 성명 유출 가능성. 반출·규모 미확인, 교원웰스·카카오 직접 침해 미확인.]]></description>
+</item>
+<item>
+<title>🇰🇷 💻 티맥스소프트, 관계사 DB 비인가 조회…사번·비밀번호 등 유출 가능성</title>
+<link>https://www.dailysecu.com/news/articleView.html?idxno=210530</link>
+<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210530</guid>
+<pubDate>Sun, 27 Dec 2026 22:09:26 +0900</pubDate>
+<category>데일리시큐</category>
+<description><![CDATA[관계사 웹 검색 기능 비인가 DB 조회로 이름·사번·이메일·휴대전화·해시 비밀번호 유출 가능성. 사이트 중단 및 KISA 신고, 고객사 침해 미확인.]]></description>
+</item>
 <item>
 <title>🇰🇷 🛒 투썸플레이스, 전·현직 임직원 개인정보 유출…LG CNS 위탁 시스템 침해</title>
 <link>https://www.edaily.co.kr/News/Read?mediaCodeNo=257&amp;newsId=01902406645682784</link>
@@ -85,22 +101,6 @@
 <pubDate>Sun, 27 Dec 2026 17:24:13 +0900</pubDate>
 <category>CNA</category>
 <description><![CDATA[내부 관리 시스템 취약점을 악용해 코드를 변조하고 은행 이체 지시를 보냈으며, 한 곳은 수백만 위안 피해를 입었다.]]></description>
-</item>
-<item>
-<title>🇰🇷 🏢 [후속] ㈜웅진, 전·현직 임직원 개인정보 유출 확인</title>
-<link>https://www.dailysecu.com/news/articleView.html?idxno=210521</link>
-<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210521</guid>
-<pubDate>Sun, 27 Dec 2026 16:24:18 +0900</pubDate>
-<category>데일리시큐</category>
-<description><![CDATA[10일 불법 접근으로 성명·사번·회사 이메일 유출이 확인돼 서버 격리·신고했다. SAP B1 고객지원 서버 악성코드와 연관성은 조사 중이다.]]></description>
-</item>
-<item>
-<title>🇰🇷 🏛️ [후속] 중수청, 공소청·법무부·거래소 등 5개 기관 해킹 수사 착수</title>
-<link>https://www.yna.co.kr/view/AKR20261227043300004</link>
-<guid isPermaLink="false">https://www.yna.co.kr/view/AKR20261227043300004</guid>
-<pubDate>Sun, 27 Dec 2026 16:09:12 +0900</pubDate>
-<category>연합뉴스</category>
-<description><![CDATA[공소청·법무부·한국거래소·산업은행·예탁결제원 해킹에 서울중수청이 내사·수사에 착수했다. G7 24/7망으로 해외 IP 보존을 요청했다.]]></description>
 </item>
 </channel>
 </rss>
