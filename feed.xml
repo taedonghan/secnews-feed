@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Sun, 27 Dec 2026 17:39:23 +0900</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 18:24:17 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🏥 의료기기 기업 스카이랩스 해킹…환자 리포트 343건 유출</title>
+<link>https://www.dailysecu.com/news/articleView.html?idxno=210525</link>
+<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210525</guid>
+<pubDate>Sun, 27 Dec 2026 18:24:17 +0900</pubDate>
+<category>데일리시큐</category>
+<description><![CDATA[12월 23일 외부 비정상 접근을 발견했으며, 성명은 미포함됐다고 밝혔으나 접속 차단·패치 후 KISA에 신고했다.]]></description>
+</item>
 <item>
 <title>🌐 🤖 탈취 의심 계정 18만건 AI 로그인 시도…도메인 344곳 ‘성공’</title>
 <link>https://www.dailysecu.com/news/articleView.html?idxno=210523</link>
@@ -93,14 +101,6 @@
 <pubDate>Sun, 27 Dec 2026 11:39:22 +0900</pubDate>
 <category>연합뉴스</category>
 <description><![CDATA[24일 대표 홈페이지·연세포털 불법 접근으로 주민번호·계좌번호·연락처·학적정보 등이 유출돼 개별 통지 중이며, 경찰 수사를 의뢰했습니다.]]></description>
-</item>
-<item>
-<title>🇺🇸 🏢 美 로펌 덴턴스 시로테, 95GB 탈취·일부 공개 주장</title>
-<link>https://www.ransomware.live/id/RGVudG9ucyBTaXJvdGVAUlgwMFJY</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/RGVudG9ucyBTaXJvdGVAUlgwMFJY</guid>
-<pubDate>Sun, 27 Dec 2026 10:54:27 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[신흥 그룹 RX00RX가 미국 앨라배마 로펌 Dentons Sirote에서 95GB를 탈취해 13.26GB(3,881개 파일)를 1차 공개했다고 주장했습니다. 미확인 주장입니다.]]></description>
 </item>
 </channel>
 </rss>
