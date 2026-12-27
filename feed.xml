@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Sun, 27 Dec 2026 16:09:12 +0900</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 16:24:18 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🏢 [후속] ㈜웅진, 전·현직 임직원 개인정보 유출 확인</title>
+<link>https://www.dailysecu.com/news/articleView.html?idxno=210521</link>
+<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210521</guid>
+<pubDate>Sun, 27 Dec 2026 16:24:18 +0900</pubDate>
+<category>데일리시큐</category>
+<description><![CDATA[10일 불법 접근으로 성명·사번·회사 이메일 유출이 확인돼 서버 격리·신고했다. SAP B1 고객지원 서버 악성코드와 연관성은 조사 중이다.]]></description>
+</item>
 <item>
 <title>🇰🇷 🏛️ [후속] 중수청, 공소청·법무부·거래소 등 5개 기관 해킹 수사 착수</title>
 <link>https://www.yna.co.kr/view/AKR20261227043300004</link>
@@ -93,14 +101,6 @@
 <pubDate>Sun, 27 Dec 2026 10:54:25 +0900</pubDate>
 <category>Ransomware.live</category>
 <description><![CDATA[신흥 그룹 EXFS가 국내 로펌 법무법인(유한) 현(hyunlaw.co.kr)에서 247GB를 탈취했다고 주장했습니다. 공식 확인 전 미확인 주장입니다.]]></description>
-</item>
-<item>
-<title>🇰🇷 🏥 [후속] 굿닥, 다크웹 재등재…EXFS “3.3GB 탈취” 주장</title>
-<link>https://www.dailysecu.com/news/articleView.html?idxno=210516</link>
-<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210516</guid>
-<pubDate>Sun, 27 Dec 2026 10:54:24 +0900</pubDate>
-<category>데일리시큐</category>
-<description><![CDATA[11월 해킹당한 의료 플랫폼 굿닥이 27일 다크웹에 다시 올랐습니다. 기존 게시자(exfs)와 유사한 EXFS Team의 주장으로, 동일 데이터 재유포 여부는 미확인입니다.]]></description>
 </item>
 </channel>
 </rss>
