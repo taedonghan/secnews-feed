@@ -4,8 +4,24 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Sun, 27 Dec 2026 20:24:19 +0900</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 20:39:17 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🌐 🏥 바이오기업 aliribio.com 해킹 주장…Everstake “2.05TB 탈취”</title>
+<link>https://www.ransomware.live/id/YWxpcmliaW8uY29tQGV2ZXJzdGFrZQ</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/YWxpcmliaW8uY29tQGV2ZXJzdGFrZQ</guid>
+<pubDate>Sun, 27 Dec 2026 20:39:18 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[랜섬웨어 그룹 Everstake가 바이오테크 기업 aliribio.com의 데이터 2.05TB 탈취를 주장하며 유출 사이트에 등재했다(회사 확인 미상).]]></description>
+</item>
+<item>
+<title>🇰🇷 🛒 [단독] 네이버·야놀자·여기어때 연계 숙박관리업체 스테이매니지먼트 해킹</title>
+<link>https://www.dailysecu.com/news/articleView.html?idxno=210528</link>
+<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210528</guid>
+<pubDate>Sun, 27 Dec 2026 20:39:17 +0900</pubDate>
+<category>데일리시큐</category>
+<description><![CDATA[지난 13일 내부 시스템 무단 접근으로 AI 무단 사용 시도 및 예약 DB 접근이 확인됐다. 이름·전화번호·숙소명·숙박일·결제금액 등 유출 가능성이 있어 KISA 신고·차단 조치를 마쳤다.]]></description>
+</item>
 <item>
 <title>🇮🇳 💳 인도 증권사 Ventura Securities 해킹 주장…Ammit “19.5GB 탈취·백업 삭제”</title>
 <link>https://www.ransomware.live/id/VmVudHVyYSBTZWN1cml0aWVzIExpbWl0ZWRAQW1taXQ</link>
@@ -85,22 +101,6 @@
 <pubDate>Sun, 27 Dec 2026 15:39:57 +0900</pubDate>
 <category>한겨레</category>
 <description><![CDATA[협력사 저장소에서 탈취된 인증서로 임직원 전화번호 등 1,625건이 53시간 유출됐다. 인증서 교체·외부 차단 후 개인정보위가 조사 중이다.]]></description>
-</item>
-<item>
-<title>🇬🇧 💳 피델리티인터내셔널 이메일 플랫폼 해킹…고객 정보 유출</title>
-<link>https://www.boannews.com/news/articleView.html?idxno=148218</link>
-<guid isPermaLink="false">https://www.boannews.com/news/articleView.html?idxno=148218</guid>
-<pubDate>Sun, 27 Dec 2026 15:09:18 +0900</pubDate>
-<category>보안뉴스</category>
-<description><![CDATA[영국 개인투자 고객의 이름·이메일·생년월일·우편번호가 유출됐다. 투자 시스템과 분리돼 자산 영향은 없으며 사칭 연락 주의를 당부했다.]]></description>
-</item>
-<item>
-<title>🇫🇷 🏭 프랑스 수도기업 수에즈 해킹…전국 웹사이트 27곳 마비</title>
-<link>https://www.jemin.com/news/articleView.html?idxno=855475</link>
-<guid isPermaLink="false">https://www.jemin.com/news/articleView.html?idxno=855475</guid>
-<pubDate>Sun, 27 Dec 2026 13:54:34 +0900</pubDate>
-<category>제민일보</category>
-<description><![CDATA[24일 공격으로 고객 포털·앱이 중단돼 요금 조회·결제가 차질을 빚고 있으며, 수돗물 공급은 정상이고 유출 여부는 미확인입니다.]]></description>
 </item>
 </channel>
 </rss>
