@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Mon, 28 Dec 2026 03:09:22 +0900</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 05:54:20 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇯🇵 🏢 日 ANA 계열사 해킹…여권번호·여행 일정 등 2만4800명 정보 유출</title>
+<link>https://www.munhwa.com/article/11641511?ref=naver</link>
+<guid isPermaLink="false">https://www.munhwa.com/article/11641511?ref=naver</guid>
+<pubDate>Mon, 28 Dec 2026 05:54:20 +0900</pubDate>
+<category>문화일보</category>
+<description><![CDATA[전일본공수(ANA) 자회사 ANA X 해외여행 예약 시스템이 해킹돼 고객 2만4800명의 여권번호·항공권·일정 등이 유출됐습니다. 예약·결제 서비스가 중단됐고 신용카드 정보는 미포함입니다.]]></description>
+</item>
 <item>
 <title>🇬🇧 📡 영국 최대 이통사 보다폰 사이버공격…고객 2만5천명 정보 영향</title>
 <link>https://www.yna.co.kr/view/AKR20261228001600085</link>
@@ -93,14 +101,6 @@
 <pubDate>Sun, 27 Dec 2026 19:54:35 +0900</pubDate>
 <category>Ransomware.live</category>
 <description><![CDATA[랜섬웨어 그룹 Whitearmor가 HR 문서관리시스템 파일 약 26만 건(150GB) 탈취를 주장하며 500만 달러(BTC)를 요구했다(마감 2027-01-09, 회사 확인 미상).]]></description>
-</item>
-<item>
-<title>🇰🇷 🔐 [후속] 지키다(ZIKIDA), 클라우드 비인가 접근으로 이름·이메일·전화번호 유출</title>
-<link>https://www.dailysecu.com/news/articleView.html?idxno=210527</link>
-<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210527</guid>
-<pubDate>Sun, 27 Dec 2026 19:39:20 +0900</pubDate>
-<category>데일리시큐</category>
-<description><![CDATA[12월 23일 새벽 클라우드 시스템 비인가 접근으로 이름·이메일·휴대전화번호 3개 항목이 유출됐다고 공지했으며, 규모와 클라우드 사업자는 미공개다.]]></description>
 </item>
 </channel>
 </rss>
