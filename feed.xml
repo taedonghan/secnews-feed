@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Sun, 27 Dec 2026 19:54:35 +0900</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 20:24:19 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇮🇳 💳 인도 증권사 Ventura Securities 해킹 주장…Ammit “19.5GB 탈취·백업 삭제”</title>
+<link>https://www.ransomware.live/id/VmVudHVyYSBTZWN1cml0aWVzIExpbWl0ZWRAQW1taXQ</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/VmVudHVyYSBTZWN1cml0aWVzIExpbWl0ZWRAQW1taXQ</guid>
+<pubDate>Sun, 27 Dec 2026 20:24:19 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[신생 랜섬웨어 그룹 Ammit이 인도 증권사 Ventura Securities의 고객 KYC·신분증·거래내역·소스코드 19.5GB 탈취와 백업 삭제를 주장했다(마감 2027-01-02, 회사 확인 미상).]]></description>
+</item>
 <item>
 <title>🇺🇸 🏭 글로벌 화학기업 LyondellBasell 해킹 주장…Whitearmor “150GB 탈취·500만 달러 요구”</title>
 <link>https://www.ransomware.live/id/THlvbmRlbGxCYXNlbGxAV2hpdGVhcm1vcg</link>
@@ -93,14 +101,6 @@
 <pubDate>Sun, 27 Dec 2026 13:54:34 +0900</pubDate>
 <category>제민일보</category>
 <description><![CDATA[24일 공격으로 고객 포털·앱이 중단돼 요금 조회·결제가 차질을 빚고 있으며, 수돗물 공급은 정상이고 유출 여부는 미확인입니다.]]></description>
-</item>
-<item>
-<title>🇸🇬 🤖 싱가포르 당국 “연쇄 해킹에 AI 공격 도구 ARTEX 악용”</title>
-<link>https://www.channelnewsasia.com/singapore/data-breaches-singapore-involved-ai-enabled-tools-including-aofs-spf-csa-6738081</link>
-<guid isPermaLink="false">https://www.channelnewsasia.com/singapore/data-breaches-singapore-involved-ai-enabled-tools-including-aofs-spf-csa-6738081</guid>
-<pubDate>Sun, 27 Dec 2026 13:54:33 +0900</pubDate>
-<category>CNA</category>
-<description><![CDATA[SPF·CSA가 해외 공격자의 에이전틱 공격 프레임워크(ARTEX 등) 악용을 확인하고 일부 용의자 신원을 특정해 해외 공조 수사를 요청했습니다.]]></description>
 </item>
 </channel>
 </rss>
