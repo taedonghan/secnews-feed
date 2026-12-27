@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Sun, 27 Dec 2026 19:39:20 +0900</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 19:54:35 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇺🇸 🏭 글로벌 화학기업 LyondellBasell 해킹 주장…Whitearmor “150GB 탈취·500만 달러 요구”</title>
+<link>https://www.ransomware.live/id/THlvbmRlbGxCYXNlbGxAV2hpdGVhcm1vcg</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/THlvbmRlbGxCYXNlbGxAV2hpdGVhcm1vcg</guid>
+<pubDate>Sun, 27 Dec 2026 19:54:35 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[랜섬웨어 그룹 Whitearmor가 HR 문서관리시스템 파일 약 26만 건(150GB) 탈취를 주장하며 500만 달러(BTC)를 요구했다(마감 2027-01-09, 회사 확인 미상).]]></description>
+</item>
 <item>
 <title>🇰🇷 🔐 [후속] 지키다(ZIKIDA), 클라우드 비인가 접근으로 이름·이메일·전화번호 유출</title>
 <link>https://www.dailysecu.com/news/articleView.html?idxno=210527</link>
@@ -93,14 +101,6 @@
 <pubDate>Sun, 27 Dec 2026 13:54:33 +0900</pubDate>
 <category>CNA</category>
 <description><![CDATA[SPF·CSA가 해외 공격자의 에이전틱 공격 프레임워크(ARTEX 등) 악용을 확인하고 일부 용의자 신원을 특정해 해외 공조 수사를 요청했습니다.]]></description>
-</item>
-<item>
-<title>🇰🇷 💳 토스·제휴사 임직원 4,507명 정보 유출…美 보안업체 나이트폴 해킹 여파</title>
-<link>https://www.hankyung.com/article/202612273869i</link>
-<guid isPermaLink="false">https://www.hankyung.com/article/202612273869i</guid>
-<pubDate>Sun, 27 Dec 2026 13:39:32 +0900</pubDate>
-<category>한국경제</category>
-<description><![CDATA[24일 나이트폴 해킹으로 접근 키가 탈취됐으며, 토스 앱·금융 시스템 침해 정황은 없고 키 폐기 및 개보위·KISA 신고를 마쳤습니다.]]></description>
 </item>
 </channel>
 </rss>
