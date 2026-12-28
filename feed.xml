@@ -4,8 +4,40 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Mon, 28 Dec 2026 16:54:27 +0900</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 17:09:43 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🏛️ 중수청, 공소청·법무부·한국거래소 등 5개 국가핵심기반 해킹 수사 착수</title>
+<link>https://www.lawissue.co.kr/view.php?ud=202612281410077026b50722e900_12</link>
+<guid isPermaLink="false">https://www.lawissue.co.kr/view.php?ud=202612281410077026b50722e900_12</guid>
+<pubDate>Mon, 28 Dec 2026 17:09:46 +0900</pubDate>
+<category>로이슈</category>
+<description><![CDATA[서울중수청 첨단수사국이 공소청·법무부·거래소·산은·예탁원 등 연쇄 해킹 내사·수사에 착수했습니다. G7 24/7 네트워크로 해외 IP 접속 기록 보존을 요청했습니다.]]></description>
+</item>
+<item>
+<title>🌐 🤖 MS “AI 추론 비용 30달러로 금융기관 25곳 표적…9분 만에 1,925만 건 반출”</title>
+<link>https://www.dailysecu.com/news/articleView.html?idxno=210555</link>
+<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210555</guid>
+<pubDate>Mon, 28 Dec 2026 17:09:45 +0900</pubDate>
+<category>데일리시큐</category>
+<description><![CDATA[공격자 서버 분석 결과 사이버스트라이크AI로 5일간 금융사 25곳을 노렸고, 아르텍스 서버에선 DB 1,925만 건 반출 기록이 확인됐습니다. 법 집행기관에 전달됐습니다.]]></description>
+</item>
+<item>
+<title>🇺🇸 🎓 미국 애리조나대, 사이버 사고로 이메일·교내 와이파이·줌 접속 차단</title>
+<link>https://www.boannews.com/news/articleView.html?idxno=148260</link>
+<guid isPermaLink="false">https://www.boannews.com/news/articleView.html?idxno=148260</guid>
+<pubDate>Mon, 28 Dec 2026 17:09:44 +0900</pubDate>
+<category>보안뉴스</category>
+<description><![CDATA[24일 발생한 보안 사고에 대응해 넷ID 기반 M365·와이파이·줌·학습관리시스템 등을 예방 차원에서 막았습니다. 원인과 유출 여부는 미공개입니다.]]></description>
+</item>
+<item>
+<title>🇰🇷 🛒 동원F&amp;B, 콜센터 대행사 해킹으로 고객 전화번호 5,168개 유출</title>
+<link>https://zdnet.co.kr/view/?no=20261228165902</link>
+<guid isPermaLink="false">https://zdnet.co.kr/view/?no=20261228165902</guid>
+<pubDate>Mon, 28 Dec 2026 17:09:43 +0900</pubDate>
+<category>지디넷코리아</category>
+<description><![CDATA[25일 콜센터 대행사 매트릭스클라우드 서버 침입으로 전화번호·통화 날짜·식별번호가 유출됐습니다. 이름·주소·상담 내용은 제외됐고 KISA 신고 후 개별 안내 예정입니다.]]></description>
+</item>
 <item>
 <title>🇯🇵 🛒 일본 유통 대기업 이온 넷슈퍼 해킹…온라인몰 사흘째 마비</title>
 <link>https://www.edaily.co.kr/News/Read?newsId=03650646645683112</link>
@@ -69,38 +101,6 @@
 <pubDate>Mon, 28 Dec 2026 14:10:12 +0900</pubDate>
 <category>한국정경신문</category>
 <description><![CDATA[22일 행사 시스템 침입으로 가상자산·금융 인사 이름·연락처·소속/직함 유출. 사칭 송금·지갑연결 요구 주의 필요.]]></description>
-</item>
-<item>
-<title>🌐 💻 HaloPSA 무인증 익스플로잇(Halo2Shell) 공개…호스팅 전면 중단</title>
-<link>https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html</link>
-<guid isPermaLink="false">https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html</guid>
-<pubDate>Mon, 28 Dec 2026 14:10:11 +0900</pubDate>
-<category>The Hacker News</category>
-<description><![CDATA[PoC 공개로 전 세계 호스팅 서버를 예방적 오프라인 전환. 자체 구축 서버는 /api/tickets·kbarticle/vote 차단 권고.]]></description>
-</item>
-<item>
-<title>🌐 💻 Apache ActiveMQ Classic 무인증 RCE 취약점(CVE-2026-149118)</title>
-<link>https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html</link>
-<guid isPermaLink="false">https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html</guid>
-<pubDate>Mon, 28 Dec 2026 14:10:10 +0900</pubDate>
-<category>The Hacker News</category>
-<description><![CDATA[WS/WSS 커넥터 활성화·외부 노출 시 로그인 없이 코드 실행 가능. 5.19.13·6.4.1로 업데이트하거나 포트 차단 필요.]]></description>
-</item>
-<item>
-<title>🇳🇿 🏛️ 뉴질랜드 경찰 협력사 시스템(RIOD) 침해…일부 정보 유출 추정</title>
-<link>https://www.boannews.com/news/articleView.html?idxno=148265</link>
-<guid isPermaLink="false">https://www.boannews.com/news/articleView.html?idxno=148265</guid>
-<pubDate>Mon, 28 Dec 2026 14:10:09 +0900</pubDate>
-<category>보안뉴스</category>
-<description><![CDATA[24일 이상 징후 탐지 후 차단, 핵심 시스템 피해는 없으나 정보공유·인력배치용 시스템에서 일부 자료 유출 추정.]]></description>
-</item>
-<item>
-<title>🇰🇷 🎓 [후속] 옵소프트, 연세대 361만 건 탈취 주장…60명분 샘플 공개</title>
-<link>https://www.boannews.com/news/articleView.html?idxno=148267</link>
-<guid isPermaLink="false">https://www.boannews.com/news/articleView.html?idxno=148267</guid>
-<pubDate>Mon, 28 Dec 2026 13:24:23 +0900</pubDate>
-<category>보안뉴스</category>
-<description><![CDATA[다크웹에 교수 4명·학생 60명분(주민번호·학번 등) 샘플 게시하고 30일 18시까지 협상 요구. 실제 침해 연관성은 미확인.]]></description>
 </item>
 </channel>
 </rss>
