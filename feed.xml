@@ -4,8 +4,24 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Mon, 28 Dec 2026 08:10:10 +0900</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 10:24:28 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🌐 🎓 ‘네이처’ 출판사 스프링거 네이처, 사이버 사고로 논문 열람·투고 차질</title>
+<link>https://www.dailysecu.com/news/articleView.html?idxno=210542</link>
+<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210542</guid>
+<pubDate>Mon, 28 Dec 2026 10:24:29 +0900</pubDate>
+<category>데일리시큐</category>
+<description><![CDATA[24일 사고 징후 확인 후 시스템 선제 차단으로 네이처·스프링거링크 등 장애 발생. 연구 기록 피해 증거는 없으며 이번 주 단계적 복구.]]></description>
+</item>
+<item>
+<title>🇰🇷 🛒 CU 점주·근무자 4만8천명 개인정보 유출…이달 들어 두 번째</title>
+<link>https://www.yna.co.kr/view/AKR20261228055100030</link>
+<guid isPermaLink="false">https://www.yna.co.kr/view/AKR20261228055100030</guid>
+<pubDate>Mon, 28 Dec 2026 10:24:28 +0900</pubDate>
+<category>연합뉴스</category>
+<description><![CDATA[점포관리 앱 'CU스쿨' 외부 침입으로 점주·근무자 48,469명 이름·연락처·점포정보 유출(1,690건 미마스킹). 일부 급여액 포함.]]></description>
+</item>
 <item>
 <title>🇨🇦 📡 캐나다 통신사 로저스 해킹…3개 주 고객 정보 노출 가능성</title>
 <link>https://www.edaily.co.kr/News/Read?newsId=01889286645683112&amp;mediaCodeNo=257</link>
@@ -85,22 +101,6 @@
 <pubDate>Mon, 28 Dec 2026 06:24:44 +0900</pubDate>
 <category>데일리시큐</category>
 <description><![CDATA[한국수산회 수산식품 수출지원 플랫폼에서 11월 26일~12월 23일(28일간) 외부 침입 정황이 발견돼 이용자 이름·전화번호·이메일 유출 가능성이 안내됐습니다. 실제 반출 여부는 미확인입니다.]]></description>
-</item>
-<item>
-<title>🇰🇷 💻 LG CNS, 챗GPT 엔터프라이즈·팩토바 등 6개 서비스 기술지원 시스템 침해</title>
-<link>https://www.dailysecu.com/news/articleView.html?idxno=210533</link>
-<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210533</guid>
-<pubDate>Mon, 28 Dec 2026 06:09:17 +0900</pubDate>
-<category>데일리시큐</category>
-<description><![CDATA[LG CNS가 팩토바·데브온·챗GPT 엔터프라이즈 등 6개 서비스군 기술지원 시스템의 비인가 접근(12월 19일경)과 사번·이름 등 유출 가능성을 안내했습니다. 오픈AI 자체 침해나 대화내용 유출은 미확인입니다.]]></description>
-</item>
-<item>
-<title>🇯🇵 🏢 日 ANA 계열사 해킹…여권번호·여행 일정 등 2만4800명 정보 유출</title>
-<link>https://www.munhwa.com/article/11641511?ref=naver</link>
-<guid isPermaLink="false">https://www.munhwa.com/article/11641511?ref=naver</guid>
-<pubDate>Mon, 28 Dec 2026 05:54:20 +0900</pubDate>
-<category>문화일보</category>
-<description><![CDATA[전일본공수(ANA) 자회사 ANA X 해외여행 예약 시스템이 해킹돼 고객 2만4800명의 여권번호·항공권·일정 등이 유출됐습니다. 예약·결제 서비스가 중단됐고 신용카드 정보는 미포함입니다.]]></description>
 </item>
 </channel>
 </rss>
