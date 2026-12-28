@@ -4,8 +4,24 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Mon, 28 Dec 2026 10:24:28 +0900</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 10:39:31 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🎮 [후속] 웹젠 ‘뮤 모나크’ 접속 IP 추가 유출…뮤 2종 연쇄 침해</title>
+<link>http://www.hansbiz.co.kr/news/articleView.html?idxno=898674</link>
+<guid isPermaLink="false">http://www.hansbiz.co.kr/news/articleView.html?idxno=898674</guid>
+<pubDate>Mon, 28 Dec 2026 10:39:32 +0900</pubDate>
+<category>한스경제</category>
+<description><![CDATA[출발지 IP 검증 우회로 누적 충전액·VIP등급·구매내역 유출에 이어 일부 이용자 접속 IP 추가 유출 공지.]]></description>
+</item>
+<item>
+<title>🌐 🏥 N0n, 의료기관·보험사 15곳 동시 폭로…환자·임직원 정보 탈취 주장</title>
+<link>https://www.ransomware.live/id/R2Vpc2luZ2VyQE4wbg</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/R2Vpc2luZ2VyQE4wbg</guid>
+<pubDate>Mon, 28 Dec 2026 10:39:31 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[美 가이징거·베트남 175병원(9,948명)·AG보험·BIG 등 15곳 등재, 환자·포털 계정 탈취 주장(미확인, 마감 12/31 UTC).]]></description>
+</item>
 <item>
 <title>🌐 🎓 ‘네이처’ 출판사 스프링거 네이처, 사이버 사고로 논문 열람·투고 차질</title>
 <link>https://www.dailysecu.com/news/articleView.html?idxno=210542</link>
@@ -85,22 +101,6 @@
 <pubDate>Mon, 28 Dec 2026 06:24:46 +0900</pubDate>
 <category>데일리시큐</category>
 <description><![CDATA[서울전차 운영사 위라이드 홈페이지 서버에서 6월부터 비인가 파일 설치·일부 실행 흔적이 확인됐습니다. 이름·이메일·전화번호·암호화 비밀번호 등 유출 가능성이 안내됐고 실제 반출은 미확인입니다.]]></description>
-</item>
-<item>
-<title>🇰🇷 🏢 촬영 소품 렌탈 더프롭 해킹…고객·작품명·근무자 출근기록 유출</title>
-<link>https://www.dailysecu.com/news/articleView.html?idxno=210536</link>
-<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210536</guid>
-<pubDate>Mon, 28 Dec 2026 06:24:45 +0900</pubDate>
-<category>데일리시큐</category>
-<description><![CDATA[영화·드라마 소품 렌탈기업 더프롭의 렌탈 관리 시스템이 해킹돼(12월 21일) 고객 연락처·작품명·대여내역과 근무자 출근기록·근무표 등이 유출됐습니다. 주민번호·계좌·카드정보는 미포함입니다.]]></description>
-</item>
-<item>
-<title>🇰🇷 🏛️ 한국수산회 수산식품 수출지원 플랫폼 침해…28일간 유출 가능성</title>
-<link>https://www.dailysecu.com/news/articleView.html?idxno=210537</link>
-<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210537</guid>
-<pubDate>Mon, 28 Dec 2026 06:24:44 +0900</pubDate>
-<category>데일리시큐</category>
-<description><![CDATA[한국수산회 수산식품 수출지원 플랫폼에서 11월 26일~12월 23일(28일간) 외부 침입 정황이 발견돼 이용자 이름·전화번호·이메일 유출 가능성이 안내됐습니다. 실제 반출 여부는 미확인입니다.]]></description>
 </item>
 </channel>
 </rss>
