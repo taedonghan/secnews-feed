@@ -4,8 +4,24 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Mon, 28 Dec 2026 18:39:27 +0900</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 19:24:30 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇸🇬 🏥 싱가포르 마운트 알버니아 병원 해킹…환자 1만2,300건 정보 유출 우려</title>
+<link>https://www.channelnewsasia.com/singapore/mount-alvernia-hospital-data-breach-patient-records-6739411</link>
+<guid isPermaLink="false">https://www.channelnewsasia.com/singapore/mount-alvernia-hospital-data-breach-patient-records-6739411</guid>
+<pubDate>Mon, 28 Dec 2026 19:24:31 +0900</pubDate>
+<category>CNA</category>
+<description><![CDATA[24일 온라인 포털 무단 접근을 확인해 차단했습니다. 이름·전화번호·암호화된 NRIC·생년월일 등 약 1만2,300건이 노출됐을 가능성이 있으며, 진료기록·금융정보 접근 증거는 없습니다.]]></description>
+</item>
+<item>
+<title>🇰🇷 🪙 국내 가상자산 거래소 4곳에 해킹 협박 메일 8건…금감원 보고체계 구축</title>
+<link>https://www.dailysecu.com/news/articleView.html?idxno=210569</link>
+<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210569</guid>
+<pubDate>Mon, 28 Dec 2026 19:24:30 +0900</pubDate>
+<category>데일리시큐</category>
+<description><![CDATA[지난 11월부터 원화·코인마켓 거래소 4곳이 총 8건의 해킹 협박 메일을 받았습니다(고팍스 11월 6일 거래 일시 중단). 실제 탈취 확인과는 구분되며, 금감원은 피해 전에도 즉시 보고받는 핫라인을 구축했습니다.]]></description>
+</item>
 <item>
 <title>🇰🇷 🏥 대한의사협회 홈페이지 해킹…면허·근무처·징계 정보 등 유출</title>
 <link>https://www.bosa.co.kr/news/articleView.html?idxno=3019899</link>
@@ -85,22 +101,6 @@
 <pubDate>Mon, 28 Dec 2026 17:09:44 +0900</pubDate>
 <category>보안뉴스</category>
 <description><![CDATA[24일 발생한 보안 사고에 대응해 넷ID 기반 M365·와이파이·줌·학습관리시스템 등을 예방 차원에서 막았습니다. 원인과 유출 여부는 미공개입니다.]]></description>
-</item>
-<item>
-<title>🇰🇷 🛒 동원F&amp;B, 콜센터 대행사 해킹으로 고객 전화번호 5,168개 유출</title>
-<link>https://zdnet.co.kr/view/?no=20261228165902</link>
-<guid isPermaLink="false">https://zdnet.co.kr/view/?no=20261228165902</guid>
-<pubDate>Mon, 28 Dec 2026 17:09:43 +0900</pubDate>
-<category>지디넷코리아</category>
-<description><![CDATA[25일 콜센터 대행사 매트릭스클라우드 서버 침입으로 전화번호·통화 날짜·식별번호가 유출됐습니다. 이름·주소·상담 내용은 제외됐고 KISA 신고 후 개별 안내 예정입니다.]]></description>
-</item>
-<item>
-<title>🇯🇵 🛒 일본 유통 대기업 이온 넷슈퍼 해킹…온라인몰 사흘째 마비</title>
-<link>https://www.edaily.co.kr/News/Read?newsId=03650646645683112</link>
-<guid isPermaLink="false">https://www.edaily.co.kr/News/Read?newsId=03650646645683112</guid>
-<pubDate>Mon, 28 Dec 2026 16:54:27 +0900</pubDate>
-<category>이데일리</category>
-<description><![CDATA[지난 26일 제3자 불법 접속을 확인해 사이트를 중단하고 조사·복구 중입니다. 신용카드 정보는 미보관으로 무관하며 재개 시점은 미정입니다.]]></description>
 </item>
 </channel>
 </rss>
