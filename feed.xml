@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Mon, 28 Dec 2026 10:54:13 +0900</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 11:09:22 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🏥 INC 랜섬, GC녹십자 신약 개발자료 1.72TB 탈취 주장(미확인)</title>
+<link>https://it.chosun.com/news/articleView.html?idxno=3000000004249</link>
+<guid isPermaLink="false">https://it.chosun.com/news/articleView.html?idxno=3000000004249</guid>
+<pubDate>Mon, 28 Dec 2026 11:09:22 +0900</pubDate>
+<category>IT조선</category>
+<description><![CDATA[INC 랜섬이 알리글로·한미약품 공동개발 신약 등 239만 파일 탈취 주장(1/10 공개 예고). GC녹십자는 사실관계 확인 중.]]></description>
+</item>
 <item>
 <title>🇫🇷 💻 [후속] 프랑스 미스트랄AI, 일부 인증정보 탈취 확인…고객사 통보</title>
 <link>https://zdnet.co.kr/view/?no=20261228091219</link>
@@ -93,14 +101,6 @@
 <pubDate>Mon, 28 Dec 2026 06:39:34 +0900</pubDate>
 <category>데일리시큐</category>
 <description><![CDATA[한국 법인도 운영하는 글로벌 커피 직거래 플랫폼 티피카가 7월 계약 종료된 이전 위탁업체(애자일웨어) 해킹으로 미파기 고객정보 2,101건이 유출됐습니다. 매장명·성명·연락처·주소·VAT·EORI 등이 포함됐습니다.]]></description>
-</item>
-<item>
-<title>🇰🇷 💳 블루칩스 기프트코인, 1년 넘게 3차례 침해…거래내역·비밀키 유출</title>
-<link>https://www.dailysecu.com/news/articleView.html?idxno=210534</link>
-<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210534</guid>
-<pubDate>Mon, 28 Dec 2026 06:24:47 +0900</pubDate>
-<category>데일리시큐</category>
-<description><![CDATA[선결제·기프트카드 플랫폼 기프트코인에서 2025년 9월~2026년 12월 3차례 부정 접속이 발생해 회원 거래내역·연락처와 매장 포인트 잔액·암호화 비밀키 등이 유출됐습니다.]]></description>
 </item>
 </channel>
 </rss>
