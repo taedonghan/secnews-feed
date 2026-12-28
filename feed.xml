@@ -4,8 +4,24 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Mon, 28 Dec 2026 11:54:27 +0900</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 13:24:22 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🎓 [후속] 옵소프트, 연세대 361만 건 탈취 주장…60명분 샘플 공개</title>
+<link>https://www.boannews.com/news/articleView.html?idxno=148267</link>
+<guid isPermaLink="false">https://www.boannews.com/news/articleView.html?idxno=148267</guid>
+<pubDate>Mon, 28 Dec 2026 13:24:23 +0900</pubDate>
+<category>보안뉴스</category>
+<description><![CDATA[다크웹에 교수 4명·학생 60명분(주민번호·학번 등) 샘플 게시하고 30일 18시까지 협상 요구. 실제 침해 연관성은 미확인.]]></description>
+</item>
+<item>
+<title>🇰🇷 💳 [후속] 한국결제네트웍스 해킹, 카드 거래정보 35만4,537건 유출</title>
+<link>https://www.dailysecu.com/news/articleView.html?idxno=210544</link>
+<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210544</guid>
+<pubDate>Mon, 28 Dec 2026 13:24:22 +0900</pubDate>
+<category>데일리시큐</category>
+<description><![CDATA[가맹점 중계 시스템 스마트RPA가 약 35시간 침해돼 2026·2014년 카드번호·유효기간 포함 거래정보 유출. 7일 뒤 인지·서비스 중단.]]></description>
+</item>
 <item>
 <title>🇰🇷 🎓 충북 대학 3곳(극동·중원·유원대) 연쇄 해킹…주민번호·계좌 등 유출 추정</title>
 <link>http://news.mbccb.co.kr/home/sub.php?menukey=61&amp;mod=view&amp;RECEIVE_DATE=20261228&amp;SEQUENCE=0112</link>
@@ -85,22 +101,6 @@
 <pubDate>Mon, 28 Dec 2026 07:24:19 +0900</pubDate>
 <category>이데일리</category>
 <description><![CDATA[프랑스 AI 기업 미스트랄AI가 지난 11월 3~4일 사이버 공격을 받아 샌드박스 환경 일부가 영향을 받은 사실이 AFP 보도로 전해졌습니다. 수시간 만에 수습됐으며 구체적인 피해 규모·정보 유출 여부는 미공개입니다.]]></description>
-</item>
-<item>
-<title>🇰🇷 💳 가상자산 거래소 4곳에 해킹 협박 8건…금감원 핫라인 구축</title>
-<link>https://www.yna.co.kr/view/AKR20261224146500002</link>
-<guid isPermaLink="false">https://www.yna.co.kr/view/AKR20261224146500002</guid>
-<pubDate>Mon, 28 Dec 2026 06:54:15 +0900</pubDate>
-<category>연합뉴스</category>
-<description><![CDATA[올해 11월부터 국내 가상자산 거래소 4곳이 총 8건의 해킹 협박 메일을 수신한 사실이 확인됐습니다. 고팍스는 11월 6일부터 입출금·매매 중단이 한 달 넘게 이어지고 있으며, 금감원은 피해 없어도 즉각 보고하는 핫라인을 구축했습니다.]]></description>
-</item>
-<item>
-<title>🇰🇷 🎮 [후속] 웹젠 글로벌 ‘뮤 온라인’ 해킹…아이디·이메일 유출 공식 확인</title>
-<link>https://www.dailysecu.com/news/articleView.html?idxno=210538</link>
-<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210538</guid>
-<pubDate>Mon, 28 Dec 2026 06:39:35 +0900</pubDate>
-<category>데일리시큐</category>
-<description><![CDATA[23일 침입 정황을 알렸던 웹젠 글로벌 ‘뮤 온라인’에서 일부 이용자의 계정 아이디·이메일 유출이 25일 공식 확인됐습니다. 비밀번호·인증토큰·결제정보 유출 증거는 없고 피해 규모는 미공개입니다.]]></description>
 </item>
 </channel>
 </rss>
