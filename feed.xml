@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Tue, 29 Dec 2026 01:54:22 +0900</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 03:39:30 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🏭 Hyflock 랜섬웨어, 삼성 데이터 일부 공개 주장…협상 압박(미확인)</title>
+<link>https://www.ransomware.live/id/c2Ftc3VuZyBkYXRhIHB1YmxpYyBwYXJ0IHNhbXBsZXNASFlGTE9DSw</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/c2Ftc3VuZyBkYXRhIHB1YmxpYyBwYXJ0IHNhbXBsZXNASFlGTE9DSw</guid>
+<pubDate>Tue, 29 Dec 2026 03:39:30 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[Ransomware.live에 Hyflock이 samsung.com 데이터 샘플을 올렸다며 협상을 요구한 글이 포착됐습니다. 실제 탈취 여부·규모는 미확인입니다.]]></description>
+</item>
 <item>
 <title>🇰🇷 🏢 세이브더칠드런 부모 교육 사이트 개인정보 유출…무단 접근·파일 전송 정황</title>
 <link>https://www.dailysecu.com/news/articleView.html?idxno=210574</link>
@@ -93,14 +101,6 @@
 <pubDate>Mon, 28 Dec 2026 18:09:38 +0900</pubDate>
 <category>데일리시큐</category>
 <description><![CDATA[20~21일 위탁업체 서버 침해로 2만9,122명 개인정보와 매출·공장 주소·로그인 비밀번호가 유출됐습니다. 한국 진출 일본 기업 87곳도 조사 참여(피해 여부 미확인).]]></description>
-</item>
-<item>
-<title>🇰🇷 ☁️ 카카오클라우드 해킹…관리자 계정 탈취·인증키 유출 정황</title>
-<link>https://www.edaily.co.kr/News/Read?newsId=03998326645683112&amp;mediaCodeNo=257</link>
-<guid isPermaLink="false">https://www.edaily.co.kr/News/Read?newsId=03998326645683112&amp;mediaCodeNo=257</guid>
-<pubDate>Mon, 28 Dec 2026 18:09:37 +0900</pubDate>
-<category>이데일리</category>
-<description><![CDATA[24일 비인가 접근으로 이메일·사용자명·비밀번호(일부 해독)와 액세스키·시크릿키가 유출된 정황이 확인됐습니다. IP 차단·KISA 신고를 마쳤으며 피해 규모는 조사 중입니다.]]></description>
 </item>
 </channel>
 </rss>
