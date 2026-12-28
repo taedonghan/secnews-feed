@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Tue, 29 Dec 2026 00:54:21 +0900</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 01:39:27 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🌐 💻 npm 악성코드 ‘CryRaster’, SVG 로고에 64MB RAT 은닉 배포</title>
+<link>https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html</guid>
+<pubDate>Tue, 29 Dec 2026 01:39:27 +0900</pubDate>
+<category>The Hacker News</category>
+<description><![CDATA[raster-svg·decode·run 3개 패키지로 기능을 쪼개 탐지를 피하며 CryBound RAT를 심는 공격이 공개됐습니다. 패키지는 삭제됐습니다.]]></description>
+</item>
 <item>
 <title>🇰🇷 🏢 리테일테크 랜섬웨어 감염…이름·휴대전화·이메일·주소 노출 우려</title>
 <link>https://www.nbntv.co.kr/news/articleView.html?idxno=4029836</link>
@@ -93,14 +101,6 @@
 <pubDate>Mon, 28 Dec 2026 17:54:26 +0900</pubDate>
 <category>포인트경제</category>
 <description><![CDATA[지난 13~14일 약 11시간 침해로 점주 ID·이름·휴대전화번호·수강 내역이 유출됐습니다. 겟스마트는 17일 통지·사과했으며 유출 규모는 미공개입니다.]]></description>
-</item>
-<item>
-<title>🇰🇷 ☁️ [후속] 네이버클라우드 해킹에 대학 AI 플랫폼 ‘마인드로직’도 피해</title>
-<link>https://www.dailysecu.com/news/articleView.html?idxno=210558</link>
-<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210558</guid>
-<pubDate>Mon, 28 Dec 2026 17:39:18 +0900</pubDate>
-<category>데일리시큐</category>
-<description><![CDATA[24일 통지문에서 공공 NKS 침해로 etcd 내 인증정보·크리덴셜·이메일·연락처 유출과 자원 부정 접근이 확인됐습니다. 100여 대학에 AI 공급 중이며 대학별 피해는 미확인입니다.]]></description>
 </item>
 </channel>
 </rss>
