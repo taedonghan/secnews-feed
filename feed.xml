@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Tue, 29 Dec 2026 01:39:27 +0900</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 01:54:22 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🏢 세이브더칠드런 부모 교육 사이트 개인정보 유출…무단 접근·파일 전송 정황</title>
+<link>https://www.dailysecu.com/news/articleView.html?idxno=210574</link>
+<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210574</guid>
+<pubDate>Tue, 29 Dec 2026 01:54:21 +0900</pubDate>
+<category>데일리시큐</category>
+<description><![CDATA[‘긍정적으로 아이키우기’ 사이트 파일 무단 접근·전송이 12월 1일 발견돼 개인별 조회가 제공 중입니다. 전체 인원·항목은 비공개입니다.]]></description>
+</item>
 <item>
 <title>🌐 💻 npm 악성코드 ‘CryRaster’, SVG 로고에 64MB RAT 은닉 배포</title>
 <link>https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html</link>
@@ -93,14 +101,6 @@
 <pubDate>Mon, 28 Dec 2026 18:09:37 +0900</pubDate>
 <category>이데일리</category>
 <description><![CDATA[24일 비인가 접근으로 이메일·사용자명·비밀번호(일부 해독)와 액세스키·시크릿키가 유출된 정황이 확인됐습니다. IP 차단·KISA 신고를 마쳤으며 피해 규모는 조사 중입니다.]]></description>
-</item>
-<item>
-<title>🇰🇷 🛒 [후속] 겟스마트 해킹, GS25 교육 플랫폼 ‘GS클래스’ 점주 정보 유출</title>
-<link>https://www.pointe.co.kr/news/articleView.html?idxno=89846</link>
-<guid isPermaLink="false">https://www.pointe.co.kr/news/articleView.html?idxno=89846</guid>
-<pubDate>Mon, 28 Dec 2026 17:54:26 +0900</pubDate>
-<category>포인트경제</category>
-<description><![CDATA[지난 13~14일 약 11시간 침해로 점주 ID·이름·휴대전화번호·수강 내역이 유출됐습니다. 겟스마트는 17일 통지·사과했으며 유출 규모는 미공개입니다.]]></description>
 </item>
 </channel>
 </rss>
