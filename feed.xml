@@ -4,8 +4,32 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Mon, 28 Dec 2026 17:54:26 +0900</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 18:09:37 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇺🇸 🏥 미 올랜도헬스, AI 도구 ‘아르텍스’ 공격 통제 판단…복구 계획 공개</title>
+<link>https://www.dailysecu.com/news/articleView.html?idxno=210561</link>
+<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210561</guid>
+<pubDate>Mon, 28 Dec 2026 18:09:39 +0900</pubDate>
+<category>데일리시큐</category>
+<description><![CDATA[20일 IT 시스템 차단 후 26일 조사에서 공격 통제로 판단했습니다. 전자의무기록(에픽)에 입원 환자 현황을 재입력해 점검하며 전체 정상화 시점은 미공개입니다.]]></description>
+</item>
+<item>
+<title>🇯🇵 🏛️ 일본무역진흥기구(JETRO) 해킹…6,358개 기업 경영정보 유출</title>
+<link>https://www.dailysecu.com/news/articleView.html?idxno=210560</link>
+<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210560</guid>
+<pubDate>Mon, 28 Dec 2026 18:09:38 +0900</pubDate>
+<category>데일리시큐</category>
+<description><![CDATA[20~21일 위탁업체 서버 침해로 2만9,122명 개인정보와 매출·공장 주소·로그인 비밀번호가 유출됐습니다. 한국 진출 일본 기업 87곳도 조사 참여(피해 여부 미확인).]]></description>
+</item>
+<item>
+<title>🇰🇷 ☁️ 카카오클라우드 해킹…관리자 계정 탈취·인증키 유출 정황</title>
+<link>https://www.edaily.co.kr/News/Read?newsId=03998326645683112&amp;mediaCodeNo=257</link>
+<guid isPermaLink="false">https://www.edaily.co.kr/News/Read?newsId=03998326645683112&amp;mediaCodeNo=257</guid>
+<pubDate>Mon, 28 Dec 2026 18:09:37 +0900</pubDate>
+<category>이데일리</category>
+<description><![CDATA[24일 비인가 접근으로 이메일·사용자명·비밀번호(일부 해독)와 액세스키·시크릿키가 유출된 정황이 확인됐습니다. IP 차단·KISA 신고를 마쳤으며 피해 규모는 조사 중입니다.]]></description>
+</item>
 <item>
 <title>🇰🇷 🛒 [후속] 겟스마트 해킹, GS25 교육 플랫폼 ‘GS클래스’ 점주 정보 유출</title>
 <link>https://www.pointe.co.kr/news/articleView.html?idxno=89846</link>
@@ -77,30 +101,6 @@
 <pubDate>Mon, 28 Dec 2026 15:39:33 +0900</pubDate>
 <category>연합뉴스</category>
 <description><![CDATA[고객 857명 외 임직원 135명 포함 확인. 25일 01:54 발생 후 14시간 반 만에 인지해 금융위·개보위 신고 및 개별 통지 완료.]]></description>
-</item>
-<item>
-<title>🇰🇷 🏥 [후속] GC녹십자, 내부 업무 문서 일부 유출 공식 확인</title>
-<link>https://www.yna.co.kr/view/AKR20261228105700017</link>
-<guid isPermaLink="false">https://www.yna.co.kr/view/AKR20261228105700017</guid>
-<pubDate>Mon, 28 Dec 2026 15:09:26 +0900</pubDate>
-<category>연합뉴스</category>
-<description><![CDATA[사이버 공격 피해 인정·보안 조치 완료. 다만 핵심 기술·개인정보·공동개발사 기밀 유출 정황은 없다며 1.72TB 주장 반박.]]></description>
-</item>
-<item>
-<title>🇰🇷 🏦 교보증권, 외부 IP 비정상 접근으로 고객 857명 정보 유출</title>
-<link>https://www.boannews.com/news/articleView.html?idxno=148280</link>
-<guid isPermaLink="false">https://www.boannews.com/news/articleView.html?idxno=148280</guid>
-<pubDate>Mon, 28 Dec 2026 14:54:17 +0900</pubDate>
-<category>보안뉴스</category>
-<description><![CDATA[25일 홈페이지 비로그인 웹 서비스 이상 접근 인지 후 차단. ID·전화번호 및 일부 고객명·계좌명·이메일 유출.]]></description>
-</item>
-<item>
-<title>🇮🇳 🏦 인도 국영·민간은행 10곳 연쇄 AI 해킹…133억 원 무단이체 피해</title>
-<link>https://www.newspim.com/news/view/20261228000725</link>
-<guid isPermaLink="false">https://www.newspim.com/news/view/20261228000725</guid>
-<pubDate>Mon, 28 Dec 2026 14:39:25 +0900</pubDate>
-<category>뉴스핌</category>
-<description><![CDATA[뱅크오브마하라슈트라 OTP 우회 1,113건(약 133억 원) 피해, SBI·액시스·뱅크오브인디아 등 정보 유출·서비스 중단.]]></description>
 </item>
 </channel>
 </rss>
