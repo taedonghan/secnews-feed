@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Mon, 28 Dec 2026 15:39:33 +0900</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 16:54:27 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇯🇵 🛒 일본 유통 대기업 이온 넷슈퍼 해킹…온라인몰 사흘째 마비</title>
+<link>https://www.edaily.co.kr/News/Read?newsId=03650646645683112</link>
+<guid isPermaLink="false">https://www.edaily.co.kr/News/Read?newsId=03650646645683112</guid>
+<pubDate>Mon, 28 Dec 2026 16:54:27 +0900</pubDate>
+<category>이데일리</category>
+<description><![CDATA[지난 26일 제3자 불법 접속을 확인해 사이트를 중단하고 조사·복구 중입니다. 신용카드 정보는 미보관으로 무관하며 재개 시점은 미정입니다.]]></description>
+</item>
 <item>
 <title>🇰🇷 🛒 이랜드몰, 챗봇 비인가 접속 확인…고객 정보 유출 정황</title>
 <link>https://www.donga.com/news/Society/article/all/20261228/135276835/1</link>
@@ -93,14 +101,6 @@
 <pubDate>Mon, 28 Dec 2026 13:24:23 +0900</pubDate>
 <category>보안뉴스</category>
 <description><![CDATA[다크웹에 교수 4명·학생 60명분(주민번호·학번 등) 샘플 게시하고 30일 18시까지 협상 요구. 실제 침해 연관성은 미확인.]]></description>
-</item>
-<item>
-<title>🇰🇷 💳 [후속] 한국결제네트웍스 해킹, 카드 거래정보 35만4,537건 유출</title>
-<link>https://www.dailysecu.com/news/articleView.html?idxno=210544</link>
-<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210544</guid>
-<pubDate>Mon, 28 Dec 2026 13:24:22 +0900</pubDate>
-<category>데일리시큐</category>
-<description><![CDATA[가맹점 중계 시스템 스마트RPA가 약 35시간 침해돼 2026·2014년 카드번호·유효기간 포함 거래정보 유출. 7일 뒤 인지·서비스 중단.]]></description>
 </item>
 </channel>
 </rss>
