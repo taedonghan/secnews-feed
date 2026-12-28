@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Tue, 29 Dec 2026 04:54:32 +0900</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 06:39:31 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🌐 💻 Ansible Galaxy 공급망 침해…AWS 키·GitHub OAuth 토큰 탈취 시도</title>
+<link>https://www.stepsecurity.io/blog/ansible-galaxy-compromise-what-we-verified-how-to-check-exposure</link>
+<guid isPermaLink="false">https://www.stepsecurity.io/blog/ansible-galaxy-compromise-what-we-verified-how-to-check-exposure</guid>
+<pubDate>Tue, 29 Dec 2026 06:39:31 +0900</pubDate>
+<category>StepSecurity</category>
+<description><![CDATA[12월 7~26일 임포트 워커 취약점으로 AWS 키·사용자 GitHub 토큰 탈취가 시도됐습니다. StepSecurity 검증(1,026개 버전)에서 컬렉션 악성 변조는 미발견됐으나 OAuth 철회·토큰 교체가 권고됐습니다.]]></description>
+</item>
 <item>
 <title>🇺🇸 🏢 Atlas 랜섬웨어, 美 부동산 금융사 Franklin Street 40.7GB 탈취 주장(미확인)</title>
 <link>https://www.ransomware.live/id/RnJhbmtsaW4gU3RyZWV0QEF0bGFz</link>
@@ -93,14 +101,6 @@
 <pubDate>Mon, 28 Dec 2026 18:39:27 +0900</pubDate>
 <category>의학신문</category>
 <description><![CDATA[24일 해커가 관리자 계정을 무단 생성해 회원정보를 내려받았고 27일 인지했습니다. 인적사항·학력·면허·근무처·징계 여부 등이 유출(비밀번호 제외, 규모 미공개)돼 KISA·개보위 신고와 계정 차단을 마쳤습니다.]]></description>
-</item>
-<item>
-<title>🇯🇵 💳 일본 카드사 크레디세존 해킹…인증 토큰 등 5,919건 노출 우려</title>
-<link>https://www.dailysecu.com/news/articleView.html?idxno=210563</link>
-<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210563</guid>
-<pubDate>Mon, 28 Dec 2026 18:24:18 +0900</pubDate>
-<category>데일리시큐</category>
-<description><![CDATA[24일 내부 모니터링 시스템 침입으로 로그가 탈취됐습니다. 인증 토큰 등 5,919건과 세존·UC카드 고객 1,562명 식별번호 노출 가능성이 있으며 토큰 무효화를 마쳤습니다(카드번호 유출 미확인).]]></description>
 </item>
 </channel>
 </rss>
