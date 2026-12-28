@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Mon, 28 Dec 2026 18:24:18 +0900</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 18:39:27 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🏥 대한의사협회 홈페이지 해킹…면허·근무처·징계 정보 등 유출</title>
+<link>https://www.bosa.co.kr/news/articleView.html?idxno=3019899</link>
+<guid isPermaLink="false">https://www.bosa.co.kr/news/articleView.html?idxno=3019899</guid>
+<pubDate>Mon, 28 Dec 2026 18:39:27 +0900</pubDate>
+<category>의학신문</category>
+<description><![CDATA[24일 해커가 관리자 계정을 무단 생성해 회원정보를 내려받았고 27일 인지했습니다. 인적사항·학력·면허·근무처·징계 여부 등이 유출(비밀번호 제외, 규모 미공개)돼 KISA·개보위 신고와 계정 차단을 마쳤습니다.]]></description>
+</item>
 <item>
 <title>🇯🇵 💳 일본 카드사 크레디세존 해킹…인증 토큰 등 5,919건 노출 우려</title>
 <link>https://www.dailysecu.com/news/articleView.html?idxno=210563</link>
@@ -93,14 +101,6 @@
 <pubDate>Mon, 28 Dec 2026 16:54:27 +0900</pubDate>
 <category>이데일리</category>
 <description><![CDATA[지난 26일 제3자 불법 접속을 확인해 사이트를 중단하고 조사·복구 중입니다. 신용카드 정보는 미보관으로 무관하며 재개 시점은 미정입니다.]]></description>
-</item>
-<item>
-<title>🇰🇷 🛒 이랜드몰, 챗봇 비인가 접속 확인…고객 정보 유출 정황</title>
-<link>https://www.donga.com/news/Society/article/all/20261228/135276835/1</link>
-<guid isPermaLink="false">https://www.donga.com/news/Society/article/all/20261228/135276835/1</guid>
-<pubDate>Mon, 28 Dec 2026 15:39:34 +0900</pubDate>
-<category>동아일보</category>
-<description><![CDATA[24일 새벽 고객 문의용 챗봇에서 회원번호·ID 등 비인가 접근. 28일 오전 인지·차단 및 신고, 유출 항목·규모 조사 중.]]></description>
 </item>
 </channel>
 </rss>
