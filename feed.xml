@@ -4,8 +4,40 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Mon, 28 Dec 2026 13:24:22 +0900</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 14:10:09 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 💳 [단독] ‘이스트포인트: 서울’ 참가자 1,008명 정보 유출…피싱 주의</title>
+<link>https://kpenews.com/View.aspx?No=4376571</link>
+<guid isPermaLink="false">https://kpenews.com/View.aspx?No=4376571</guid>
+<pubDate>Mon, 28 Dec 2026 14:10:12 +0900</pubDate>
+<category>한국정경신문</category>
+<description><![CDATA[22일 행사 시스템 침입으로 가상자산·금융 인사 이름·연락처·소속/직함 유출. 사칭 송금·지갑연결 요구 주의 필요.]]></description>
+</item>
+<item>
+<title>🌐 💻 HaloPSA 무인증 익스플로잇(Halo2Shell) 공개…호스팅 전면 중단</title>
+<link>https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html</guid>
+<pubDate>Mon, 28 Dec 2026 14:10:11 +0900</pubDate>
+<category>The Hacker News</category>
+<description><![CDATA[PoC 공개로 전 세계 호스팅 서버를 예방적 오프라인 전환. 자체 구축 서버는 /api/tickets·kbarticle/vote 차단 권고.]]></description>
+</item>
+<item>
+<title>🌐 💻 Apache ActiveMQ Classic 무인증 RCE 취약점(CVE-2026-149118)</title>
+<link>https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html</guid>
+<pubDate>Mon, 28 Dec 2026 14:10:10 +0900</pubDate>
+<category>The Hacker News</category>
+<description><![CDATA[WS/WSS 커넥터 활성화·외부 노출 시 로그인 없이 코드 실행 가능. 5.19.13·6.4.1로 업데이트하거나 포트 차단 필요.]]></description>
+</item>
+<item>
+<title>🇳🇿 🏛️ 뉴질랜드 경찰 협력사 시스템(RIOD) 침해…일부 정보 유출 추정</title>
+<link>https://www.boannews.com/news/articleView.html?idxno=148265</link>
+<guid isPermaLink="false">https://www.boannews.com/news/articleView.html?idxno=148265</guid>
+<pubDate>Mon, 28 Dec 2026 14:10:09 +0900</pubDate>
+<category>보안뉴스</category>
+<description><![CDATA[24일 이상 징후 탐지 후 차단, 핵심 시스템 피해는 없으나 정보공유·인력배치용 시스템에서 일부 자료 유출 추정.]]></description>
+</item>
 <item>
 <title>🇰🇷 🎓 [후속] 옵소프트, 연세대 361만 건 탈취 주장…60명분 샘플 공개</title>
 <link>https://www.boannews.com/news/articleView.html?idxno=148267</link>
@@ -69,38 +101,6 @@
 <pubDate>Mon, 28 Dec 2026 10:24:29 +0900</pubDate>
 <category>데일리시큐</category>
 <description><![CDATA[24일 사고 징후 확인 후 시스템 선제 차단으로 네이처·스프링거링크 등 장애 발생. 연구 기록 피해 증거는 없으며 이번 주 단계적 복구.]]></description>
-</item>
-<item>
-<title>🇰🇷 🛒 CU 점주·근무자 4만8천명 개인정보 유출…이달 들어 두 번째</title>
-<link>https://www.yna.co.kr/view/AKR20261228055100030</link>
-<guid isPermaLink="false">https://www.yna.co.kr/view/AKR20261228055100030</guid>
-<pubDate>Mon, 28 Dec 2026 10:24:28 +0900</pubDate>
-<category>연합뉴스</category>
-<description><![CDATA[점포관리 앱 'CU스쿨' 외부 침입으로 점주·근무자 48,469명 이름·연락처·점포정보 유출(1,690건 미마스킹). 일부 급여액 포함.]]></description>
-</item>
-<item>
-<title>🇨🇦 📡 캐나다 통신사 로저스 해킹…3개 주 고객 정보 노출 가능성</title>
-<link>https://www.edaily.co.kr/News/Read?newsId=01889286645683112&amp;mediaCodeNo=257</link>
-<guid isPermaLink="false">https://www.edaily.co.kr/News/Read?newsId=01889286645683112&amp;mediaCodeNo=257</guid>
-<pubDate>Mon, 28 Dec 2026 08:10:10 +0900</pubDate>
-<category>이데일리</category>
-<description><![CDATA[로저스가 20일 내부 시스템 무단 접근을 발견해 26일 공개했다. 3개 주 인터넷·TV 고객의 이름·주소·이메일·전화번호·계정번호 노출 가능성이 있으며 카드·생년월일·비밀번호는 제외됐다.]]></description>
-</item>
-<item>
-<title>🌐 💳 北 해커, 1년간 美 AI 활용해 1,400여명 해킹·4억 달러 탈취</title>
-<link>https://www.dailian.co.kr/news/view/1732395/</link>
-<guid isPermaLink="false">https://www.dailian.co.kr/news/view/1732395/</guid>
-<pubDate>Mon, 28 Dec 2026 07:39:19 +0900</pubDate>
-<category>데일리안</category>
-<description><![CDATA[WSJ 분석 결과 북한 해커들이 챗GPT·제미나이·클로드·그록을 악용해 1,400여 명의 정보와 4억 달러 이상 가상화폐를 탈취했습니다. FBI가 ‘페이스스틸러’로 명명한 수법에 바이낸스 임원 2명 포함 최소 5명도 피해를 봤습니다.]]></description>
-</item>
-<item>
-<title>🇫🇷 💻 프랑스 미스트랄AI, 사이버 공격 받아 샌드박스 환경 일부 피해</title>
-<link>https://www.edaily.co.kr/News/Read?newsId=01830246645683112&amp;mediaCodeNo=257</link>
-<guid isPermaLink="false">https://www.edaily.co.kr/News/Read?newsId=01830246645683112&amp;mediaCodeNo=257</guid>
-<pubDate>Mon, 28 Dec 2026 07:24:19 +0900</pubDate>
-<category>이데일리</category>
-<description><![CDATA[프랑스 AI 기업 미스트랄AI가 지난 11월 3~4일 사이버 공격을 받아 샌드박스 환경 일부가 영향을 받은 사실이 AFP 보도로 전해졌습니다. 수시간 만에 수습됐으며 구체적인 피해 규모·정보 유출 여부는 미공개입니다.]]></description>
 </item>
 </channel>
 </rss>
