@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Mon, 28 Dec 2026 17:09:43 +0900</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 17:39:18 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 ☁️ [후속] 네이버클라우드 해킹에 대학 AI 플랫폼 ‘마인드로직’도 피해</title>
+<link>https://www.dailysecu.com/news/articleView.html?idxno=210558</link>
+<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210558</guid>
+<pubDate>Mon, 28 Dec 2026 17:39:18 +0900</pubDate>
+<category>데일리시큐</category>
+<description><![CDATA[24일 통지문에서 공공 NKS 침해로 etcd 내 인증정보·크리덴셜·이메일·연락처 유출과 자원 부정 접근이 확인됐습니다. 100여 대학에 AI 공급 중이며 대학별 피해는 미확인입니다.]]></description>
+</item>
 <item>
 <title>🇰🇷 🏛️ 중수청, 공소청·법무부·한국거래소 등 5개 국가핵심기반 해킹 수사 착수</title>
 <link>https://www.lawissue.co.kr/view.php?ud=202612281410077026b50722e900_12</link>
@@ -93,14 +101,6 @@
 <pubDate>Mon, 28 Dec 2026 14:39:24 +0900</pubDate>
 <category>AI타임스</category>
 <description><![CDATA[17일 오픈소스 취약점으로 침입. 비밀번호·API 키 원문·모델은 미유출이나 이메일·토큰 사용량 등 노출, 개보위 신고.]]></description>
-</item>
-<item>
-<title>🇰🇷 💳 [단독] ‘이스트포인트: 서울’ 참가자 1,008명 정보 유출…피싱 주의</title>
-<link>https://kpenews.com/View.aspx?No=4376571</link>
-<guid isPermaLink="false">https://kpenews.com/View.aspx?No=4376571</guid>
-<pubDate>Mon, 28 Dec 2026 14:10:12 +0900</pubDate>
-<category>한국정경신문</category>
-<description><![CDATA[22일 행사 시스템 침입으로 가상자산·금융 인사 이름·연락처·소속/직함 유출. 사칭 송금·지갑연결 요구 주의 필요.]]></description>
 </item>
 </channel>
 </rss>
