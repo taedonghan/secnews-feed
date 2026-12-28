@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Mon, 28 Dec 2026 17:39:18 +0900</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 17:54:26 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🛒 [후속] 겟스마트 해킹, GS25 교육 플랫폼 ‘GS클래스’ 점주 정보 유출</title>
+<link>https://www.pointe.co.kr/news/articleView.html?idxno=89846</link>
+<guid isPermaLink="false">https://www.pointe.co.kr/news/articleView.html?idxno=89846</guid>
+<pubDate>Mon, 28 Dec 2026 17:54:26 +0900</pubDate>
+<category>포인트경제</category>
+<description><![CDATA[지난 13~14일 약 11시간 침해로 점주 ID·이름·휴대전화번호·수강 내역이 유출됐습니다. 겟스마트는 17일 통지·사과했으며 유출 규모는 미공개입니다.]]></description>
+</item>
 <item>
 <title>🇰🇷 ☁️ [후속] 네이버클라우드 해킹에 대학 AI 플랫폼 ‘마인드로직’도 피해</title>
 <link>https://www.dailysecu.com/news/articleView.html?idxno=210558</link>
@@ -93,14 +101,6 @@
 <pubDate>Mon, 28 Dec 2026 14:39:25 +0900</pubDate>
 <category>뉴스핌</category>
 <description><![CDATA[뱅크오브마하라슈트라 OTP 우회 1,113건(약 133억 원) 피해, SBI·액시스·뱅크오브인디아 등 정보 유출·서비스 중단.]]></description>
-</item>
-<item>
-<title>🇰🇷 🤖 프렌들리AI 해킹…고객 이메일·이름·API 키 메타정보 유출</title>
-<link>https://www.aitimes.com/news/articleView.html?idxno=218923</link>
-<guid isPermaLink="false">https://www.aitimes.com/news/articleView.html?idxno=218923</guid>
-<pubDate>Mon, 28 Dec 2026 14:39:24 +0900</pubDate>
-<category>AI타임스</category>
-<description><![CDATA[17일 오픈소스 취약점으로 침입. 비밀번호·API 키 원문·모델은 미유출이나 이메일·토큰 사용량 등 노출, 개보위 신고.]]></description>
 </item>
 </channel>
 </rss>
