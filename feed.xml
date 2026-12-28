@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Mon, 28 Dec 2026 19:24:30 +0900</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 21:24:58 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🌐 💻 🇰🇷 🏭 [후속] 삼성전자 1,625건 유출, 협력사 ‘클루커스’ 인증서 탈취로 확인</title>
+<link>https://byline.network/?p=9004111222633651</link>
+<guid isPermaLink="false">https://byline.network/?p=9004111222633651</guid>
+<pubDate>Mon, 28 Dec 2026 21:24:57 +0900</pubDate>
+<category>바이라인네트워크</category>
+<description><![CDATA[삼성전자 DS 협력사 해킹의 피해사는 클라우드 기업 클루커스로 확인됐다. 클루커스 저장소에서 탈취된 인증서로 MS 엔트라 ID·셰어포인트에 침입해 녹스미팅 장애 내역 1,625건이 유출됐으며, 개보위는 수탁사 감독 기준 고시·지침이 없다고 밝혔다.]]></description>
+</item>
 <item>
 <title>🇸🇬 🏥 싱가포르 마운트 알버니아 병원 해킹…환자 1만2,300건 정보 유출 우려</title>
 <link>https://www.channelnewsasia.com/singapore/mount-alvernia-hospital-data-breach-patient-records-6739411</link>
@@ -93,14 +101,6 @@
 <pubDate>Mon, 28 Dec 2026 17:09:45 +0900</pubDate>
 <category>데일리시큐</category>
 <description><![CDATA[공격자 서버 분석 결과 사이버스트라이크AI로 5일간 금융사 25곳을 노렸고, 아르텍스 서버에선 DB 1,925만 건 반출 기록이 확인됐습니다. 법 집행기관에 전달됐습니다.]]></description>
-</item>
-<item>
-<title>🇺🇸 🎓 미국 애리조나대, 사이버 사고로 이메일·교내 와이파이·줌 접속 차단</title>
-<link>https://www.boannews.com/news/articleView.html?idxno=148260</link>
-<guid isPermaLink="false">https://www.boannews.com/news/articleView.html?idxno=148260</guid>
-<pubDate>Mon, 28 Dec 2026 17:09:44 +0900</pubDate>
-<category>보안뉴스</category>
-<description><![CDATA[24일 발생한 보안 사고에 대응해 넷ID 기반 M365·와이파이·줌·학습관리시스템 등을 예방 차원에서 막았습니다. 원인과 유출 여부는 미공개입니다.]]></description>
 </item>
 </channel>
 </rss>
