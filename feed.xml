@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Mon, 28 Dec 2026 10:39:31 +0900</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 10:54:13 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇫🇷 💻 [후속] 프랑스 미스트랄AI, 일부 인증정보 탈취 확인…고객사 통보</title>
+<link>https://zdnet.co.kr/view/?no=20261228091219</link>
+<guid isPermaLink="false">https://zdnet.co.kr/view/?no=20261228091219</guid>
+<pubDate>Mon, 28 Dec 2026 10:54:13 +0900</pubDate>
+<category>지디넷코리아</category>
+<description><![CDATA[지난 11월 샌드박스 공격으로 비밀번호·API 키 등 일부 인증정보 탈취 확인. 환경 폐쇄·폐기 후 영향 고객사 개별 통보.]]></description>
+</item>
 <item>
 <title>🇰🇷 🎮 [후속] 웹젠 ‘뮤 모나크’ 접속 IP 추가 유출…뮤 2종 연쇄 침해</title>
 <link>http://www.hansbiz.co.kr/news/articleView.html?idxno=898674</link>
@@ -93,14 +101,6 @@
 <pubDate>Mon, 28 Dec 2026 06:24:47 +0900</pubDate>
 <category>데일리시큐</category>
 <description><![CDATA[선결제·기프트카드 플랫폼 기프트코인에서 2025년 9월~2026년 12월 3차례 부정 접속이 발생해 회원 거래내역·연락처와 매장 포인트 잔액·암호화 비밀키 등이 유출됐습니다.]]></description>
-</item>
-<item>
-<title>🇰🇷 🏢 서울전차 운영사 위라이드 침해…6개월 전부터 비인가 파일 흔적</title>
-<link>https://www.dailysecu.com/news/articleView.html?idxno=210535</link>
-<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210535</guid>
-<pubDate>Mon, 28 Dec 2026 06:24:46 +0900</pubDate>
-<category>데일리시큐</category>
-<description><![CDATA[서울전차 운영사 위라이드 홈페이지 서버에서 6월부터 비인가 파일 설치·일부 실행 흔적이 확인됐습니다. 이름·이메일·전화번호·암호화 비밀번호 등 유출 가능성이 안내됐고 실제 반출은 미확인입니다.]]></description>
 </item>
 </channel>
 </rss>
