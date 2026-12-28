@@ -4,8 +4,24 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Mon, 28 Dec 2026 15:09:26 +0900</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 15:39:33 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🛒 이랜드몰, 챗봇 비인가 접속 확인…고객 정보 유출 정황</title>
+<link>https://www.donga.com/news/Society/article/all/20261228/135276835/1</link>
+<guid isPermaLink="false">https://www.donga.com/news/Society/article/all/20261228/135276835/1</guid>
+<pubDate>Mon, 28 Dec 2026 15:39:34 +0900</pubDate>
+<category>동아일보</category>
+<description><![CDATA[24일 새벽 고객 문의용 챗봇에서 회원번호·ID 등 비인가 접근. 28일 오전 인지·차단 및 신고, 유출 항목·규모 조사 중.]]></description>
+</item>
+<item>
+<title>🇰🇷 🏦 [후속] 교보증권 유출, 고객·임직원 총 992명으로 확대 확인</title>
+<link>https://www.yna.co.kr/view/AKR20261228116500008</link>
+<guid isPermaLink="false">https://www.yna.co.kr/view/AKR20261228116500008</guid>
+<pubDate>Mon, 28 Dec 2026 15:39:33 +0900</pubDate>
+<category>연합뉴스</category>
+<description><![CDATA[고객 857명 외 임직원 135명 포함 확인. 25일 01:54 발생 후 14시간 반 만에 인지해 금융위·개보위 신고 및 개별 통지 완료.]]></description>
+</item>
 <item>
 <title>🇰🇷 🏥 [후속] GC녹십자, 내부 업무 문서 일부 유출 공식 확인</title>
 <link>https://www.yna.co.kr/view/AKR20261228105700017</link>
@@ -85,22 +101,6 @@
 <pubDate>Mon, 28 Dec 2026 13:24:22 +0900</pubDate>
 <category>데일리시큐</category>
 <description><![CDATA[가맹점 중계 시스템 스마트RPA가 약 35시간 침해돼 2026·2014년 카드번호·유효기간 포함 거래정보 유출. 7일 뒤 인지·서비스 중단.]]></description>
-</item>
-<item>
-<title>🇰🇷 🎓 충북 대학 3곳(극동·중원·유원대) 연쇄 해킹…주민번호·계좌 등 유출 추정</title>
-<link>http://news.mbccb.co.kr/home/sub.php?menukey=61&amp;mod=view&amp;RECEIVE_DATE=20261228&amp;SEQUENCE=0112</link>
-<guid isPermaLink="false">http://news.mbccb.co.kr/home/sub.php?menukey=61&amp;mod=view&amp;RECEIVE_DATE=20261228&amp;SEQUENCE=0112</guid>
-<pubDate>Mon, 28 Dec 2026 11:54:27 +0900</pubDate>
-<category>MBC충북</category>
-<description><![CDATA[극동대 입시·생활관 약 11.6만 건, 중원대 학사 DB(주민번호·계좌), 유원대 학습시스템 침해. 교육부는 해외 IP 차단 권고.]]></description>
-</item>
-<item>
-<title>🇰🇷 🏥 INC 랜섬, GC녹십자 신약 개발자료 1.72TB 탈취 주장(미확인)</title>
-<link>https://it.chosun.com/news/articleView.html?idxno=3000000004249</link>
-<guid isPermaLink="false">https://it.chosun.com/news/articleView.html?idxno=3000000004249</guid>
-<pubDate>Mon, 28 Dec 2026 11:09:22 +0900</pubDate>
-<category>IT조선</category>
-<description><![CDATA[INC 랜섬이 알리글로·한미약품 공동개발 신약 등 239만 파일 탈취 주장(1/10 공개 예고). GC녹십자는 사실관계 확인 중.]]></description>
 </item>
 </channel>
 </rss>
