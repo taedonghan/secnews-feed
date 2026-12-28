@@ -4,8 +4,24 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Mon, 28 Dec 2026 14:10:09 +0900</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 14:39:24 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇮🇳 🏦 인도 국영·민간은행 10곳 연쇄 AI 해킹…133억 원 무단이체 피해</title>
+<link>https://www.newspim.com/news/view/20261228000725</link>
+<guid isPermaLink="false">https://www.newspim.com/news/view/20261228000725</guid>
+<pubDate>Mon, 28 Dec 2026 14:39:25 +0900</pubDate>
+<category>뉴스핌</category>
+<description><![CDATA[뱅크오브마하라슈트라 OTP 우회 1,113건(약 133억 원) 피해, SBI·액시스·뱅크오브인디아 등 정보 유출·서비스 중단.]]></description>
+</item>
+<item>
+<title>🇰🇷 🤖 프렌들리AI 해킹…고객 이메일·이름·API 키 메타정보 유출</title>
+<link>https://www.aitimes.com/news/articleView.html?idxno=218923</link>
+<guid isPermaLink="false">https://www.aitimes.com/news/articleView.html?idxno=218923</guid>
+<pubDate>Mon, 28 Dec 2026 14:39:24 +0900</pubDate>
+<category>AI타임스</category>
+<description><![CDATA[17일 오픈소스 취약점으로 침입. 비밀번호·API 키 원문·모델은 미유출이나 이메일·토큰 사용량 등 노출, 개보위 신고.]]></description>
+</item>
 <item>
 <title>🇰🇷 💳 [단독] ‘이스트포인트: 서울’ 참가자 1,008명 정보 유출…피싱 주의</title>
 <link>https://kpenews.com/View.aspx?No=4376571</link>
@@ -85,22 +101,6 @@
 <pubDate>Mon, 28 Dec 2026 10:39:32 +0900</pubDate>
 <category>한스경제</category>
 <description><![CDATA[출발지 IP 검증 우회로 누적 충전액·VIP등급·구매내역 유출에 이어 일부 이용자 접속 IP 추가 유출 공지.]]></description>
-</item>
-<item>
-<title>🌐 🏥 N0n, 의료기관·보험사 15곳 동시 폭로…환자·임직원 정보 탈취 주장</title>
-<link>https://www.ransomware.live/id/R2Vpc2luZ2VyQE4wbg</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/R2Vpc2luZ2VyQE4wbg</guid>
-<pubDate>Mon, 28 Dec 2026 10:39:31 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[美 가이징거·베트남 175병원(9,948명)·AG보험·BIG 등 15곳 등재, 환자·포털 계정 탈취 주장(미확인, 마감 12/31 UTC).]]></description>
-</item>
-<item>
-<title>🌐 🎓 ‘네이처’ 출판사 스프링거 네이처, 사이버 사고로 논문 열람·투고 차질</title>
-<link>https://www.dailysecu.com/news/articleView.html?idxno=210542</link>
-<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210542</guid>
-<pubDate>Mon, 28 Dec 2026 10:24:29 +0900</pubDate>
-<category>데일리시큐</category>
-<description><![CDATA[24일 사고 징후 확인 후 시스템 선제 차단으로 네이처·스프링거링크 등 장애 발생. 연구 기록 피해 증거는 없으며 이번 주 단계적 복구.]]></description>
 </item>
 </channel>
 </rss>
