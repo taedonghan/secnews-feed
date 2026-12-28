@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Mon, 28 Dec 2026 11:09:22 +0900</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 11:54:27 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🎓 충북 대학 3곳(극동·중원·유원대) 연쇄 해킹…주민번호·계좌 등 유출 추정</title>
+<link>http://news.mbccb.co.kr/home/sub.php?menukey=61&amp;mod=view&amp;RECEIVE_DATE=20261228&amp;SEQUENCE=0112</link>
+<guid isPermaLink="false">http://news.mbccb.co.kr/home/sub.php?menukey=61&amp;mod=view&amp;RECEIVE_DATE=20261228&amp;SEQUENCE=0112</guid>
+<pubDate>Mon, 28 Dec 2026 11:54:27 +0900</pubDate>
+<category>MBC충북</category>
+<description><![CDATA[극동대 입시·생활관 약 11.6만 건, 중원대 학사 DB(주민번호·계좌), 유원대 학습시스템 침해. 교육부는 해외 IP 차단 권고.]]></description>
+</item>
 <item>
 <title>🇰🇷 🏥 INC 랜섬, GC녹십자 신약 개발자료 1.72TB 탈취 주장(미확인)</title>
 <link>https://it.chosun.com/news/articleView.html?idxno=3000000004249</link>
@@ -93,14 +101,6 @@
 <pubDate>Mon, 28 Dec 2026 06:39:35 +0900</pubDate>
 <category>데일리시큐</category>
 <description><![CDATA[23일 침입 정황을 알렸던 웹젠 글로벌 ‘뮤 온라인’에서 일부 이용자의 계정 아이디·이메일 유출이 25일 공식 확인됐습니다. 비밀번호·인증토큰·결제정보 유출 증거는 없고 피해 규모는 미공개입니다.]]></description>
-</item>
-<item>
-<title>🇰🇷 🏢 커피 거래 플랫폼 티피카, 고객정보 2,101건 유출…종료된 위탁사 해킹</title>
-<link>https://www.dailysecu.com/news/articleView.html?idxno=210539</link>
-<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210539</guid>
-<pubDate>Mon, 28 Dec 2026 06:39:34 +0900</pubDate>
-<category>데일리시큐</category>
-<description><![CDATA[한국 법인도 운영하는 글로벌 커피 직거래 플랫폼 티피카가 7월 계약 종료된 이전 위탁업체(애자일웨어) 해킹으로 미파기 고객정보 2,101건이 유출됐습니다. 매장명·성명·연락처·주소·VAT·EORI 등이 포함됐습니다.]]></description>
 </item>
 </channel>
 </rss>
