@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Wed, 30 Dec 2026 08:10:13 +0900</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 08:24:20 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🏭 [후속] 삼성그룹 1TB 탈취 주장 ‘하이플록’, 한 달 만에 일부 자료 공개 주장</title>
+<link>https://www.dailysecu.com/news/articleView.html?idxno=210593</link>
+<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210593</guid>
+<pubDate>Wed, 30 Dec 2026 08:24:20 +0900</pubDate>
+<category>데일리시큐</category>
+<description><![CDATA[하이플록이 29일 다크웹에 삼성 관련 일부 자료 공개 게시물을 올리고 협상 요구(해외 8개국 언급). 실제 데이터 진위와 피해 범위는 미확인.]]></description>
+</item>
 <item>
 <title>🇹🇼 🏭 [후속] 어드밴텍, 한국 고객 개인정보 실제 유출 확인</title>
 <link>https://www.epnc.co.kr/news/articleView.html?idxno=411936</link>
@@ -93,14 +101,6 @@
 <pubDate>Wed, 30 Dec 2026 01:09:31 +0900</pubDate>
 <category>PaperCut</category>
 <description><![CDATA[실제 표적 공격이 확인된 PaperCut NG·MF의 보안 패치(26.0.8·25.0.15)가 배포됐다. CVE-2026-160619·160620(CVSS 9.2) 등 취약점 7건이 공개됐으며 24.x 이하는 26.0.8로 업그레이드해야 한다.]]></description>
-</item>
-<item>
-<title>🇨🇳 💻 日 금융권 외주 IT사 Dalian BJB, ‘Shiba’ 해킹 주장(미확인)</title>
-<link>https://www.ransomware.live/id/RGFsaWFuIEJKQiBJbmZvdGVjaCBDb0BTaGliYQ</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/RGFsaWFuIEJKQiBJbmZvdGVjaCBDb0BTaGliYQ</guid>
-<pubDate>Wed, 30 Dec 2026 00:39:23 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[일본 주요 은행·보험·증권사 보고서를 제작하는 중국 IT사 Dalian BJB(직원 약 800명)가 Shiba 유출 사이트에 등재됐다. 탈취 규모·공식 확인은 없다.]]></description>
 </item>
 </channel>
 </rss>
