@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Tue, 29 Dec 2026 21:24:27 +0900</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 21:54:25 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇺🇸 💻 CISA, SonicWall·Movable Type·Rocket SW 실제 악용 경고</title>
+<link>https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html</guid>
+<pubDate>Tue, 29 Dec 2026 21:54:25 +0900</pubDate>
+<category>The Hacker News</category>
+<description><![CDATA[CVE-2026-152654(CVSS 9.8) 등 3건 KEV 등재. 실제 악용 확인, 12월 31일까지 패치·계정교체 권고.]]></description>
+</item>
 <item>
 <title>🇸🇬 🏢 싱가포르 풀스, 이용자 약 49만4천명 정보 유출</title>
 <link>https://www.channelnewsasia.com/singapore/singapore-pools-cybersecurity-data-leak-6741356</link>
@@ -93,14 +101,6 @@
 <pubDate>Tue, 29 Dec 2026 18:09:36 +0900</pubDate>
 <category>경향신문</category>
 <description><![CDATA[14일 9,700건 유출 닷새 만인 19일 대량 조회 공격으로 여권번호·국적·생년월일·체류자격 등 2만4,000건이 추가 유출됐다. 체류만료일 조회 중단, 난민·범죄피해자 신원 노출 우려.]]></description>
-</item>
-<item>
-<title>🇰🇷 🎮 네오위즈 피망, 클라우드 접근 키 악용으로 개인정보 유출</title>
-<link>https://www.boannews.com/news/articleView.html?idxno=148333</link>
-<guid isPermaLink="false">https://www.boannews.com/news/articleView.html?idxno=148333</guid>
-<pubDate>Tue, 29 Dec 2026 18:09:35 +0900</pubDate>
-<category>보안뉴스</category>
-<description><![CDATA[지난 10일경 클라우드 접근 키 악용 침입으로 회원번호·CI·DI가 유출됐다(과거·탈퇴 계정 포함 가능, 비밀번호·결제정보 미유출). 11일 차단 후 18일 만에 공지 지연 사과.]]></description>
 </item>
 </channel>
 </rss>
