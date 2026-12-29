@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Wed, 30 Dec 2026 00:39:22 +0900</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 01:09:31 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🌐 💻 [후속] PaperCut NG·MF 긴급 패치 배포…CVSS 9.2 연쇄 RCE 취약점 공개</title>
+<link>https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/</link>
+<guid isPermaLink="false">https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/</guid>
+<pubDate>Wed, 30 Dec 2026 01:09:31 +0900</pubDate>
+<category>PaperCut</category>
+<description><![CDATA[실제 표적 공격이 확인된 PaperCut NG·MF의 보안 패치(26.0.8·25.0.15)가 배포됐다. CVE-2026-160619·160620(CVSS 9.2) 등 취약점 7건이 공개됐으며 24.x 이하는 26.0.8로 업그레이드해야 한다.]]></description>
+</item>
 <item>
 <title>🇨🇳 💻 日 금융권 외주 IT사 Dalian BJB, ‘Shiba’ 해킹 주장(미확인)</title>
 <link>https://www.ransomware.live/id/RGFsaWFuIEJKQiBJbmZvdGVjaCBDb0BTaGliYQ</link>
@@ -93,14 +101,6 @@
 <pubDate>Tue, 29 Dec 2026 20:09:37 +0900</pubDate>
 <category>Ransomware.live</category>
 <description><![CDATA[회계·법무 등 전문 서비스 기업용 결제·금융 플랫폼 QuickFee의 50MB(6만여 건) 정보 탈취를 주장했으나 회사 측 공식 확인은 없습니다.]]></description>
-</item>
-<item>
-<title>🇸🇬 🏥 싱가포르 Action for AIDS, 익명 검사 정보 탈취 협박 메일 수신</title>
-<link>https://www.channelnewsasia.com/singapore/action-aids-singapore-receives-ransom-demand-over-alleged-data-breach-6741216</link>
-<guid isPermaLink="false">https://www.channelnewsasia.com/singapore/action-aids-singapore-receives-ransom-demand-over-alleged-data-breach-6741216</guid>
-<pubDate>Tue, 29 Dec 2026 20:09:36 +0900</pubDate>
-<category>CNA</category>
-<description><![CDATA[익명·이동식 검사 등록 시스템 데이터 탈취 주장과 함께 몸값 요구를 받아 경찰·감염병청·보건부에 신고하고 진위 조사 및 이용자 통지에 나섰습니다.]]></description>
 </item>
 </channel>
 </rss>
