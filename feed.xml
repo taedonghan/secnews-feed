@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Tue, 29 Dec 2026 14:24:34 +0900</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 14:54:22 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🛒 팔도도 콜센터 대행사 해킹 피해…10개사 총 2만4천여 건 유출 확인</title>
+<link>https://www.etnews.com/20261229000350</link>
+<guid isPermaLink="false">https://www.etnews.com/20261229000350</guid>
+<pubDate>Tue, 29 Dec 2026 14:54:22 +0900</pubDate>
+<category>전자신문</category>
+<description><![CDATA[매트릭스클라우드 침해로 동원F&B·오뚜기에 이어 팔도 고객 225명 포함. 음성콜백 고객사 10곳서 전화번호·통화 날짜만 유출.]]></description>
+</item>
 <item>
 <title>🇰🇷 🏦 토스증권, 임직원·개인 거래처 997명 정보 유출…외부 공개 설문 오연결</title>
 <link>https://www.mt.co.kr/stock/2026/12/29/2026122910525239134</link>
@@ -93,14 +101,6 @@
 <pubDate>Tue, 29 Dec 2026 11:54:51 +0900</pubDate>
 <category>연합뉴스</category>
 <description><![CDATA[12월 24일 관리자 계정 탈취로 고객 이메일·사용자명·비밀번호와 인증키 유출 정황이 확인됐다. 카카오엔터프라이즈는 해독 정황 비밀번호를 초기화하고 기존 인증정보를 교체 중이다.]]></description>
-</item>
-<item>
-<title>🇰🇷 🛒 오뚜기·오뚜기라면도 콜센터 대행사 해킹으로 1,621건 유출</title>
-<link>https://www.kdfnews.com/news/articleView.html?idxno=192855</link>
-<guid isPermaLink="false">https://www.kdfnews.com/news/articleView.html?idxno=192855</guid>
-<pubDate>Tue, 29 Dec 2026 11:24:31 +0900</pubDate>
-<category>한국면세뉴스</category>
-<description><![CDATA[동원F&B와 같은 매트릭스클라우드 해킹(25일)으로 오뚜기 1,023건·오뚜기라면 598건의 전화번호·통화일·식별번호가 유출(이름·녹음 제외). KISA 신고·문자 통지 진행.]]></description>
 </item>
 </channel>
 </rss>
