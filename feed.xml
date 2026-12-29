@@ -4,8 +4,24 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Tue, 29 Dec 2026 18:09:35 +0900</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 18:24:32 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🏥 아이디병원, 온라인 상담 게시판 개인정보 유출…첨부파일 포함</title>
+<link>https://now-hacked.com/incidents/87411</link>
+<guid isPermaLink="false">https://now-hacked.com/incidents/87411</guid>
+<pubDate>Tue, 29 Dec 2026 18:24:33 +0900</pubDate>
+<category>1코노미뉴스</category>
+<description><![CDATA[7일 상담 정보 일부가 외부로 전송된 것을 확인했고, 24일 외부인이 자료 확보 주장 메일을 보냈다. 이름·번호·이메일·상담 부위·내용·첨부파일이 유출됐으며 인원은 미공개.]]></description>
+</item>
+<item>
+<title>🇰🇷 🏛️ [후속] 법무부 출입국 홈페이지 3곳 해킹…약 39만8,000건 유출 추정</title>
+<link>https://www.edaily.co.kr/News/Read?newsId=04962646645683440&amp;mediaCodeNo=257&amp;utm_source=naver&amp;utm_medium=referral&amp;utm_campaign=news_syndication&amp;utm_content=original_article</link>
+<guid isPermaLink="false">https://www.edaily.co.kr/News/Read?newsId=04962646645683440&amp;mediaCodeNo=257&amp;utm_source=naver&amp;utm_medium=referral&amp;utm_campaign=news_syndication&amp;utm_content=original_article</guid>
+<pubDate>Tue, 29 Dec 2026 18:24:32 +0900</pubDate>
+<category>이데일리</category>
+<description><![CDATA[법무부 분석 결과 K-ETA·비자포털·하이코리아 3곳에서 외국인 정보 약 39만8,000건이 유출된 것으로 추정됐다. 비자포털 35만2,000건, 하이코리아 3만4,000건, K-ETA 1만2,000건.]]></description>
+</item>
 <item>
 <title>🇯🇵 🏛️ [후속] 日 전자정부 해킹 여파 해 넘긴다…GSS 파일공유 6만1,000건 추가 유출 우려</title>
 <link>https://www.itdaily.kr/news/articleView.html?idxno=244044</link>
@@ -85,22 +101,6 @@
 <pubDate>Tue, 29 Dec 2026 17:10:12 +0900</pubDate>
 <category>코리아포스트</category>
 <description><![CDATA[사이버 공격으로 고객 약 8만5천 명의 이름·이메일·전화번호·계정번호(약 2천 명은 주소 포함)가 무단 열람됐다. 카드·비밀번호는 제외됐으며 키위세이버 운용사 부스터도 별도 침해를 확인했다.]]></description>
-</item>
-<item>
-<title>🇰🇷 🛒 [후속] 매트릭스클라우드 침입 원인은 SQL 인젝션…에이피알도 연관 확인</title>
-<link>https://www.yna.co.kr/view/AKR20261229151900030</link>
-<guid isPermaLink="false">https://www.yna.co.kr/view/AKR20261229151900030</guid>
-<pubDate>Tue, 29 Dec 2026 17:10:11 +0900</pubDate>
-<category>연합뉴스</category>
-<description><![CDATA[매트릭스클라우드가 25일 SQL 인젝션 침입으로 10개사 2만4천여 건 유출을 사과했다. 뷰티사 에이피알도 연관성을 인정했고, 아직 드러나지 않은 피해가 1만7천 건 이상 남아 있다.]]></description>
-</item>
-<item>
-<title>🇰🇷 🛒 에이피알, 메디큐브 등 4개 브랜드 고객 개인정보 유출 가능성</title>
-<link>https://www.yna.co.kr/view/AKR20261229141100030</link>
-<guid isPermaLink="false">https://www.yna.co.kr/view/AKR20261229141100030</guid>
-<pubDate>Tue, 29 Dec 2026 16:24:18 +0900</pubDate>
-<category>연합뉴스</category>
-<description><![CDATA[외부 고객상담 연동 인증정보 유출로 24일 비정상 접근 확인. 메디큐브·에이프릴스킨·포맨트·NDY 이름·연락처·주소·상담 내용 등 11종 노출 우려(실제 유출 조사 중).]]></description>
 </item>
 </channel>
 </rss>
