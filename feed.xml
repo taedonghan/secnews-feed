@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Tue, 29 Dec 2026 15:54:41 +0900</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 16:09:38 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🛒 매일유업도 콜센터 대행사 해킹 피해…전화번호 1,711개 유출</title>
+<link>https://www.etoday.co.kr/news/view/2666504</link>
+<guid isPermaLink="false">https://www.etoday.co.kr/news/view/2666504</guid>
+<pubDate>Tue, 29 Dec 2026 16:09:38 +0900</pubDate>
+<category>이투데이</category>
+<description><![CDATA[매트릭스클라우드 해킹으로 매일유업 고객 전화번호·통화 식별번호·통화 날짜 1,711건이 유출(이름·주소·상담 내용·녹음 음성 미포함). 침입 차단·KISA 신고 및 개별 안내 진행.]]></description>
+</item>
 <item>
 <title>🇰🇷 💻 [후속] LG CNS, 조사 중 또 침해…두 사고 연계성 확인 중</title>
 <link>https://www.hani.co.kr/arti/economy/it/1294178.html</link>
@@ -93,14 +101,6 @@
 <pubDate>Tue, 29 Dec 2026 12:39:20 +0900</pubDate>
 <category>더구루</category>
 <description><![CDATA[외부 계정정보 악용 크리덴셜 스터핑으로 미이용자 계정까지 무단 생성. 전 웹 로그인 2단계 인증 의무화.]]></description>
-</item>
-<item>
-<title>🌐 🏭 ‘더 젠틀맨’, TSMC·AMD·ASE·앰코 등 8개 반도체사 해킹 주장</title>
-<link>https://it.chosun.com/news/articleView.html?idxno=3000000004339</link>
-<guid isPermaLink="false">https://it.chosun.com/news/articleView.html?idxno=3000000004339</guid>
-<pubDate>Tue, 29 Dec 2026 12:39:19 +0900</pubDate>
-<category>IT조선</category>
-<description><![CDATA[랜섬웨어 조직이 IBM·SPIL 등 8곳을 명단에 올려 열흘 뒤 공개 예고. 실제 피해·국내 사업장 영향은 미확인.]]></description>
 </item>
 </channel>
 </rss>
