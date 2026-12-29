@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Wed, 30 Dec 2026 07:54:26 +0900</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 08:10:13 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇹🇼 🏭 [후속] 어드밴텍, 한국 고객 개인정보 실제 유출 확인</title>
+<link>https://www.epnc.co.kr/news/articleView.html?idxno=411936</link>
+<guid isPermaLink="false">https://www.epnc.co.kr/news/articleView.html?idxno=411936</guid>
+<pubDate>Wed, 30 Dec 2026 08:10:13 +0900</pubDate>
+<category>테크월드</category>
+<description><![CDATA[17일 본사 CRM 침해로 국내 고객 성명·이메일·사업자등록증 정보·주문 내역 유출. 23일 본사 인정 후 27일 통지로 열흘 지연 논란.]]></description>
+</item>
 <item>
 <title>🌐 💻 mailcow SOGo 취약점(CVE-2026-160795) 실제 악용…전체 메일함 노출 위험</title>
 <link>https://orca.security/resources/blog/actively-exploited-sogo-flaw-in-mailcow-exposes-every-mailbox-on-the-server-cve-2026-160795/</link>
@@ -93,14 +101,6 @@
 <pubDate>Wed, 30 Dec 2026 00:39:23 +0900</pubDate>
 <category>Ransomware.live</category>
 <description><![CDATA[일본 주요 은행·보험·증권사 보고서를 제작하는 중국 IT사 Dalian BJB(직원 약 800명)가 Shiba 유출 사이트에 등재됐다. 탈취 규모·공식 확인은 없다.]]></description>
-</item>
-<item>
-<title>🇺🇸 🏭 美 상수도기관 Southwest Water, ‘Booba Project’ 73GB 탈취 주장(미확인)</title>
-<link>https://www.ransomware.live/id/U291dGh3ZXN0IFdhdGVyIEF1dGhvcml0eUBCb29iYSBQcm9qZWN0</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/U291dGh3ZXN0IFdhdGVyIEF1dGhvcml0eUBCb29iYSBQcm9qZWN0</guid>
-<pubDate>Wed, 30 Dec 2026 00:39:22 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[랜섬웨어 그룹 Booba Project가 미 상수도 공공 유틸리티 Southwest Water Authority(swwater.com)에서 73GB 탈취를 주장했다. 공식 확인은 없다.]]></description>
 </item>
 </channel>
 </rss>
