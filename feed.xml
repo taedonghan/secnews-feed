@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Tue, 29 Dec 2026 20:39:40 +0900</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 21:09:29 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇳🇴 🏭 노르웨이 수력발전 Sira-Kvina, Sanguis SCADA 접근 주장(미확인)</title>
+<link>https://www.ransomware.live/id/U0lSQSBLVklOQUBTYW5ndWlz</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/U0lSQSBLVklOQUBTYW5ndWlz</guid>
+<pubDate>Tue, 29 Dec 2026 21:09:29 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[신생 그룹 Sanguis가 수력발전소 9곳·터빈 16기의 운영 SCADA DB 접근 및 69.1MB(17만2,591건) 수집을 주장. 공식 확인은 아직 없음.]]></description>
+</item>
 <item>
 <title>🇨🇴 🏢 콜롬비아 자동차그룹 Marcali, Rhysida 393GB 탈취 주장(미확인)</title>
 <link>https://www.ransomware.live/id/TWFyY2FsaUByaHlzaWRh</link>
@@ -93,14 +101,6 @@
 <pubDate>Tue, 29 Dec 2026 17:54:38 +0900</pubDate>
 <category>서울신문</category>
 <description><![CDATA[12월 14일 오후 1시 우리FIS가 공격 시도를 탐지했으나 12시간 뒤 1만4,175명 정보가 유출됐다. 금보원 요청 후 해외 IP 차단까지 6시간, 포털 중단까지 40시간, 통지까지 60시간 걸렸다.]]></description>
-</item>
-<item>
-<title>🇰🇷 🛒 삼양사도 콜센터 대행사 해킹 피해…식품업계 5사 유출 확산</title>
-<link>https://www.fnnews.com/news/202612291727463593</link>
-<guid isPermaLink="false">https://www.fnnews.com/news/202612291727463593</guid>
-<pubDate>Tue, 29 Dec 2026 17:54:37 +0900</pubDate>
-<category>파이낸셜뉴스</category>
-<description><![CDATA[매트릭스클라우드 해킹으로 동원F&B·오뚜기·팔도·매일유업에 이어 삼양사도 고객 전화번호 유출을 통보받았다. 전체 2만4,000여 건 중 미공개 물량이 1만7,000건 이상 남아 있다.]]></description>
 </item>
 </channel>
 </rss>
