@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Wed, 30 Dec 2026 02:39:19 +0900</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 05:09:31 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇺🇸 🏛️ 美 마이애미 관광청, Rhysida ERP·메일 탈취 주장(미확인)</title>
+<link>https://www.ransomware.live/id/R3JlYXRlciBNaWFtaSBDb252ZW50aW9uICYgVmlzaXRvcnMgQnVyZWF1QHJoeXNpZGE</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/R3JlYXRlciBNaWFtaSBDb252ZW50aW9uICYgVmlzaXRvcnMgQnVyZWF1QHJoeXNpZGE</guid>
+<pubDate>Wed, 30 Dec 2026 05:09:31 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[랜섬웨어 그룹 Rhysida가 그레이터 마이애미 컨벤션·관광청(GMCVB)의 메일함 1.7만 건과 Sage 300 ERP·송장·수표 DB 탈취를 주장했다. 공식 확인은 없으며 공개 시한은 1월 5일이다.]]></description>
+</item>
 <item>
 <title>🇺🇸 🏛️ 美 퀴놀트 원주민 부족정부, Rhysida 1.25TB 탈취 주장(미확인)</title>
 <link>https://www.ransomware.live/id/UXVpbmF1bHQgSW5kaWFuIE5hdGlvbkByaHlzaWRh</link>
@@ -93,14 +101,6 @@
 <pubDate>Tue, 29 Dec 2026 20:39:41 +0900</pubDate>
 <category>Ransomware.live</category>
 <description><![CDATA[고객 DB(성명·주민번호·연락처·금융정보), 임직원 급여·재무자료 등 393.48GB(69만여 파일) 탈취를 주장하며 내년 1월 5일 공개를 예고했습니다.]]></description>
-</item>
-<item>
-<title>🇰🇷 🛒 글로우픽, 기존 해킹과 별개로 8만3,858명 개인정보 추가 유출</title>
-<link>https://www.dailysecu.com/news/articleView.html?idxno=210590</link>
-<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210590</guid>
-<pubDate>Tue, 29 Dec 2026 20:39:40 +0900</pubDate>
-<category>데일리시큐</category>
-<description><![CDATA[프로필·API 접근통제 취약점으로 2021년부터 이름·전화번호·주소 등이 자동 수집돼 8만3,858명 유출이 확인됐고 5만203명 추가 피해 가능성이 있습니다.]]></description>
 </item>
 </channel>
 </rss>
