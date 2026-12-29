@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Wed, 30 Dec 2026 06:39:19 +0900</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 07:09:18 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🌐 🏢 Blend Hotels and Resorts, ‘M3rx’ 512GB 탈취 주장(미확인)</title>
+<link>https://www.ransomware.live/id/YmxlbmRyZXNvcnRzLmNvbUBtM3J4</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/YmxlbmRyZXNvcnRzLmNvbUBtM3J4</guid>
+<pubDate>Wed, 30 Dec 2026 07:09:18 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[랜섬웨어 그룹 M3rx가 리조트 운영사 Blend Hotels and Resorts(blendresorts.com)의 데이터 512GB(파일 68만여 개) 탈취를 주장했다. 공식 확인이나 구체적 유출 항목 설명은 없다.]]></description>
+</item>
 <item>
 <title>🇸🇬 🏥 싱가포르 최대 민간병원 그룹 IHH 헬스케어 해킹…일부 온라인 서비스 중단</title>
 <link>https://www.ddaily.co.kr/page/view/2026123006364592235</link>
@@ -93,14 +101,6 @@
 <pubDate>Wed, 30 Dec 2026 00:24:50 +0900</pubDate>
 <category>Ransomware.live</category>
 <description><![CDATA[랜섬웨어 그룹 Booba Project가 미 버지니아주 갤럭스 경찰서(galaxva.com)에서 24GB 데이터 탈취를 주장했다. 공식 확인은 없다.]]></description>
-</item>
-<item>
-<title>🇺🇸 💻 구글, 클라우드 테스트 환경 해킹으로 ‘Gemini 4’ 모델 2종 코드 유출</title>
-<link>https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/</link>
-<guid isPermaLink="false">https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/</guid>
-<pubDate>Tue, 29 Dec 2026 23:39:33 +0900</pubDate>
-<category>Google Security Blog</category>
-<description><![CDATA[12월 24~25일 직원 자격증명 취약점이 악용돼 Gemini 4 Hydrogen·Carbon 코드 사본이 탈취됐다. 접근을 차단했고 고객·학습 데이터 피해와 모델 변조 정황은 없다.]]></description>
 </item>
 </channel>
 </rss>
