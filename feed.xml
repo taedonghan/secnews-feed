@@ -4,8 +4,24 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Tue, 29 Dec 2026 15:09:53 +0900</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 15:54:41 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 💻 [후속] LG CNS, 조사 중 또 침해…두 사고 연계성 확인 중</title>
+<link>https://www.hani.co.kr/arti/economy/it/1294178.html</link>
+<guid isPermaLink="false">https://www.hani.co.kr/arti/economy/it/1294178.html</guid>
+<pubDate>Tue, 29 Dec 2026 15:54:42 +0900</pubDate>
+<category>한겨레</category>
+<description><![CDATA[6일 클라우드PC 침해 민관합동조사 도중 19일 고객사 기술지원 시스템도 침해(18시간 뒤 인지)된 사실이 확인됐습니다. 과기정통부가 두 침해의 연계성을 조사 중이며 투썸플레이스 임직원 정보가 유출됐습니다.]]></description>
+</item>
+<item>
+<title>🇰🇷 📡 국가도메인 등록대행 아이네임즈 해킹·디도스…파일 212건 유출</title>
+<link>https://byline.network/?p=9004111222633728</link>
+<guid isPermaLink="false">https://byline.network/?p=9004111222633728</guid>
+<pubDate>Tue, 29 Dec 2026 15:54:41 +0900</pubDate>
+<category>바이라인네트워크</category>
+<description><![CDATA[11월 12일 상담게시판 취약점으로 사업자등록증·계좌·고객정보 등 파일 212건이 유출됐고, 12월 16일 디도스 공격과 21일 폼메일 장애가 잇따랐습니다.]]></description>
+</item>
 <item>
 <title>🇰🇷 🎓 [후속] RISS 해킹 피해 55만 명 확인…웹 셸 악용·중국발 추정</title>
 <link>https://www.nocutnews.co.kr/news/6628515</link>
@@ -85,22 +101,6 @@
 <pubDate>Tue, 29 Dec 2026 12:39:19 +0900</pubDate>
 <category>IT조선</category>
 <description><![CDATA[랜섬웨어 조직이 IBM·SPIL 등 8곳을 명단에 올려 열흘 뒤 공개 예고. 실제 피해·국내 사업장 영향은 미확인.]]></description>
-</item>
-<item>
-<title>🇸🇬 🏦 싱가포르 Endowus 고객 정보 유출…보안업체 나이트폴 해킹 여파</title>
-<link>https://www.channelnewsasia.com/singapore/endowus-data-breach-personal-information-funds-6740586</link>
-<guid isPermaLink="false">https://www.channelnewsasia.com/singapore/endowus-data-breach-personal-information-funds-6740586</guid>
-<pubDate>Tue, 29 Dec 2026 12:09:25 +0900</pubDate>
-<category>CNA</category>
-<description><![CDATA[보안업체 나이트폴 해킹 여파로 12월 24일 공격자가 내부 문서 저장소에서 고객 이름·이메일·중개 계좌번호·투자금 등이 담긴 파일을 내려받았다(계정 침해 및 비밀번호·OTP 유출 없음). MAS·PDPC에 신고됐다.]]></description>
-</item>
-<item>
-<title>🇰🇷 🎓 학술연구정보서비스(RISS) 해킹…이름·비밀번호·주소 등 유출</title>
-<link>https://www.yna.co.kr/view/AKR20261229090900530</link>
-<guid isPermaLink="false">https://www.yna.co.kr/view/AKR20261229090900530</guid>
-<pubDate>Tue, 29 Dec 2026 12:09:24 +0900</pubDate>
-<category>연합뉴스</category>
-<description><![CDATA[12월 24일 악성코드 삽입으로 RISS 회원·소셜 로그인 정보(이름·ID·비밀번호·주소·연락처·생년월일 등)가 유출됐다. 한국교육학술정보원은 IP 차단·악성코드 삭제 후 24시간 모니터링 중이다.]]></description>
 </item>
 </channel>
 </rss>
