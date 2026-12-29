@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Tue, 29 Dec 2026 09:39:43 +0900</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 11:24:31 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🛒 오뚜기·오뚜기라면도 콜센터 대행사 해킹으로 1,621건 유출</title>
+<link>https://www.kdfnews.com/news/articleView.html?idxno=192855</link>
+<guid isPermaLink="false">https://www.kdfnews.com/news/articleView.html?idxno=192855</guid>
+<pubDate>Tue, 29 Dec 2026 11:24:31 +0900</pubDate>
+<category>한국면세뉴스</category>
+<description><![CDATA[동원F&B와 같은 매트릭스클라우드 해킹(25일)으로 오뚜기 1,023건·오뚜기라면 598건의 전화번호·통화일·식별번호가 유출(이름·녹음 제외). KISA 신고·문자 통지 진행.]]></description>
+</item>
 <item>
 <title>🇺🇸 🏦 Paradox 랜섬웨어, 글로벌 사모펀드 KKR 144.54GB 탈취 주장(미확인)</title>
 <link>https://www.ransomware.live/id/S0tSQFBhcmFkb3g</link>
@@ -93,14 +101,6 @@
 <pubDate>Tue, 29 Dec 2026 00:24:27 +0900</pubDate>
 <category>데일리시큐</category>
 <description><![CDATA[콜센터 솔루션사 매트릭스클라우드가 웹 취약점 침해로 전화번호 포함 녹음 파일명 유출을 공식 인정했습니다. 삼성화재·재외동포청·라인야후 등 고객사의 추가 피해 여부는 미확인입니다.]]></description>
-</item>
-<item>
-<title>🌐 💻 🇰🇷 🏭 [후속] 삼성전자 1,625건 유출, 협력사 ‘클루커스’ 인증서 탈취로 확인</title>
-<link>https://byline.network/?p=9004111222633651</link>
-<guid isPermaLink="false">https://byline.network/?p=9004111222633651</guid>
-<pubDate>Mon, 28 Dec 2026 21:24:57 +0900</pubDate>
-<category>바이라인네트워크</category>
-<description><![CDATA[삼성전자 DS 협력사 해킹의 피해사는 클라우드 기업 클루커스로 확인됐다. 클루커스 저장소에서 탈취된 인증서로 MS 엔트라 ID·셰어포인트에 침입해 녹스미팅 장애 내역 1,625건이 유출됐으며, 개보위는 수탁사 감독 기준 고시·지침이 없다고 밝혔다.]]></description>
 </item>
 </channel>
 </rss>
