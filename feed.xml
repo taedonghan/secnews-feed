@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Wed, 30 Dec 2026 01:09:31 +0900</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 02:39:19 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇺🇸 🏛️ 美 퀴놀트 원주민 부족정부, Rhysida 1.25TB 탈취 주장(미확인)</title>
+<link>https://www.ransomware.live/id/UXVpbmF1bHQgSW5kaWFuIE5hdGlvbkByaHlzaWRh</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/UXVpbmF1bHQgSW5kaWFuIE5hdGlvbkByaHlzaWRh</guid>
+<pubDate>Wed, 30 Dec 2026 02:39:19 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[랜섬웨어 그룹 Rhysida가 미 워싱턴주 Quinault Indian Nation의 파일 71만여 개(1.25TB) 탈취를 주장했다. 법원 사건·재무·치과 진료·경찰 바디캠·SSN 포함 주장이 담겼으며 공개 시한은 1월 5일이다.]]></description>
+</item>
 <item>
 <title>🌐 💻 [후속] PaperCut NG·MF 긴급 패치 배포…CVSS 9.2 연쇄 RCE 취약점 공개</title>
 <link>https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/</link>
@@ -93,14 +101,6 @@
 <pubDate>Tue, 29 Dec 2026 20:39:40 +0900</pubDate>
 <category>데일리시큐</category>
 <description><![CDATA[프로필·API 접근통제 취약점으로 2021년부터 이름·전화번호·주소 등이 자동 수집돼 8만3,858명 유출이 확인됐고 5만203명 추가 피해 가능성이 있습니다.]]></description>
-</item>
-<item>
-<title>🇦🇺 💳 호주 결제사 QuickFee, 랜섬웨어 ‘Syntax’ 해킹 주장(미확인)</title>
-<link>https://www.ransomware.live/id/UXVpY2tGZWVAU3ludGF4</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/UXVpY2tGZWVAU3ludGF4</guid>
-<pubDate>Tue, 29 Dec 2026 20:09:37 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[회계·법무 등 전문 서비스 기업용 결제·금융 플랫폼 QuickFee의 50MB(6만여 건) 정보 탈취를 주장했으나 회사 측 공식 확인은 없습니다.]]></description>
 </item>
 </channel>
 </rss>
