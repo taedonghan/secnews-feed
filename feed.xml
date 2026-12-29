@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Tue, 29 Dec 2026 14:54:22 +0900</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 15:09:53 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🎓 [후속] RISS 해킹 피해 55만 명 확인…웹 셸 악용·중국발 추정</title>
+<link>https://www.nocutnews.co.kr/news/6628515</link>
+<guid isPermaLink="false">https://www.nocutnews.co.kr/news/6628515</guid>
+<pubDate>Tue, 29 Dec 2026 15:09:53 +0900</pubDate>
+<category>노컷뉴스</category>
+<description><![CDATA[활성 계정 55만 개 정보 18개 항목 유출(비밀번호는 암호화). 24일 웹 셸 삽입 후 탈취, 교육부는 IP 기준 중국발(경유 가능)로 추정.]]></description>
+</item>
 <item>
 <title>🇰🇷 🛒 팔도도 콜센터 대행사 해킹 피해…10개사 총 2만4천여 건 유출 확인</title>
 <link>https://www.etnews.com/20261229000350</link>
@@ -93,14 +101,6 @@
 <pubDate>Tue, 29 Dec 2026 12:09:24 +0900</pubDate>
 <category>연합뉴스</category>
 <description><![CDATA[12월 24일 악성코드 삽입으로 RISS 회원·소셜 로그인 정보(이름·ID·비밀번호·주소·연락처·생년월일 등)가 유출됐다. 한국교육학술정보원은 IP 차단·악성코드 삭제 후 24시간 모니터링 중이다.]]></description>
-</item>
-<item>
-<title>🇰🇷 ☁️ [후속] 카카오클라우드, 이메일·비밀번호 유출 및 일부 해독 정황 확인</title>
-<link>https://www.yna.co.kr/view/AKR20261229086500017</link>
-<guid isPermaLink="false">https://www.yna.co.kr/view/AKR20261229086500017</guid>
-<pubDate>Tue, 29 Dec 2026 11:54:51 +0900</pubDate>
-<category>연합뉴스</category>
-<description><![CDATA[12월 24일 관리자 계정 탈취로 고객 이메일·사용자명·비밀번호와 인증키 유출 정황이 확인됐다. 카카오엔터프라이즈는 해독 정황 비밀번호를 초기화하고 기존 인증정보를 교체 중이다.]]></description>
 </item>
 </channel>
 </rss>
