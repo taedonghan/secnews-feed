@@ -4,8 +4,24 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Tue, 29 Dec 2026 23:39:33 +0900</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 00:24:50 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇪🇸 🏢 바르셀로나 사그라다 파밀리아, ‘Thegentlemen’ 피해 등재(미확인)</title>
+<link>https://www.ransomware.live/id/U2FncmFkYSBGYW3DrWxpYUB0aGVnZW50bGVtZW4</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/U2FncmFkYSBGYW3DrWxpYUB0aGVnZW50bGVtZW4</guid>
+<pubDate>Wed, 30 Dec 2026 00:24:51 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[연간 488만 명이 방문하는 스페인 사그라다 파밀리아 성당(sagradafamilia.org)이 Thegentlemen 유출 사이트에 등재됐다. 탈취 규모는 미기재, 공식 확인은 없다.]]></description>
+</item>
+<item>
+<title>🇺🇸 🏛️ 美 버지니아 갤럭스 경찰서, ‘Booba Project’ 24GB 탈취 주장(미확인)</title>
+<link>https://www.ransomware.live/id/R2FsYXggUG9saWNlIERlcHRAQm9vYmEgUHJvamVjdA</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/R2FsYXggUG9saWNlIERlcHRAQm9vYmEgUHJvamVjdA</guid>
+<pubDate>Wed, 30 Dec 2026 00:24:50 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[랜섬웨어 그룹 Booba Project가 미 버지니아주 갤럭스 경찰서(galaxva.com)에서 24GB 데이터 탈취를 주장했다. 공식 확인은 없다.]]></description>
+</item>
 <item>
 <title>🇺🇸 💻 구글, 클라우드 테스트 환경 해킹으로 ‘Gemini 4’ 모델 2종 코드 유출</title>
 <link>https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/</link>
@@ -85,22 +101,6 @@
 <pubDate>Tue, 29 Dec 2026 18:24:33 +0900</pubDate>
 <category>1코노미뉴스</category>
 <description><![CDATA[7일 상담 정보 일부가 외부로 전송된 것을 확인했고, 24일 외부인이 자료 확보 주장 메일을 보냈다. 이름·번호·이메일·상담 부위·내용·첨부파일이 유출됐으며 인원은 미공개.]]></description>
-</item>
-<item>
-<title>🇰🇷 🏛️ [후속] 법무부 출입국 홈페이지 3곳 해킹…약 39만8,000건 유출 추정</title>
-<link>https://www.edaily.co.kr/News/Read?newsId=04962646645683440&amp;mediaCodeNo=257&amp;utm_source=naver&amp;utm_medium=referral&amp;utm_campaign=news_syndication&amp;utm_content=original_article</link>
-<guid isPermaLink="false">https://www.edaily.co.kr/News/Read?newsId=04962646645683440&amp;mediaCodeNo=257&amp;utm_source=naver&amp;utm_medium=referral&amp;utm_campaign=news_syndication&amp;utm_content=original_article</guid>
-<pubDate>Tue, 29 Dec 2026 18:24:32 +0900</pubDate>
-<category>이데일리</category>
-<description><![CDATA[법무부 분석 결과 K-ETA·비자포털·하이코리아 3곳에서 외국인 정보 약 39만8,000건이 유출된 것으로 추정됐다. 비자포털 35만2,000건, 하이코리아 3만4,000건, K-ETA 1만2,000건.]]></description>
-</item>
-<item>
-<title>🇯🇵 🏛️ [후속] 日 전자정부 해킹 여파 해 넘긴다…GSS 파일공유 6만1,000건 추가 유출 우려</title>
-<link>https://www.itdaily.kr/news/articleView.html?idxno=244044</link>
-<guid isPermaLink="false">https://www.itdaily.kr/news/articleView.html?idxno=244044</guid>
-<pubDate>Tue, 29 Dec 2026 18:09:37 +0900</pubDate>
-<category>아이티데일리</category>
-<description><![CDATA[마이나포털 연계 2개 시스템 중단이 1월 4일 점검 후에도 연장된다. 디지털청은 28일 정부 공통 업무환경(GSS) 파일공유 서비스에서도 약 6만1,000건 유출 가능성을 추가 발표했다.]]></description>
 </item>
 </channel>
 </rss>
