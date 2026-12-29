@@ -4,8 +4,40 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Tue, 29 Dec 2026 13:12:23 +0900</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 13:39:24 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇺🇸 💻 Citrix CEM 클라우드 해킹…고객 데이터·자격증명 탈취</title>
+<link>https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html</guid>
+<pubDate>Tue, 29 Dec 2026 13:39:27 +0900</pubDate>
+<category>The Hacker News</category>
+<description><![CDATA[CVE-2026-90436(Axis 1.4) 악용으로 24일 고객 DB·백업이 탈취됨. 전 클라우드 고객에 비밀번호·토큰·인증서 교체 권고.]]></description>
+</item>
+<item>
+<title>🌐 💻 Lantern VPN 침해로 서명 키 노출…직접 다운로드 APK는 미교체</title>
+<link>https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html</guid>
+<pubDate>Tue, 29 Dec 2026 13:39:26 +0900</pubDate>
+<category>The Hacker News</category>
+<description><![CDATA[12월 침해로 안드로이드·리눅스·Spark 서명 키가 노출됨. 구글플레이는 교체했으나 직접 다운로드 APK는 구 키를 유지해 주의 필요.]]></description>
+</item>
+<item>
+<title>🌐 💻 [후속] HaloPSA 제로데이 ‘Halo2Shell’ 실제 악용 확인</title>
+<link>https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html</guid>
+<pubDate>Tue, 29 Dec 2026 13:39:25 +0900</pubDate>
+<category>The Hacker News</category>
+<description><![CDATA[미패치 자체 설치형 서버에서 실제 악용이 포착됨(호스팅은 패치 완료). IoC 공개와 함께 2.250.115·2.264.9 업데이트 및 침해 점검 권고.]]></description>
+</item>
+<item>
+<title>🌐 🎓 ‘네이처’ 발행 스프링거네이처, 사이버 공격 나흘째 접속 차질</title>
+<link>https://www.boannews.com/news/articleView.html?idxno=148303</link>
+<guid isPermaLink="false">https://www.boannews.com/news/articleView.html?idxno=148303</guid>
+<pubDate>Tue, 29 Dec 2026 13:39:24 +0900</pubDate>
+<category>보안뉴스</category>
+<description><![CDATA[24일 공격 탐지 후 500여 학술지와 논문 투고·심사 포털을 선제 차단해 오류 지속. 외부 전문가 조사 중이며 단계적 복구 예정.]]></description>
+</item>
 <item>
 <title>🇺🇸 🏛️ 美 와이오밍주, 연쇄 사이버 공격에 비상사태 선포</title>
 <link>https://www.boannews.com/news/articleView.html?idxno=148305</link>
@@ -69,38 +101,6 @@
 <pubDate>Tue, 29 Dec 2026 09:39:44 +0900</pubDate>
 <category>Ransomware.live</category>
 <description><![CDATA[신흥 그룹 Paradox가 12/29 KKR을 유출 사이트에 등재하고 144.54GB 탈취를 주장. 공개 시한 12/31 23:23 UTC, 피해 사실 미확인.]]></description>
-</item>
-<item>
-<title>🇰🇷 🏥 의협 이어 미소몰닷컴·메디스태프 연쇄 해킹…의료계 개인정보 줄줄이 유출</title>
-<link>https://www.hankyung.com/article/202612286992i</link>
-<guid isPermaLink="false">https://www.hankyung.com/article/202612286992i</guid>
-<pubDate>Tue, 29 Dec 2026 09:39:43 +0900</pubDate>
-<category>한국경제</category>
-<description><![CDATA[지난 23~24일 미소몰닷컴(GC메디아이, 3만여 곳)과 메디스태프(6.5만 명)도 침해돼 사업자·EMR·면허번호 등 유출. KISA 신고 및 조사 중.]]></description>
-</item>
-<item>
-<title>🇺🇸 💻 앤트로픽 클로드 데스크톱 앱, 키보드·마우스 등 136종 정보 무단 수집 논란</title>
-<link>https://www.yna.co.kr/view/AKR20261229013800091</link>
-<guid isPermaLink="false">https://www.yna.co.kr/view/AKR20261229013800091</guid>
-<pubDate>Tue, 29 Dec 2026 07:39:22 +0900</pubDate>
-<category>연합뉴스</category>
-<description><![CDATA[클로드 데스크톱 앱이 기기 식별자·IP·5초간 키보드/마우스 조작·소스코드 수정파일 등 136종을 수집 시도한 정황이 드러났습니다. 개발팀 측은 계정 농장 단속 테스트였고 종료·철회 요청했다고 해명했습니다.]]></description>
-</item>
-<item>
-<title>🌐 💻 Ansible Galaxy 공급망 침해…AWS 키·GitHub OAuth 토큰 탈취 시도</title>
-<link>https://www.stepsecurity.io/blog/ansible-galaxy-compromise-what-we-verified-how-to-check-exposure</link>
-<guid isPermaLink="false">https://www.stepsecurity.io/blog/ansible-galaxy-compromise-what-we-verified-how-to-check-exposure</guid>
-<pubDate>Tue, 29 Dec 2026 06:39:31 +0900</pubDate>
-<category>StepSecurity</category>
-<description><![CDATA[12월 7~26일 임포트 워커 취약점으로 AWS 키·사용자 GitHub 토큰 탈취가 시도됐습니다. StepSecurity 검증(1,026개 버전)에서 컬렉션 악성 변조는 미발견됐으나 OAuth 철회·토큰 교체가 권고됐습니다.]]></description>
-</item>
-<item>
-<title>🇺🇸 🏢 Atlas 랜섬웨어, 美 부동산 금융사 Franklin Street 40.7GB 탈취 주장(미확인)</title>
-<link>https://www.ransomware.live/id/RnJhbmtsaW4gU3RyZWV0QEF0bGFz</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/RnJhbmtsaW4gU3RyZWV0QEF0bGFz</guid>
-<pubDate>Tue, 29 Dec 2026 04:54:32 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[미국 상업용 부동산·금융 서비스 기업 Franklin Street의 재무·고객 거래·인사 파일 등 40.7GB를 탈취했다고 주장했습니다(진위 미확인).]]></description>
 </item>
 </channel>
 </rss>
