@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Wed, 30 Dec 2026 05:39:22 +0900</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 05:54:19 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇺🇸 💻 [후속] 구글 ‘제미나이 4’ 코드 유출, 알파벳 SEC 공시·FBI 수사 착수</title>
+<link>https://www.yna.co.kr/view/AKR20261230006600091</link>
+<guid isPermaLink="false">https://www.yna.co.kr/view/AKR20261230006600091</guid>
+<pubDate>Wed, 30 Dec 2026 05:54:19 +0900</pubDate>
+<category>연합뉴스</category>
+<description><![CDATA[알파벳이 성탄절 연휴 ‘제미나이 4’ 모델 2종 코드 유출을 SEC에 중대 보안 사고로 공시했다. FT 보도에 따르면 미 FBI가 수사에 착수했으며, 구글은 고객·학습 데이터 피해는 없다고 밝혔다.]]></description>
+</item>
 <item>
 <title>🇺🇸 🏭 美 상업용 냉장제조사 Howard McCray, Dark Project 247GB 탈취 주장(미확인)</title>
 <link>https://www.ransomware.live/id/SG93YXJkIE1jQ3JheUBEYXJrIFByb2plY3Q</link>
@@ -93,14 +101,6 @@
 <pubDate>Tue, 29 Dec 2026 21:24:27 +0900</pubDate>
 <category>CNA</category>
 <description><![CDATA[본인확인 시스템 침해로 이름·신분번호·주소·생년월일·국적과 서류 500건 유출. 베팅계좌·잔액은 무사, 시스템 중단·조사 중.]]></description>
-</item>
-<item>
-<title>🇳🇴 🏭 노르웨이 수력발전 Sira-Kvina, Sanguis SCADA 접근 주장(미확인)</title>
-<link>https://www.ransomware.live/id/U0lSQSBLVklOQUBTYW5ndWlz</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/U0lSQSBLVklOQUBTYW5ndWlz</guid>
-<pubDate>Tue, 29 Dec 2026 21:09:29 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[신생 그룹 Sanguis가 수력발전소 9곳·터빈 16기의 운영 SCADA DB 접근 및 69.1MB(17만2,591건) 수집을 주장. 공식 확인은 아직 없음.]]></description>
 </item>
 </channel>
 </rss>
