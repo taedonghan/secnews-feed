@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Tue, 29 Dec 2026 12:39:20 +0900</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 13:12:23 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇺🇸 🏛️ 美 와이오밍주, 연쇄 사이버 공격에 비상사태 선포</title>
+<link>https://www.boannews.com/news/articleView.html?idxno=148305</link>
+<guid isPermaLink="false">https://www.boannews.com/news/articleView.html?idxno=148305</guid>
+<pubDate>Tue, 29 Dec 2026 13:12:23 +0900</pubDate>
+<category>보안뉴스</category>
+<description><![CDATA[12월 8~25일 4차례 공격으로 CGI 재무 시스템이 중단되고 국무장관실 등 웹사이트 오류가 지속됨. 주 방위군 투입 근거를 마련하고 대응 중.]]></description>
+</item>
 <item>
 <title>🇯🇵 🏢 日 라인야후 ‘라인뮤직’ 1만5,200명 개인정보 유출·열람 우려</title>
 <link>https://theguru.co.kr/news/article.html?no=111620</link>
@@ -93,14 +101,6 @@
 <pubDate>Tue, 29 Dec 2026 04:54:32 +0900</pubDate>
 <category>Ransomware.live</category>
 <description><![CDATA[미국 상업용 부동산·금융 서비스 기업 Franklin Street의 재무·고객 거래·인사 파일 등 40.7GB를 탈취했다고 주장했습니다(진위 미확인).]]></description>
-</item>
-<item>
-<title>🇺🇸 💳 Atlas 랜섬웨어, 美 보험중개사 Alkeme 23.7GB 탈취 주장(미확인)</title>
-<link>https://www.ransomware.live/id/QWxrZW1lIEluc3VyYW5jZSBTZXJ2aWNlc0BBdGxhcw</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/QWxrZW1lIEluc3VyYW5jZSBTZXJ2aWNlc0BBdGxhcw</guid>
-<pubDate>Tue, 29 Dec 2026 04:54:31 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[미 35개 주 100여 곳 거점 보험중개사 Alkeme에서 피보험자 생년월일·증권번호·청구이력·신탁계좌 등 23.7GB를 탈취했다고 주장했습니다(진위 미확인).]]></description>
 </item>
 </channel>
 </rss>
