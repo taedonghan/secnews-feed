@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Wed, 30 Dec 2026 06:24:22 +0900</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 06:39:19 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇸🇬 🏥 싱가포르 최대 민간병원 그룹 IHH 헬스케어 해킹…일부 온라인 서비스 중단</title>
+<link>https://www.ddaily.co.kr/page/view/2026123006364592235</link>
+<guid isPermaLink="false">https://www.ddaily.co.kr/page/view/2026123006364592235</guid>
+<pubDate>Wed, 30 Dec 2026 06:39:19 +0900</pubDate>
+<category>디지털데일리</category>
+<description><![CDATA[싱가포르 최대 민간 의료기업 IHH 헬스케어 일부 온라인 문의 페이지에서 무단 접근이 확인돼 접근이 차단됐다. 산하 4개 병원의 예약·문의 등 일부 온라인·모바일 서비스가 일시 중단됐으며 진료는 정상이다.]]></description>
+</item>
 <item>
 <title>🇺🇸 🏭 美 트레일러 제조사 Dorsey Trailer, Dark Project 154GB 탈취 주장(미확인)</title>
 <link>https://www.ransomware.live/id/RG9yc2V5IFRyYWlsZXJARGFyayBQcm9qZWN0</link>
@@ -93,14 +101,6 @@
 <pubDate>Tue, 29 Dec 2026 23:39:33 +0900</pubDate>
 <category>Google Security Blog</category>
 <description><![CDATA[12월 24~25일 직원 자격증명 취약점이 악용돼 Gemini 4 Hydrogen·Carbon 코드 사본이 탈취됐다. 접근을 차단했고 고객·학습 데이터 피해와 모델 변조 정황은 없다.]]></description>
-</item>
-<item>
-<title>🇺🇸 💻 CISA, SonicWall·Movable Type·Rocket SW 실제 악용 경고</title>
-<link>https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html</link>
-<guid isPermaLink="false">https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html</guid>
-<pubDate>Tue, 29 Dec 2026 21:54:25 +0900</pubDate>
-<category>The Hacker News</category>
-<description><![CDATA[CVE-2026-152654(CVSS 9.8) 등 3건 KEV 등재. 실제 악용 확인, 12월 31일까지 패치·계정교체 권고.]]></description>
 </item>
 </channel>
 </rss>
