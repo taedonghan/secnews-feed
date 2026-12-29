@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Wed, 30 Dec 2026 05:09:31 +0900</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 05:39:22 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇺🇸 🏭 美 상업용 냉장제조사 Howard McCray, Dark Project 247GB 탈취 주장(미확인)</title>
+<link>https://www.ransomware.live/id/SG93YXJkIE1jQ3JheUBEYXJrIFByb2plY3Q</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/SG93YXJkIE1jQ3JheUBEYXJrIFByb2plY3Q</guid>
+<pubDate>Wed, 30 Dec 2026 05:39:22 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[랜섬웨어 그룹 Dark Project가 미국 상업용 냉장설비 제조사 Howard McCray의 기밀·재무·개인정보 247GB 탈취를 주장했다. 공식 확인은 없으며 공개 시한은 1월 8일이다.]]></description>
+</item>
 <item>
 <title>🇺🇸 🏛️ 美 마이애미 관광청, Rhysida ERP·메일 탈취 주장(미확인)</title>
 <link>https://www.ransomware.live/id/R3JlYXRlciBNaWFtaSBDb252ZW50aW9uICYgVmlzaXRvcnMgQnVyZWF1QHJoeXNpZGE</link>
@@ -93,14 +101,6 @@
 <pubDate>Tue, 29 Dec 2026 21:09:29 +0900</pubDate>
 <category>Ransomware.live</category>
 <description><![CDATA[신생 그룹 Sanguis가 수력발전소 9곳·터빈 16기의 운영 SCADA DB 접근 및 69.1MB(17만2,591건) 수집을 주장. 공식 확인은 아직 없음.]]></description>
-</item>
-<item>
-<title>🇨🇴 🏢 콜롬비아 자동차그룹 Marcali, Rhysida 393GB 탈취 주장(미확인)</title>
-<link>https://www.ransomware.live/id/TWFyY2FsaUByaHlzaWRh</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/TWFyY2FsaUByaHlzaWRh</guid>
-<pubDate>Tue, 29 Dec 2026 20:39:41 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[고객 DB(성명·주민번호·연락처·금융정보), 임직원 급여·재무자료 등 393.48GB(69만여 파일) 탈취를 주장하며 내년 1월 5일 공개를 예고했습니다.]]></description>
 </item>
 </channel>
 </rss>
