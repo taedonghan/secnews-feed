@@ -4,8 +4,24 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Tue, 29 Dec 2026 17:10:11 +0900</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 17:26:50 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🛒 [후속] 에이피알, 글램디·포토그레이 포함 6개 브랜드로 영향 확대</title>
+<link>https://www.yna.co.kr/view/AKR20261229141151030</link>
+<guid isPermaLink="false">https://www.yna.co.kr/view/AKR20261229141151030</guid>
+<pubDate>Tue, 29 Dec 2026 17:26:51 +0900</pubDate>
+<category>연합뉴스</category>
+<description><![CDATA[기존 4개 브랜드(메디큐브·에이프릴스킨·포맨트·NDY)에 더해 글램디 바이오·포토그레이까지 총 6개 브랜드(11종 항목)로 유출 가능 범위가 확대됐다. 실제 유출 정황은 아직 미확인 상태다.]]></description>
+</item>
+<item>
+<title>🌐 💻 ByteDance ‘UI-TARS’ CVSS 10.0 취약점 실제 악용…npm 3종 미패치</title>
+<link>https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html</guid>
+<pubDate>Tue, 29 Dec 2026 17:26:50 +0900</pubDate>
+<category>The Hacker News</category>
+<description><![CDATA[인증 누락 결함(CVE-2026-81735)이 실제 악용돼 VulnCheck KEV에 등재됐다. GitHub은 아카이브됐고 mcp-http-server 등 npm 3종은 미패치 상태이며, DNS 리바인딩 결함(CVSS 9.6)과 연계 위험이 크다.]]></description>
+</item>
 <item>
 <title>🇳🇿 📡 뉴질랜드 통신사 스파크(Spark), 고객 8만5,000명 정보 무단 접근</title>
 <link>https://www.nzkoreapost.com/bbs/board.php?bo_table=news_all&amp;wr_id=56259</link>
@@ -85,22 +101,6 @@
 <pubDate>Tue, 29 Dec 2026 13:39:27 +0900</pubDate>
 <category>The Hacker News</category>
 <description><![CDATA[CVE-2026-90436(Axis 1.4) 악용으로 24일 고객 DB·백업이 탈취됨. 전 클라우드 고객에 비밀번호·토큰·인증서 교체 권고.]]></description>
-</item>
-<item>
-<title>🌐 💻 Lantern VPN 침해로 서명 키 노출…직접 다운로드 APK는 미교체</title>
-<link>https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html</link>
-<guid isPermaLink="false">https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html</guid>
-<pubDate>Tue, 29 Dec 2026 13:39:26 +0900</pubDate>
-<category>The Hacker News</category>
-<description><![CDATA[12월 침해로 안드로이드·리눅스·Spark 서명 키가 노출됨. 구글플레이는 교체했으나 직접 다운로드 APK는 구 키를 유지해 주의 필요.]]></description>
-</item>
-<item>
-<title>🌐 💻 [후속] HaloPSA 제로데이 ‘Halo2Shell’ 실제 악용 확인</title>
-<link>https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html</link>
-<guid isPermaLink="false">https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html</guid>
-<pubDate>Tue, 29 Dec 2026 13:39:25 +0900</pubDate>
-<category>The Hacker News</category>
-<description><![CDATA[미패치 자체 설치형 서버에서 실제 악용이 포착됨(호스팅은 패치 완료). IoC 공개와 함께 2.250.115·2.264.9 업데이트 및 침해 점검 권고.]]></description>
 </item>
 </channel>
 </rss>
