@@ -4,8 +4,24 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Tue, 29 Dec 2026 07:39:23 +0900</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 09:39:43 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇺🇸 🏦 Paradox 랜섬웨어, 글로벌 사모펀드 KKR 144.54GB 탈취 주장(미확인)</title>
+<link>https://www.ransomware.live/id/S0tSQFBhcmFkb3g</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/S0tSQFBhcmFkb3g</guid>
+<pubDate>Tue, 29 Dec 2026 09:39:44 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[신흥 그룹 Paradox가 12/29 KKR을 유출 사이트에 등재하고 144.54GB 탈취를 주장. 공개 시한 12/31 23:23 UTC, 피해 사실 미확인.]]></description>
+</item>
+<item>
+<title>🇰🇷 🏥 의협 이어 미소몰닷컴·메디스태프 연쇄 해킹…의료계 개인정보 줄줄이 유출</title>
+<link>https://www.hankyung.com/article/202612286992i</link>
+<guid isPermaLink="false">https://www.hankyung.com/article/202612286992i</guid>
+<pubDate>Tue, 29 Dec 2026 09:39:43 +0900</pubDate>
+<category>한국경제</category>
+<description><![CDATA[지난 23~24일 미소몰닷컴(GC메디아이, 3만여 곳)과 메디스태프(6.5만 명)도 침해돼 사업자·EMR·면허번호 등 유출. KISA 신고 및 조사 중.]]></description>
+</item>
 <item>
 <title>🇺🇸 💻 앤트로픽 클로드 데스크톱 앱, 키보드·마우스 등 136종 정보 무단 수집 논란</title>
 <link>https://www.yna.co.kr/view/AKR20261229013800091</link>
@@ -85,22 +101,6 @@
 <pubDate>Mon, 28 Dec 2026 21:24:57 +0900</pubDate>
 <category>바이라인네트워크</category>
 <description><![CDATA[삼성전자 DS 협력사 해킹의 피해사는 클라우드 기업 클루커스로 확인됐다. 클루커스 저장소에서 탈취된 인증서로 MS 엔트라 ID·셰어포인트에 침입해 녹스미팅 장애 내역 1,625건이 유출됐으며, 개보위는 수탁사 감독 기준 고시·지침이 없다고 밝혔다.]]></description>
-</item>
-<item>
-<title>🇸🇬 🏥 싱가포르 마운트 알버니아 병원 해킹…환자 1만2,300건 정보 유출 우려</title>
-<link>https://www.channelnewsasia.com/singapore/mount-alvernia-hospital-data-breach-patient-records-6739411</link>
-<guid isPermaLink="false">https://www.channelnewsasia.com/singapore/mount-alvernia-hospital-data-breach-patient-records-6739411</guid>
-<pubDate>Mon, 28 Dec 2026 19:24:31 +0900</pubDate>
-<category>CNA</category>
-<description><![CDATA[24일 온라인 포털 무단 접근을 확인해 차단했습니다. 이름·전화번호·암호화된 NRIC·생년월일 등 약 1만2,300건이 노출됐을 가능성이 있으며, 진료기록·금융정보 접근 증거는 없습니다.]]></description>
-</item>
-<item>
-<title>🇰🇷 🪙 국내 가상자산 거래소 4곳에 해킹 협박 메일 8건…금감원 보고체계 구축</title>
-<link>https://www.dailysecu.com/news/articleView.html?idxno=210569</link>
-<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210569</guid>
-<pubDate>Mon, 28 Dec 2026 19:24:30 +0900</pubDate>
-<category>데일리시큐</category>
-<description><![CDATA[지난 11월부터 원화·코인마켓 거래소 4곳이 총 8건의 해킹 협박 메일을 받았습니다(고팍스 11월 6일 거래 일시 중단). 실제 탈취 확인과는 구분되며, 금감원은 피해 전에도 즉시 보고받는 핫라인을 구축했습니다.]]></description>
 </item>
 </channel>
 </rss>
