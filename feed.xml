@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Wed, 30 Dec 2026 05:54:19 +0900</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 06:24:22 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇺🇸 🏭 美 트레일러 제조사 Dorsey Trailer, Dark Project 154GB 탈취 주장(미확인)</title>
+<link>https://www.ransomware.live/id/RG9yc2V5IFRyYWlsZXJARGFyayBQcm9qZWN0</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/RG9yc2V5IFRyYWlsZXJARGFyayBQcm9qZWN0</guid>
+<pubDate>Wed, 30 Dec 2026 06:24:22 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[랜섬웨어 그룹 Dark Project가 미국 트레일러 제조사 Dorsey Trailer의 직원·고객·금융 문서 154GB(파일 24만여 개) 탈취를 주장했다. 공식 확인은 없으며 공개 시한은 1월 8일이다.]]></description>
+</item>
 <item>
 <title>🇺🇸 💻 [후속] 구글 ‘제미나이 4’ 코드 유출, 알파벳 SEC 공시·FBI 수사 착수</title>
 <link>https://www.yna.co.kr/view/AKR20261230006600091</link>
@@ -93,14 +101,6 @@
 <pubDate>Tue, 29 Dec 2026 21:54:25 +0900</pubDate>
 <category>The Hacker News</category>
 <description><![CDATA[CVE-2026-152654(CVSS 9.8) 등 3건 KEV 등재. 실제 악용 확인, 12월 31일까지 패치·계정교체 권고.]]></description>
-</item>
-<item>
-<title>🇸🇬 🏢 싱가포르 풀스, 이용자 약 49만4천명 정보 유출</title>
-<link>https://www.channelnewsasia.com/singapore/singapore-pools-cybersecurity-data-leak-6741356</link>
-<guid isPermaLink="false">https://www.channelnewsasia.com/singapore/singapore-pools-cybersecurity-data-leak-6741356</guid>
-<pubDate>Tue, 29 Dec 2026 21:24:27 +0900</pubDate>
-<category>CNA</category>
-<description><![CDATA[본인확인 시스템 침해로 이름·신분번호·주소·생년월일·국적과 서류 500건 유출. 베팅계좌·잔액은 무사, 시스템 중단·조사 중.]]></description>
 </item>
 </channel>
 </rss>
