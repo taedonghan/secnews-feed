@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Tue, 29 Dec 2026 21:54:25 +0900</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 23:39:33 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇺🇸 💻 구글, 클라우드 테스트 환경 해킹으로 ‘Gemini 4’ 모델 2종 코드 유출</title>
+<link>https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/</link>
+<guid isPermaLink="false">https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/</guid>
+<pubDate>Tue, 29 Dec 2026 23:39:33 +0900</pubDate>
+<category>Google Security Blog</category>
+<description><![CDATA[12월 24~25일 직원 자격증명 취약점이 악용돼 Gemini 4 Hydrogen·Carbon 코드 사본이 탈취됐다. 접근을 차단했고 고객·학습 데이터 피해와 모델 변조 정황은 없다.]]></description>
+</item>
 <item>
 <title>🇺🇸 💻 CISA, SonicWall·Movable Type·Rocket SW 실제 악용 경고</title>
 <link>https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html</link>
@@ -93,14 +101,6 @@
 <pubDate>Tue, 29 Dec 2026 18:09:37 +0900</pubDate>
 <category>아이티데일리</category>
 <description><![CDATA[마이나포털 연계 2개 시스템 중단이 1월 4일 점검 후에도 연장된다. 디지털청은 28일 정부 공통 업무환경(GSS) 파일공유 서비스에서도 약 6만1,000건 유출 가능성을 추가 발표했다.]]></description>
-</item>
-<item>
-<title>🇰🇷 🏛️ 법무부 하이코리아 또 해킹…여권번호·체류자격 2만4,000건 추가 유출</title>
-<link>https://v.daum.net/v/20261229180132437</link>
-<guid isPermaLink="false">https://v.daum.net/v/20261229180132437</guid>
-<pubDate>Tue, 29 Dec 2026 18:09:36 +0900</pubDate>
-<category>경향신문</category>
-<description><![CDATA[14일 9,700건 유출 닷새 만인 19일 대량 조회 공격으로 여권번호·국적·생년월일·체류자격 등 2만4,000건이 추가 유출됐다. 체류만료일 조회 중단, 난민·범죄피해자 신원 노출 우려.]]></description>
 </item>
 </channel>
 </rss>
