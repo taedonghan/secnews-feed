@@ -4,8 +4,24 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Tue, 29 Dec 2026 17:26:50 +0900</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 17:39:26 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇺🇸 🛒 美 대형 반려동물 쇼핑몰 Chewy, 랜섬웨어 ‘Falcon’ 해킹 주장</title>
+<link>https://www.ransomware.live/id/Q2hld3ksIEluY0BGYWxjb24</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/Q2hld3ksIEluY0BGYWxjb24</guid>
+<pubDate>Tue, 29 Dec 2026 17:39:27 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[랜섬웨어 그룹 Falcon이 NYSE 상장사 Chewy의 고객 정보·주문 기록·임직원 정보 및 내부 문서 탈취를 주장하며 2027년 1월 3일을 공개 마감으로 제시했다. 회사 공식 확인은 없다.]]></description>
+</item>
+<item>
+<title>🇰🇷 🛒 동대문엽기떡볶이(핫시즈너), 웹 서버 파일 업로드 공격…개인정보 유출 가능성</title>
+<link>https://www.boannews.com/news/articleView.html?idxno=148325</link>
+<guid isPermaLink="false">https://www.boannews.com/news/articleView.html?idxno=148325</guid>
+<pubDate>Tue, 29 Dec 2026 17:39:26 +0900</pubDate>
+<category>보안뉴스</category>
+<description><![CDATA[12월 10~12일 웹 서버 비정상 접근·파일 업로드가 발생해 15일 KISA에 신고했다. 성명·ID·전화번호·주민번호·계좌번호·비밀번호 등 유출 가능성이 있으며 실제 범위를 조사 중이다.]]></description>
+</item>
 <item>
 <title>🇰🇷 🛒 [후속] 에이피알, 글램디·포토그레이 포함 6개 브랜드로 영향 확대</title>
 <link>https://www.yna.co.kr/view/AKR20261229141151030</link>
@@ -85,22 +101,6 @@
 <pubDate>Tue, 29 Dec 2026 14:54:22 +0900</pubDate>
 <category>전자신문</category>
 <description><![CDATA[매트릭스클라우드 침해로 동원F&B·오뚜기에 이어 팔도 고객 225명 포함. 음성콜백 고객사 10곳서 전화번호·통화 날짜만 유출.]]></description>
-</item>
-<item>
-<title>🇰🇷 🏦 토스증권, 임직원·개인 거래처 997명 정보 유출…외부 공개 설문 오연결</title>
-<link>https://www.mt.co.kr/stock/2026/12/29/2026122910525239134</link>
-<guid isPermaLink="false">https://www.mt.co.kr/stock/2026/12/29/2026122910525239134</guid>
-<pubDate>Tue, 29 Dec 2026 14:24:34 +0900</pubDate>
-<category>머니투데이</category>
-<description><![CDATA[정산 명단 조회 기능이 외부 설문에 잘못 연결돼 이름·마스킹 계좌번호 유출(토스 본사 나이트폴 사고와 별개). 고객 매매 시스템 침해 없음.]]></description>
-</item>
-<item>
-<title>🇺🇸 💻 Citrix CEM 클라우드 해킹…고객 데이터·자격증명 탈취</title>
-<link>https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html</link>
-<guid isPermaLink="false">https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html</guid>
-<pubDate>Tue, 29 Dec 2026 13:39:27 +0900</pubDate>
-<category>The Hacker News</category>
-<description><![CDATA[CVE-2026-90436(Axis 1.4) 악용으로 24일 고객 DB·백업이 탈취됨. 전 클라우드 고객에 비밀번호·토큰·인증서 교체 권고.]]></description>
 </item>
 </channel>
 </rss>
