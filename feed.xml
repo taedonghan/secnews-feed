@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Tue, 29 Dec 2026 13:39:24 +0900</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 14:24:34 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🏦 토스증권, 임직원·개인 거래처 997명 정보 유출…외부 공개 설문 오연결</title>
+<link>https://www.mt.co.kr/stock/2026/12/29/2026122910525239134</link>
+<guid isPermaLink="false">https://www.mt.co.kr/stock/2026/12/29/2026122910525239134</guid>
+<pubDate>Tue, 29 Dec 2026 14:24:34 +0900</pubDate>
+<category>머니투데이</category>
+<description><![CDATA[정산 명단 조회 기능이 외부 설문에 잘못 연결돼 이름·마스킹 계좌번호 유출(토스 본사 나이트폴 사고와 별개). 고객 매매 시스템 침해 없음.]]></description>
+</item>
 <item>
 <title>🇺🇸 💻 Citrix CEM 클라우드 해킹…고객 데이터·자격증명 탈취</title>
 <link>https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html</link>
@@ -93,14 +101,6 @@
 <pubDate>Tue, 29 Dec 2026 11:24:31 +0900</pubDate>
 <category>한국면세뉴스</category>
 <description><![CDATA[동원F&B와 같은 매트릭스클라우드 해킹(25일)으로 오뚜기 1,023건·오뚜기라면 598건의 전화번호·통화일·식별번호가 유출(이름·녹음 제외). KISA 신고·문자 통지 진행.]]></description>
-</item>
-<item>
-<title>🇺🇸 🏦 Paradox 랜섬웨어, 글로벌 사모펀드 KKR 144.54GB 탈취 주장(미확인)</title>
-<link>https://www.ransomware.live/id/S0tSQFBhcmFkb3g</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/S0tSQFBhcmFkb3g</guid>
-<pubDate>Tue, 29 Dec 2026 09:39:44 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[신흥 그룹 Paradox가 12/29 KKR을 유출 사이트에 등재하고 144.54GB 탈취를 주장. 공개 시한 12/31 23:23 UTC, 피해 사실 미확인.]]></description>
 </item>
 </channel>
 </rss>
