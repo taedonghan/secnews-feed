@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Tue, 29 Dec 2026 16:09:38 +0900</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 16:24:18 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🛒 에이피알, 메디큐브 등 4개 브랜드 고객 개인정보 유출 가능성</title>
+<link>https://www.yna.co.kr/view/AKR20261229141100030</link>
+<guid isPermaLink="false">https://www.yna.co.kr/view/AKR20261229141100030</guid>
+<pubDate>Tue, 29 Dec 2026 16:24:18 +0900</pubDate>
+<category>연합뉴스</category>
+<description><![CDATA[외부 고객상담 연동 인증정보 유출로 24일 비정상 접근 확인. 메디큐브·에이프릴스킨·포맨트·NDY 이름·연락처·주소·상담 내용 등 11종 노출 우려(실제 유출 조사 중).]]></description>
+</item>
 <item>
 <title>🇰🇷 🛒 매일유업도 콜센터 대행사 해킹 피해…전화번호 1,711개 유출</title>
 <link>https://www.etoday.co.kr/news/view/2666504</link>
@@ -93,14 +101,6 @@
 <pubDate>Tue, 29 Dec 2026 13:12:23 +0900</pubDate>
 <category>보안뉴스</category>
 <description><![CDATA[12월 8~25일 4차례 공격으로 CGI 재무 시스템이 중단되고 국무장관실 등 웹사이트 오류가 지속됨. 주 방위군 투입 근거를 마련하고 대응 중.]]></description>
-</item>
-<item>
-<title>🇯🇵 🏢 日 라인야후 ‘라인뮤직’ 1만5,200명 개인정보 유출·열람 우려</title>
-<link>https://theguru.co.kr/news/article.html?no=111620</link>
-<guid isPermaLink="false">https://theguru.co.kr/news/article.html?no=111620</guid>
-<pubDate>Tue, 29 Dec 2026 12:39:20 +0900</pubDate>
-<category>더구루</category>
-<description><![CDATA[외부 계정정보 악용 크리덴셜 스터핑으로 미이용자 계정까지 무단 생성. 전 웹 로그인 2단계 인증 의무화.]]></description>
 </item>
 </channel>
 </rss>
