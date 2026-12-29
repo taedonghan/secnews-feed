@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Tue, 29 Dec 2026 18:24:32 +0900</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 19:09:35 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🛒 와디즈도 콜센터 대행사 해킹 피해…전화번호·통화 날짜 유출</title>
+<link>https://www.globale.co.kr/news/articleView.html?idxno=42529</link>
+<guid isPermaLink="false">https://www.globale.co.kr/news/articleView.html?idxno=42529</guid>
+<pubDate>Tue, 29 Dec 2026 19:09:35 +0900</pubDate>
+<category>글로벌E</category>
+<description><![CDATA[고객상담 위탁사 매트릭스클라우드의 25일 SQL 인젝션 침입으로 STT 파일명에 담긴 전화번호·통화 식별번호·통화 날짜가 유출됐다. 이름·주소·상담 내용·녹음 음성은 제외.]]></description>
+</item>
 <item>
 <title>🇰🇷 🏥 아이디병원, 온라인 상담 게시판 개인정보 유출…첨부파일 포함</title>
 <link>https://now-hacked.com/incidents/87411</link>
@@ -93,14 +101,6 @@
 <pubDate>Tue, 29 Dec 2026 17:26:50 +0900</pubDate>
 <category>The Hacker News</category>
 <description><![CDATA[인증 누락 결함(CVE-2026-81735)이 실제 악용돼 VulnCheck KEV에 등재됐다. GitHub은 아카이브됐고 mcp-http-server 등 npm 3종은 미패치 상태이며, DNS 리바인딩 결함(CVSS 9.6)과 연계 위험이 크다.]]></description>
-</item>
-<item>
-<title>🇳🇿 📡 뉴질랜드 통신사 스파크(Spark), 고객 8만5,000명 정보 무단 접근</title>
-<link>https://www.nzkoreapost.com/bbs/board.php?bo_table=news_all&amp;wr_id=56259</link>
-<guid isPermaLink="false">https://www.nzkoreapost.com/bbs/board.php?bo_table=news_all&amp;wr_id=56259</guid>
-<pubDate>Tue, 29 Dec 2026 17:10:12 +0900</pubDate>
-<category>코리아포스트</category>
-<description><![CDATA[사이버 공격으로 고객 약 8만5천 명의 이름·이메일·전화번호·계정번호(약 2천 명은 주소 포함)가 무단 열람됐다. 카드·비밀번호는 제외됐으며 키위세이버 운용사 부스터도 별도 침해를 확인했다.]]></description>
 </item>
 </channel>
 </rss>
