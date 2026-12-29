@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Wed, 30 Dec 2026 07:39:19 +0900</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 07:54:26 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🌐 💻 mailcow SOGo 취약점(CVE-2026-160795) 실제 악용…전체 메일함 노출 위험</title>
+<link>https://orca.security/resources/blog/actively-exploited-sogo-flaw-in-mailcow-exposes-every-mailbox-on-the-server-cve-2026-160795/</link>
+<guid isPermaLink="false">https://orca.security/resources/blog/actively-exploited-sogo-flaw-in-mailcow-exposes-every-mailbox-on-the-server-cve-2026-160795/</guid>
+<pubDate>Wed, 30 Dec 2026 07:54:26 +0900</pubDate>
+<category>Orca Security</category>
+<description><![CDATA[mailcow 2026-12a 이하의 SOGo 무인증 임의 파일 읽기 취약점이 실제 악용 중이다. Dovecot 마스터 키가 노출돼 전체 메일함에 접근될 수 있어 2026-12b로 즉시 업데이트해야 한다.]]></description>
+</item>
 <item>
 <title>🇧🇷 🪙 브라질 거래소 ‘브라질비트코인’ 해킹 의혹…400만 달러 이상 유출 정황</title>
 <link>https://www.blockmedia.co.kr/archives/1184763</link>
@@ -93,14 +101,6 @@
 <pubDate>Wed, 30 Dec 2026 00:39:22 +0900</pubDate>
 <category>Ransomware.live</category>
 <description><![CDATA[랜섬웨어 그룹 Booba Project가 미 상수도 공공 유틸리티 Southwest Water Authority(swwater.com)에서 73GB 탈취를 주장했다. 공식 확인은 없다.]]></description>
-</item>
-<item>
-<title>🇪🇸 🏢 바르셀로나 사그라다 파밀리아, ‘Thegentlemen’ 피해 등재(미확인)</title>
-<link>https://www.ransomware.live/id/U2FncmFkYSBGYW3DrWxpYUB0aGVnZW50bGVtZW4</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/U2FncmFkYSBGYW3DrWxpYUB0aGVnZW50bGVtZW4</guid>
-<pubDate>Wed, 30 Dec 2026 00:24:51 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[연간 488만 명이 방문하는 스페인 사그라다 파밀리아 성당(sagradafamilia.org)이 Thegentlemen 유출 사이트에 등재됐다. 탈취 규모는 미기재, 공식 확인은 없다.]]></description>
 </item>
 </channel>
 </rss>
