@@ -4,8 +4,32 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Thu, 31 Dec 2026 07:39:25 +0900</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 08:54:23 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🎮 웹젠 글로벌 ‘썬 클래식’ 해킹…이용자 아이디·이메일 유출</title>
+<link>https://www.dailysecu.com/news/articleView.html?idxno=210623</link>
+<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210623</guid>
+<pubDate>Thu, 31 Dec 2026 08:54:25 +0900</pubDate>
+<category>데일리시큐</category>
+<description><![CDATA[12월 초 비인가 접근으로 일부 이용자 계정 ID·이메일이 유출됐습니다(비밀번호·결제정보 미노출). 25일 확인·28일 공지, 비밀번호 변경 권고.]]></description>
+</item>
+<item>
+<title>🇰🇷 🛒 [후속] 동대문엽기떡볶이 해킹, MS IIS ‘네메시스’ 취약점 악용 확인</title>
+<link>https://www.dailysecu.com/news/articleView.html?idxno=210624</link>
+<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210624</guid>
+<pubDate>Thu, 31 Dec 2026 08:54:24 +0900</pubDate>
+<category>데일리시큐</category>
+<description><![CDATA[핫시즈너 웹서버 침해 원인이 CVSS 9.8 RCE 취약점 네메시스(CVE-2026-142748) 악용으로 확인됐습니다. 주민번호·계좌번호 유출 가능성 조사 중.]]></description>
+</item>
+<item>
+<title>🇰🇷 🛒 농축수산물 거래 플랫폼 ‘비굿’ 해킹…계좌·계약·통장 사본 유출</title>
+<link>https://www.dailysecu.com/news/articleView.html?idxno=210625</link>
+<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210625</guid>
+<pubDate>Thu, 31 Dec 2026 08:54:23 +0900</pubDate>
+<category>데일리시큐</category>
+<description><![CDATA[에스앤이컴퍼니에 한 달 넘게(11/22~12/24) 무단 접근해 거래처 계좌번호·계약정보·통장/사업자등록증 사본이 유출됐습니다. 서비스 중단 및 신고 완료.]]></description>
+</item>
 <item>
 <title>🇬🇧 🏛️ ‘Cuckleaks’, 경매사 소더비(Sotheby's) 고객 DB 공개 주장(미확인)</title>
 <link>https://www.ransomware.live/id/U290aGVieSdzQEN1Y2tMZWFrcw</link>
@@ -77,30 +101,6 @@
 <pubDate>Thu, 31 Dec 2026 00:39:48 +0900</pubDate>
 <category>The Hacker News</category>
 <description><![CDATA[69개국 9,337개 장비 스캔 중 한국 포함 94개에서 CVE-2026-19490(CVSS 9.3)으로 무인증 세션 확보. AI 에이전트 개입 정황, 패치 확인 필요.]]></description>
-</item>
-<item>
-<title>🇺🇸 🏛️ ‘Rhysida’, 美 월러 카운티 보안관실 해킹·대량 정보 탈취 주장(미확인)</title>
-<link>https://www.ransomware.live/id/V2FsbGVyIENvdW50eSBTaGVyaWZmIE9mZmljZUByaHlzaWRh</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/V2FsbGVyIENvdW50eSBTaGVyaWZmIE9mZmljZUByaHlzaWRh</guid>
-<pubDate>Thu, 31 Dec 2026 00:09:45 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[수용자·체포·911·교통단속 기록과 SSN 5,735건, 직원 161명 주소, GPS 2.1억 건, 카드 CVV 등 탈취 주장(1/6 공개 예고).]]></description>
-</item>
-<item>
-<title>🇰🇷 💊 삼진제약 웹서비스 SQL 인젝션 공격…이메일 정보 유출 가능성</title>
-<link>https://biz.newdaily.co.kr/site/data/html/2026/12/30/2026123050423.html</link>
-<guid isPermaLink="false">https://biz.newdaily.co.kr/site/data/html/2026/12/30/2026123050423.html</guid>
-<pubDate>Wed, 30 Dec 2026 22:09:24 +0900</pubDate>
-<category>뉴데일리</category>
-<description><![CDATA[27일 외부 공격으로 DB 무단 접근 파악, IP 차단·관계기관 신고. 실제 유출 여부는 조사 중.]]></description>
-</item>
-<item>
-<title>🇺🇸 🏦 ‘Nullset’, 美 세무업체 N.A.B 265GB·SSN 41만 건 탈취 주장(미확인)</title>
-<link>https://www.ransomware.live/id/Ti5BLkIgQWNjb3VudGluZyBhbmQgVGF4IFNlcnZpY2VzQE51bGxTZXQ</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/Ti5BLkIgQWNjb3VudGluZyBhbmQgVGF4IFNlcnZpY2VzQE51bGxTZXQ</guid>
-<pubDate>Wed, 30 Dec 2026 21:11:39 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[신흥 그룹이 텍사스 세무·회계사 침해 및 W-2·은행 계좌 등 유출을 주장. 1월 5일 공개 예고, 노출 신호 0건·공식 미확인.]]></description>
 </item>
 </channel>
 </rss>
