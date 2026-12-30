@@ -4,8 +4,24 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Wed, 30 Dec 2026 17:09:22 +0900</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 17:24:42 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🌐 📱 아이폰 수천 대 감염 ‘P7’ 악성코드, 브랜드 로고에 C2 서버 은닉</title>
+<link>https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html</guid>
+<pubDate>Wed, 30 Dec 2026 17:24:43 +0900</pubDate>
+<category>The Hacker News</category>
+<description><![CDATA[90개국 이상 아이폰이 DarkSword 기반 P7에 감염돼 키체인·지갑·위챗 DB 탈취. Nike·FB·Telegram 로고 이미지에 C2 숨겨 탐지 회피(iOS 27.3.1/18.7.13 권고).]]></description>
+</item>
+<item>
+<title>🇰🇷 💳 [후속] 케이뱅크도 한국신용카드결제 해킹 여파…고객 카드번호 유출</title>
+<link>https://www.fnnews.com/news/202612301621026399</link>
+<guid isPermaLink="false">https://www.fnnews.com/news/202612301621026399</guid>
+<pubDate>Wed, 30 Dec 2026 17:24:42 +0900</pubDate>
+<category>파이낸셜뉴스</category>
+<description><![CDATA[지난 12일 한국신용카드결제 '스마트RPA' 해킹으로 신한카드에 이어 케이뱅크 고객 카드번호도 유출 확인. 24시간 FDS 가동·카드 정지 및 무료 재발급 권고.]]></description>
+</item>
 <item>
 <title>🇸🇬 🏥 싱가포르 NTUC Health 방문객 관리 시스템 침해…4,000명 정보 노출 가능성</title>
 <link>https://www.channelnewsasia.com/singapore/ntuc-health-nursing-homes-data-breach-cybersecurity-6742681</link>
@@ -85,22 +101,6 @@
 <pubDate>Wed, 30 Dec 2026 14:24:28 +0900</pubDate>
 <category>메디컬투데이</category>
 <description><![CDATA[우리FIS가 14일 13시 공격을 탐지하고 금보원이 15일 02:56 확인 요청했으나 16일 18:28에야 중단(1만4,175건 유출).]]></description>
-</item>
-<item>
-<title>🇹🇼 🏛️ 대만 디지털발전부(MODA) 해킹…45.8만 가구 호적·신분증 접근</title>
-<link>https://www.yna.co.kr/view/AKR20261230097500009</link>
-<guid isPermaLink="false">https://www.yna.co.kr/view/AKR20261230097500009</guid>
-<pubDate>Wed, 30 Dec 2026 13:09:14 +0900</pubDate>
-<category>연합뉴스</category>
-<description><![CDATA[해커가 AI 도구로 MyData 플랫폼 통해 45만8,986가구 호적·신분증 자료 접근(전 국민 2,300만 명 영향 가능성). 13일간 늑장 공개 논란, IP 차단·수사 의뢰.]]></description>
-</item>
-<item>
-<title>🇰🇷 🏢 [후속] 랜섬웨어 감염 리테일테크, GS Postbox 재수탁업체로 확인</title>
-<link>https://www.dailysecu.com/news/articleView.html?idxno=210599</link>
-<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210599</guid>
-<pubDate>Wed, 30 Dec 2026 12:54:15 +0900</pubDate>
-<category>데일리시큐</category>
-<description><![CDATA[기존 감염 2곳 외 GS네트웍스 편의점택배(GS Postbox) 홈페이지·백오피스 운영 재수탁사로 확인됨. 동일 인프라 사용·이용자 피해 여부는 미확인.]]></description>
 </item>
 </channel>
 </rss>
