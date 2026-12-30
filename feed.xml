@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Wed, 30 Dec 2026 12:54:15 +0900</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 13:09:14 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇹🇼 🏛️ 대만 디지털발전부(MODA) 해킹…45.8만 가구 호적·신분증 접근</title>
+<link>https://www.yna.co.kr/view/AKR20261230097500009</link>
+<guid isPermaLink="false">https://www.yna.co.kr/view/AKR20261230097500009</guid>
+<pubDate>Wed, 30 Dec 2026 13:09:14 +0900</pubDate>
+<category>연합뉴스</category>
+<description><![CDATA[해커가 AI 도구로 MyData 플랫폼 통해 45만8,986가구 호적·신분증 자료 접근(전 국민 2,300만 명 영향 가능성). 13일간 늑장 공개 논란, IP 차단·수사 의뢰.]]></description>
+</item>
 <item>
 <title>🇰🇷 🏢 [후속] 랜섬웨어 감염 리테일테크, GS Postbox 재수탁업체로 확인</title>
 <link>https://www.dailysecu.com/news/articleView.html?idxno=210599</link>
@@ -93,14 +101,6 @@
 <pubDate>Wed, 30 Dec 2026 09:39:59 +0900</pubDate>
 <category>글로벌E</category>
 <description><![CDATA[외부 채용관리사 TalentX(MyTalent CRM) 부정 접근으로 성명·이메일·전화번호 등 유출 가능성.]]></description>
-</item>
-<item>
-<title>🇯🇵 🏢 ‘명탐정 코난’ 출판사 日 쇼가쿠칸 해킹…228만 명 유출 가능성</title>
-<link>https://it.chosun.com/news/articleView.html?idxno=3000000004431</link>
-<guid isPermaLink="false">https://it.chosun.com/news/articleView.html?idxno=3000000004431</guid>
-<pubDate>Wed, 30 Dec 2026 09:39:58 +0900</pubDate>
-<category>IT조선</category>
-<description><![CDATA[관리자 인증정보 탈취로 ‘쇼가쿠칸 ID’ 등 무단 접근. 이름·이메일·구매/배송 정보 유출 가능성(신용카드 제외).]]></description>
 </item>
 </channel>
 </rss>
