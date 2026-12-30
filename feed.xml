@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Wed, 30 Dec 2026 12:39:25 +0900</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 12:54:15 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🏢 [후속] 랜섬웨어 감염 리테일테크, GS Postbox 재수탁업체로 확인</title>
+<link>https://www.dailysecu.com/news/articleView.html?idxno=210599</link>
+<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210599</guid>
+<pubDate>Wed, 30 Dec 2026 12:54:15 +0900</pubDate>
+<category>데일리시큐</category>
+<description><![CDATA[기존 감염 2곳 외 GS네트웍스 편의점택배(GS Postbox) 홈페이지·백오피스 운영 재수탁사로 확인됨. 동일 인프라 사용·이용자 피해 여부는 미확인.]]></description>
+</item>
 <item>
 <title>🌐 💻 아파치 SW 재단, Syncope 공개 데모 통해 내부 시스템·백업 침해</title>
 <link>https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html</link>
@@ -93,14 +101,6 @@
 <pubDate>Wed, 30 Dec 2026 09:39:58 +0900</pubDate>
 <category>IT조선</category>
 <description><![CDATA[관리자 인증정보 탈취로 ‘쇼가쿠칸 ID’ 등 무단 접근. 이름·이메일·구매/배송 정보 유출 가능성(신용카드 제외).]]></description>
-</item>
-<item>
-<title>🇯🇵 🏭 후지필름(Fujifilm), ‘Climax Inc’ 17.5GB 탈취 주장(미확인)</title>
-<link>https://www.ransomware.live/id/RnVqaWZpbG1AQ2xpbWF4IEluYw</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/RnVqaWZpbG1AQ2xpbWF4IEluYw</guid>
-<pubDate>Wed, 30 Dec 2026 09:24:16 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[Climax Inc가 global.fujifilm.com 대상 17.5GB 탈취를 주장하며 2027년 1월 6일 공개를 예고함(공격 추정 12월 23일). 공식 확인 없음.]]></description>
 </item>
 </channel>
 </rss>
