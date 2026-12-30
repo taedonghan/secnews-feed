@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Wed, 30 Dec 2026 17:24:42 +0900</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 17:54:26 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🎬 [후속] 티빙 CI 1,323만 건 유출…방미통위 과태료 1,125만 원 의결</title>
+<link>https://www.khan.co.kr/article/202612301746001</link>
+<guid isPermaLink="false">https://www.khan.co.kr/article/202612301746001</guid>
+<pubDate>Wed, 30 Dec 2026 17:54:26 +0900</pubDate>
+<category>경향신문</category>
+<description><![CDATA[연계정보(CI) 관리·대응 내부규정조차 없던 사실 확인돼 과태료 50% 가중 및 시정명령 의결. 개인정보위 별도 제재는 내년 1분기 예정.]]></description>
+</item>
 <item>
 <title>🌐 📱 아이폰 수천 대 감염 ‘P7’ 악성코드, 브랜드 로고에 C2 서버 은닉</title>
 <link>https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html</link>
@@ -93,14 +101,6 @@
 <pubDate>Wed, 30 Dec 2026 14:24:29 +0900</pubDate>
 <category>메디컬투데이</category>
 <description><![CDATA[매트릭스클라우드 서버 침해로 동원F&B·오뚜기 등에 이어 삼양사 전화번호 약 40여 건 유출 확인, 개별 통지 완료.]]></description>
-</item>
-<item>
-<title>🇰🇷 🏦 [후속] 우리은행, 유출 12시간 전 공격 탐지…서비스 중단까지 40시간</title>
-<link>https://www.mdtoday.co.kr/news/articleView.html?idxno=634320</link>
-<guid isPermaLink="false">https://www.mdtoday.co.kr/news/articleView.html?idxno=634320</guid>
-<pubDate>Wed, 30 Dec 2026 14:24:28 +0900</pubDate>
-<category>메디컬투데이</category>
-<description><![CDATA[우리FIS가 14일 13시 공격을 탐지하고 금보원이 15일 02:56 확인 요청했으나 16일 18:28에야 중단(1만4,175건 유출).]]></description>
 </item>
 </channel>
 </rss>
