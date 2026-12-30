@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Wed, 30 Dec 2026 11:24:20 +0900</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 11:54:18 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🏛️ [후속] 노란우산 해킹, 주민번호·여권번호 등 추가 유출 확인</title>
+<link>https://www.yna.co.kr/view/AKR20261230091051030</link>
+<guid isPermaLink="false">https://www.yna.co.kr/view/AKR20261230091051030</guid>
+<pubDate>Wed, 30 Dec 2026 11:54:18 +0900</pubDate>
+<category>연합뉴스</category>
+<description><![CDATA[지난달 36만여 건 유출의 정밀검사 결과 주민·운전면허·여권·외국인등록번호와 폐업일자·연평균 매출 등 사업장 정보 추가 유출 확인(신규 침해 아님).]]></description>
+</item>
 <item>
 <title>🇰🇷 💳 BC카드 영상수어상담 시스템 외부 침입 시도…서비스 일시 중단</title>
 <link>https://www.etoday.co.kr/news/view/2666857</link>
@@ -93,14 +101,6 @@
 <pubDate>Wed, 30 Dec 2026 08:10:13 +0900</pubDate>
 <category>테크월드</category>
 <description><![CDATA[17일 본사 CRM 침해로 국내 고객 성명·이메일·사업자등록증 정보·주문 내역 유출. 23일 본사 인정 후 27일 통지로 열흘 지연 논란.]]></description>
-</item>
-<item>
-<title>🌐 💻 mailcow SOGo 취약점(CVE-2026-160795) 실제 악용…전체 메일함 노출 위험</title>
-<link>https://orca.security/resources/blog/actively-exploited-sogo-flaw-in-mailcow-exposes-every-mailbox-on-the-server-cve-2026-160795/</link>
-<guid isPermaLink="false">https://orca.security/resources/blog/actively-exploited-sogo-flaw-in-mailcow-exposes-every-mailbox-on-the-server-cve-2026-160795/</guid>
-<pubDate>Wed, 30 Dec 2026 07:54:26 +0900</pubDate>
-<category>Orca Security</category>
-<description><![CDATA[mailcow 2026-12a 이하의 SOGo 무인증 임의 파일 읽기 취약점이 실제 악용 중이다. Dovecot 마스터 키가 노출돼 전체 메일함에 접근될 수 있어 2026-12b로 즉시 업데이트해야 한다.]]></description>
 </item>
 </channel>
 </rss>
