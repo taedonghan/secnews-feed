@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Wed, 30 Dec 2026 16:39:40 +0900</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 17:09:22 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇸🇬 🏥 싱가포르 NTUC Health 방문객 관리 시스템 침해…4,000명 정보 노출 가능성</title>
+<link>https://www.channelnewsasia.com/singapore/ntuc-health-nursing-homes-data-breach-cybersecurity-6742681</link>
+<guid isPermaLink="false">https://www.channelnewsasia.com/singapore/ntuc-health-nursing-homes-data-breach-cybersecurity-6742681</guid>
+<pubDate>Wed, 30 Dec 2026 17:09:22 +0900</pubDate>
+<category>CNA</category>
+<description><![CDATA[요양원 6곳 VMS 무단 접근으로 고객·방문객·직원 약 4,000명의 성명·NRIC·전화번호·생년월일 노출 가능성. 진료·재무 기록은 별도 시스템이라 무영향.]]></description>
+</item>
 <item>
 <title>🇰🇷 📧 [후속] 국내 5개사 랜섬웨어 주장, 다우오피스 연동 임직원 메일 백업 공개</title>
 <link>https://www.boannews.com/news/articleView.html?idxno=148367</link>
@@ -93,14 +101,6 @@
 <pubDate>Wed, 30 Dec 2026 12:54:15 +0900</pubDate>
 <category>데일리시큐</category>
 <description><![CDATA[기존 감염 2곳 외 GS네트웍스 편의점택배(GS Postbox) 홈페이지·백오피스 운영 재수탁사로 확인됨. 동일 인프라 사용·이용자 피해 여부는 미확인.]]></description>
-</item>
-<item>
-<title>🌐 💻 아파치 SW 재단, Syncope 공개 데모 통해 내부 시스템·백업 침해</title>
-<link>https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html</link>
-<guid isPermaLink="false">https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html</guid>
-<pubDate>Wed, 30 Dec 2026 12:39:26 +0900</pubDate>
-<category>The Hacker News</category>
-<description><![CDATA[관리자 계정이 노출된 Syncope 데모와 CVE-2026-149407(CVSS 7.2) 악용으로 백업·자격증명 노출. 소스코드 미영향 추정, 4.1.5·4.2.0 업그레이드 권고.]]></description>
 </item>
 </channel>
 </rss>
