@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Wed, 30 Dec 2026 18:39:22 +0900</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 19:09:48 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🌐 💊 신흥 랜섬웨어 ‘Red John’, 아스트라제네카·사노피·다케다 등 글로벌 제약사 연쇄 등재(미확인)</title>
+<link>https://www.ransomware.live/id/QXN0cmFaZW5lY2FAUmVkIEpvaG4</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/QXN0cmFaZW5lY2FAUmVkIEpvaG4</guid>
+<pubDate>Wed, 30 Dec 2026 19:09:48 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[Sanofi(직원·병원 38만여 건)·Takeda(의사 10.6만 건)·AstraZeneca 등 CRM·영업 데이터 탈취 주장. 공개 시한 2027-01-28 UTC, 공식 확인 없음.]]></description>
+</item>
 <item>
 <title>🇫🇷 🏛️ 프랑스 하원·총선정보 사이트 해킹 변조…접속 불가</title>
 <link>https://www.yna.co.kr/view/AKR20261230167700081</link>
@@ -93,14 +101,6 @@
 <pubDate>Wed, 30 Dec 2026 15:40:03 +0900</pubDate>
 <category>연합뉴스</category>
 <description><![CDATA[남해해경청이 경남 묘박지 정박 국내 선사 운반선 A호에 승선해 해외 해커 침입 추정 접속 기록·피해 규모를 조사 중.]]></description>
-</item>
-<item>
-<title>🇺🇸 🏥 美 의료체계 CommonSpirit, ‘Obsoft’ 124만 환자 정보 탈취 주장(미확인)</title>
-<link>https://www.ransomware.live/id/Q29tbW9uU3Bpcml0QE9CU09GVA</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/Q29tbW9uU3Bpcml0QE9CU09GVA</guid>
-<pubDate>Wed, 30 Dec 2026 14:39:41 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[Obsoft가 환자 124만2,847명·의료진 4만1,716명 등 노출 주장, 공개 시한 2027-01-07 UTC. 공식 확인 없음.]]></description>
 </item>
 </channel>
 </rss>
