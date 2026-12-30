@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Thu, 31 Dec 2026 00:39:48 +0900</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 03:09:29 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🌐 💳 신흥 그룹 ‘Red John’, 암호화폐 지갑 Exodus 85만 건 거래기록 유출 주장(미확인)</title>
+<link>https://www.ransomware.live/id/RXhvZHVzQFJlZCBKb2hu</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/RXhvZHVzQFJlZCBKb2hu</guid>
+<pubDate>Thu, 31 Dec 2026 03:09:29 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[2017~2026년 주문 85만5,855건(591.7MB, 입금·수신·환불 주소 및 거래 ID 등) 유출 주장. Exposure signals 0건·공식 미확인.]]></description>
+</item>
 <item>
 <title>🇺🇸 💻 [후속] SonicWall SMA 1000 인증 우회 취약점 실제 악용 확인…CISA 긴급 패치 시한 지정</title>
 <link>https://www.waterisac.org/tlpclear-vulnerability-notification-sonicwall-sma-1000-actively-exploited</link>
@@ -93,14 +101,6 @@
 <pubDate>Wed, 30 Dec 2026 18:24:26 +0900</pubDate>
 <category>연합뉴스</category>
 <description><![CDATA[지난 13일 비대면 뱅킹 시스템서 외부 비정상 접근 추정 14억 원 이체 확인(30일 공시). 즉시 거래정지·접근 차단으로 금전 피해는 없다고 밝힘.]]></description>
-</item>
-<item>
-<title>🇸🇬 🏥 [후속] 싱가포르 NHG Health 해킹, 24만6천 명 건강검진·접종 정보도 노출</title>
-<link>https://www.channelnewsasia.com/singapore/nhg-health-cybersecurity-incident-data-breach-6742701</link>
-<guid isPermaLink="false">https://www.channelnewsasia.com/singapore/nhg-health-cybersecurity-incident-data-breach-6742701</guid>
-<pubDate>Wed, 30 Dec 2026 18:12:34 +0900</pubDate>
-<category>CNA</category>
-<description><![CDATA[지난주 110만 명 CRM 유출에 이어 추가 조사 결과, 약 24만6,000명의 혈압·혈당·콜레스테롤 등 검진 결과와 백신 접종 정보까지 접근 확인. 해외 IP가 협력사 세션키를 악용했으며 진료기록·결제정보는 무영향.]]></description>
 </item>
 </channel>
 </rss>
