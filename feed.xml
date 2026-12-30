@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Wed, 30 Dec 2026 15:40:03 +0900</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 16:09:44 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇯🇵 🏦 日 미즈호은행, 사이버공격 우려에 연초 인터넷뱅킹 이례적 중단</title>
+<link>https://www.yna.co.kr/view/AKR20261230134100009</link>
+<guid isPermaLink="false">https://www.yna.co.kr/view/AKR20261230134100009</guid>
+<pubDate>Wed, 30 Dec 2026 16:09:44 +0900</pubDate>
+<category>연합뉴스</category>
+<description><![CDATA[미즈호은행이 2027년 1월 1일 02시~3일 08시 인터넷·모바일·텔레폰 뱅킹을 예방 차원으로 중단(실제 침해 피해 없음, ATM은 정상).]]></description>
+</item>
 <item>
 <title>🇰🇷 🚢 국내 운반선에 해외 해커 침입 의심 정황…해경 승선 조사</title>
 <link>https://www.yna.co.kr/view/AKR20261230131400051</link>
@@ -93,14 +101,6 @@
 <pubDate>Wed, 30 Dec 2026 11:54:18 +0900</pubDate>
 <category>연합뉴스</category>
 <description><![CDATA[지난달 36만여 건 유출의 정밀검사 결과 주민·운전면허·여권·외국인등록번호와 폐업일자·연평균 매출 등 사업장 정보 추가 유출 확인(신규 침해 아님).]]></description>
-</item>
-<item>
-<title>🇰🇷 💳 BC카드 영상수어상담 시스템 외부 침입 시도…서비스 일시 중단</title>
-<link>https://www.etoday.co.kr/news/view/2666857</link>
-<guid isPermaLink="false">https://www.etoday.co.kr/news/view/2666857</guid>
-<pubDate>Wed, 30 Dec 2026 11:24:20 +0900</pubDate>
-<category>이투데이</category>
-<description><![CDATA[25일 외부 침입 시도를 확인해 영상수어상담을 선제 중단하고 29일 공지. 고객정보 유출은 없어 금융당국 미보고, 이메일·채팅 상담은 정상 운영.]]></description>
 </item>
 </channel>
 </rss>
