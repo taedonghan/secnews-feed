@@ -4,8 +4,32 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Wed, 30 Dec 2026 14:24:28 +0900</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 14:39:39 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇺🇸 🏥 美 의료체계 CommonSpirit, ‘Obsoft’ 124만 환자 정보 탈취 주장(미확인)</title>
+<link>https://www.ransomware.live/id/Q29tbW9uU3Bpcml0QE9CU09GVA</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/Q29tbW9uU3Bpcml0QE9CU09GVA</guid>
+<pubDate>Wed, 30 Dec 2026 14:39:41 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[Obsoft가 환자 124만2,847명·의료진 4만1,716명 등 노출 주장, 공개 시한 2027-01-07 UTC. 공식 확인 없음.]]></description>
+</item>
+<item>
+<title>🇺🇸 💻 CISA, W3C 해킹 악용 Nu.Validator 등 취약점 4종 KEV 추가</title>
+<link>https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html</guid>
+<pubDate>Wed, 30 Dec 2026 14:39:40 +0900</pubDate>
+<category>The Hacker News</category>
+<description><![CDATA[Teclib GLPI(2종)·CAREL boss·Nu.Validator(CVSS 9.8, W3C 침해 악용) 실제 악용 확인, 2027-01-01까지 패치 권고.]]></description>
+</item>
+<item>
+<title>🇰🇷 🛒 골프 플랫폼 ‘골마켓’ 해킹…ID·암호화 비밀번호 등 유출</title>
+<link>https://www.dailysecu.com/news/articleView.html?idxno=210603</link>
+<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210603</guid>
+<pubDate>Wed, 30 Dec 2026 14:39:39 +0900</pubDate>
+<category>데일리시큐</category>
+<description><![CDATA[27일 약 3시간 35분 비정상 접근으로 가입일·이메일·휴대폰·ID·암호화 비밀번호 유출. KISA·개보위 신고, 피해 인원 미공개.]]></description>
+</item>
 <item>
 <title>🇰🇷 🛒 [후속] 콜센터 해킹, 삼양사 고객 전화번호 40여 건도 유출</title>
 <link>https://www.mdtoday.co.kr/news/articleView.html?idxno=634334</link>
@@ -77,30 +101,6 @@
 <pubDate>Wed, 30 Dec 2026 10:54:13 +0900</pubDate>
 <category>조선비즈</category>
 <description><![CDATA[토스가 10월 말 도입한 美 보안업체 나이트폴이 56일 만에 해킹돼 24일 탈취 키로 슬랙·구글 일부 파일에 접근한 정황이 전해짐. 권한 범위·파일 내용은 미공개.]]></description>
-</item>
-<item>
-<title>🇰🇷 💻 [긴급] 국내 클라우드 공격 의심 IP ‘165.154.241[.]65’ 차단 권고</title>
-<link>https://www.boannews.com/news/articleView.html?idxno=148357</link>
-<guid isPermaLink="false">https://www.boannews.com/news/articleView.html?idxno=148357</guid>
-<pubDate>Wed, 30 Dec 2026 10:39:32 +0900</pubDate>
-<category>보안뉴스</category>
-<description><![CDATA[싱가포르 Scloud(AS142002) 대역 IP가 국내 클라우드 공격 정황에 포착. 자사 서비스 연계 확인 후 EDR·IPS·방화벽·WAF·SIEM 차단 권고.]]></description>
-</item>
-<item>
-<title>🇰🇷 🎮 [후속] 네오위즈 ‘피망’ 해킹 피해 규모 5만6,926명 확인</title>
-<link>https://www.yna.co.kr/view/AKR20261230032151017</link>
-<guid isPermaLink="false">https://www.yna.co.kr/view/AKR20261230032151017</guid>
-<pubDate>Wed, 30 Dec 2026 09:54:17 +0900</pubDate>
-<category>연합뉴스</category>
-<description><![CDATA[클라우드 접근 키 악용으로 회원번호·CI·DI 유출(이름·연락처·비밀번호·주민번호·결제정보 제외).]]></description>
-</item>
-<item>
-<title>🇺🇸 🏥 美 건강보험 블루크로스 4개 주, ‘N0n’ 데이터 노출 주장(미확인)</title>
-<link>https://www.ransomware.live/id/Qmx1ZSBDcm9zcyBhbmQgQmx1ZSBTaGllbGQgb2YgVGV4YXNATjBu</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/Qmx1ZSBDcm9zcyBhbmQgQmx1ZSBTaGllbGQgb2YgVGV4YXNATjBu</guid>
-<pubDate>Wed, 30 Dec 2026 09:40:01 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[N0n이 텍사스·애리조나·오클라호마·몬태나 블루크로스 회원정보·의료청구·포털 계정 노출 주장.]]></description>
 </item>
 </channel>
 </rss>
