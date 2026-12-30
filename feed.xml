@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Wed, 30 Dec 2026 09:54:17 +0900</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 10:39:32 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 💻 [긴급] 국내 클라우드 공격 의심 IP ‘165.154.241[.]65’ 차단 권고</title>
+<link>https://www.boannews.com/news/articleView.html?idxno=148357</link>
+<guid isPermaLink="false">https://www.boannews.com/news/articleView.html?idxno=148357</guid>
+<pubDate>Wed, 30 Dec 2026 10:39:32 +0900</pubDate>
+<category>보안뉴스</category>
+<description><![CDATA[싱가포르 Scloud(AS142002) 대역 IP가 국내 클라우드 공격 정황에 포착. 자사 서비스 연계 확인 후 EDR·IPS·방화벽·WAF·SIEM 차단 권고.]]></description>
+</item>
 <item>
 <title>🇰🇷 🎮 [후속] 네오위즈 ‘피망’ 해킹 피해 규모 5만6,926명 확인</title>
 <link>https://www.yna.co.kr/view/AKR20261230032151017</link>
@@ -93,14 +101,6 @@
 <pubDate>Wed, 30 Dec 2026 07:09:18 +0900</pubDate>
 <category>Ransomware.live</category>
 <description><![CDATA[랜섬웨어 그룹 M3rx가 리조트 운영사 Blend Hotels and Resorts(blendresorts.com)의 데이터 512GB(파일 68만여 개) 탈취를 주장했다. 공식 확인이나 구체적 유출 항목 설명은 없다.]]></description>
-</item>
-<item>
-<title>🇸🇬 🏥 싱가포르 최대 민간병원 그룹 IHH 헬스케어 해킹…일부 온라인 서비스 중단</title>
-<link>https://www.ddaily.co.kr/page/view/2026123006364592235</link>
-<guid isPermaLink="false">https://www.ddaily.co.kr/page/view/2026123006364592235</guid>
-<pubDate>Wed, 30 Dec 2026 06:39:19 +0900</pubDate>
-<category>디지털데일리</category>
-<description><![CDATA[싱가포르 최대 민간 의료기업 IHH 헬스케어 일부 온라인 문의 페이지에서 무단 접근이 확인돼 접근이 차단됐다. 산하 4개 병원의 예약·문의 등 일부 온라인·모바일 서비스가 일시 중단됐으며 진료는 정상이다.]]></description>
 </item>
 </channel>
 </rss>
