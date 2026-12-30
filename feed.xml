@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Wed, 30 Dec 2026 17:54:26 +0900</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 18:12:34 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇸🇬 🏥 [후속] 싱가포르 NHG Health 해킹, 24만6천 명 건강검진·접종 정보도 노출</title>
+<link>https://www.channelnewsasia.com/singapore/nhg-health-cybersecurity-incident-data-breach-6742701</link>
+<guid isPermaLink="false">https://www.channelnewsasia.com/singapore/nhg-health-cybersecurity-incident-data-breach-6742701</guid>
+<pubDate>Wed, 30 Dec 2026 18:12:34 +0900</pubDate>
+<category>CNA</category>
+<description><![CDATA[지난주 110만 명 CRM 유출에 이어 추가 조사 결과, 약 24만6,000명의 혈압·혈당·콜레스테롤 등 검진 결과와 백신 접종 정보까지 접근 확인. 해외 IP가 협력사 세션키를 악용했으며 진료기록·결제정보는 무영향.]]></description>
+</item>
 <item>
 <title>🇰🇷 🎬 [후속] 티빙 CI 1,323만 건 유출…방미통위 과태료 1,125만 원 의결</title>
 <link>https://www.khan.co.kr/article/202612301746001</link>
@@ -93,14 +101,6 @@
 <pubDate>Wed, 30 Dec 2026 14:39:39 +0900</pubDate>
 <category>데일리시큐</category>
 <description><![CDATA[27일 약 3시간 35분 비정상 접근으로 가입일·이메일·휴대폰·ID·암호화 비밀번호 유출. KISA·개보위 신고, 피해 인원 미공개.]]></description>
-</item>
-<item>
-<title>🇰🇷 🛒 [후속] 콜센터 해킹, 삼양사 고객 전화번호 40여 건도 유출</title>
-<link>https://www.mdtoday.co.kr/news/articleView.html?idxno=634334</link>
-<guid isPermaLink="false">https://www.mdtoday.co.kr/news/articleView.html?idxno=634334</guid>
-<pubDate>Wed, 30 Dec 2026 14:24:29 +0900</pubDate>
-<category>메디컬투데이</category>
-<description><![CDATA[매트릭스클라우드 서버 침해로 동원F&B·오뚜기 등에 이어 삼양사 전화번호 약 40여 건 유출 확인, 개별 통지 완료.]]></description>
 </item>
 </channel>
 </rss>
