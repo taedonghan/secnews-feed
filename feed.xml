@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Wed, 30 Dec 2026 16:09:44 +0900</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 16:24:24 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 📱 SKT, 해외 IP 해킹 시도 증가에 ‘문자보내기·문자매니저’ 해외 접속 차단</title>
+<link>https://www.inews24.com/view/9993657</link>
+<guid isPermaLink="false">https://www.inews24.com/view/9993657</guid>
+<pubDate>Wed, 30 Dec 2026 16:24:24 +0900</pubDate>
+<category>아이뉴스24</category>
+<description><![CDATA[SK텔레콤이 30일부터 별도 공지 시까지 T월드 문자보내기·문자매니저 해외 접속을 차단(해킹 시도 규모·침해 여부 미공개).]]></description>
+</item>
 <item>
 <title>🇯🇵 🏦 日 미즈호은행, 사이버공격 우려에 연초 인터넷뱅킹 이례적 중단</title>
 <link>https://www.yna.co.kr/view/AKR20261230134100009</link>
@@ -93,14 +101,6 @@
 <pubDate>Wed, 30 Dec 2026 12:39:25 +0900</pubDate>
 <category>데일리시큐</category>
 <description><![CDATA[12-24 비즈플라자·전자구매·안전보건시스템 침해로 고객·협력사 주민등록번호·계좌번호·비밀번호 등 유출 확인. 접속 차단 및 개보위 신고·개별 통지 진행.]]></description>
-</item>
-<item>
-<title>🇰🇷 🏛️ [후속] 노란우산 해킹, 주민번호·여권번호 등 추가 유출 확인</title>
-<link>https://www.yna.co.kr/view/AKR20261230091051030</link>
-<guid isPermaLink="false">https://www.yna.co.kr/view/AKR20261230091051030</guid>
-<pubDate>Wed, 30 Dec 2026 11:54:18 +0900</pubDate>
-<category>연합뉴스</category>
-<description><![CDATA[지난달 36만여 건 유출의 정밀검사 결과 주민·운전면허·여권·외국인등록번호와 폐업일자·연평균 매출 등 사업장 정보 추가 유출 확인(신규 침해 아님).]]></description>
 </item>
 </channel>
 </rss>
