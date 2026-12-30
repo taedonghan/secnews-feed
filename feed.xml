@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Thu, 31 Dec 2026 03:39:20 +0900</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 05:09:20 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🎓 이공계 취업교육 플랫폼 ‘렛유인’ 해킹…회원 이름·아이디·휴대전화 유출</title>
+<link>https://www.dailysecu.com/news/articleView.html?idxno=210611</link>
+<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210611</guid>
+<pubDate>Thu, 31 Dec 2026 05:09:20 +0900</pubDate>
+<category>데일리시큐</category>
+<description><![CDATA[12월 28일 회원관리 기능 접근통제 미흡으로 외부 침입이 발생해 이름·아이디·휴대전화번호가 유출됐다. 29일 KISA·개보위 신고, 피해 규모 및 추가 유출 범위 조사 중.]]></description>
+</item>
 <item>
 <title>🇺🇸 💻 [후속] Anthropic도 구글 AI 코드 유출 시점에 해킹 시도 포착…차단 완료</title>
 <link>https://www.channelnewsasia.com/business/exclusive-anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-source-says-6743631</link>
@@ -93,14 +101,6 @@
 <pubDate>Wed, 30 Dec 2026 19:09:48 +0900</pubDate>
 <category>Ransomware.live</category>
 <description><![CDATA[Sanofi(직원·병원 38만여 건)·Takeda(의사 10.6만 건)·AstraZeneca 등 CRM·영업 데이터 탈취 주장. 공개 시한 2027-01-28 UTC, 공식 확인 없음.]]></description>
-</item>
-<item>
-<title>🇫🇷 🏛️ 프랑스 하원·총선정보 사이트 해킹 변조…접속 불가</title>
-<link>https://www.yna.co.kr/view/AKR20261230167700081</link>
-<guid isPermaLink="false">https://www.yna.co.kr/view/AKR20261230167700081</guid>
-<pubDate>Wed, 30 Dec 2026 18:39:22 +0900</pubDate>
-<category>연합뉴스</category>
-<description><![CDATA[29일 밤~30일 새벽 ‘0xRuby’가 화면 변조. 토지대장 8,100만 건 해킹 주장 해커와 동일 가명 추정(데이터 절도 미확인).]]></description>
 </item>
 </channel>
 </rss>
