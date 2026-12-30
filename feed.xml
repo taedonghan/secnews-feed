@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Wed, 30 Dec 2026 10:39:32 +0900</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 10:54:13 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 💳 [후속] 토스 ‘나이트폴’ 해킹, 계약 두 달 만에 발생…구글 일부 파일 접근 정황</title>
+<link>https://biz.chosun.com/stock/finance/2026/12/30/WC7VVCA5FZDKNDXCEFFEFDAKUY/?utm_source=naver&amp;utm_medium=original&amp;utm_campaign=biz</link>
+<guid isPermaLink="false">https://biz.chosun.com/stock/finance/2026/12/30/WC7VVCA5FZDKNDXCEFFEFDAKUY/?utm_source=naver&amp;utm_medium=original&amp;utm_campaign=biz</guid>
+<pubDate>Wed, 30 Dec 2026 10:54:13 +0900</pubDate>
+<category>조선비즈</category>
+<description><![CDATA[토스가 10월 말 도입한 美 보안업체 나이트폴이 56일 만에 해킹돼 24일 탈취 키로 슬랙·구글 일부 파일에 접근한 정황이 전해짐. 권한 범위·파일 내용은 미공개.]]></description>
+</item>
 <item>
 <title>🇰🇷 💻 [긴급] 국내 클라우드 공격 의심 IP ‘165.154.241[.]65’ 차단 권고</title>
 <link>https://www.boannews.com/news/articleView.html?idxno=148357</link>
@@ -93,14 +101,6 @@
 <pubDate>Wed, 30 Dec 2026 07:39:19 +0900</pubDate>
 <category>블록미디어</category>
 <description><![CDATA[브라질 가상자산 거래소 브라질비트코인 핫월렛에서 15개 블록체인에 걸쳐 400만 달러(BTC·ETH·USDT 등) 이상 무단 이체 정황이 스캠스니퍼·슬로우미스트에 포착됐다. 거래소 공식 확인은 아직 없다.]]></description>
-</item>
-<item>
-<title>🌐 🏢 Blend Hotels and Resorts, ‘M3rx’ 512GB 탈취 주장(미확인)</title>
-<link>https://www.ransomware.live/id/YmxlbmRyZXNvcnRzLmNvbUBtM3J4</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/YmxlbmRyZXNvcnRzLmNvbUBtM3J4</guid>
-<pubDate>Wed, 30 Dec 2026 07:09:18 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[랜섬웨어 그룹 M3rx가 리조트 운영사 Blend Hotels and Resorts(blendresorts.com)의 데이터 512GB(파일 68만여 개) 탈취를 주장했다. 공식 확인이나 구체적 유출 항목 설명은 없다.]]></description>
 </item>
 </channel>
 </rss>
