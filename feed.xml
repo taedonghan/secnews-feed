@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Wed, 30 Dec 2026 08:24:20 +0900</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 09:24:16 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇯🇵 🏭 후지필름(Fujifilm), ‘Climax Inc’ 17.5GB 탈취 주장(미확인)</title>
+<link>https://www.ransomware.live/id/RnVqaWZpbG1AQ2xpbWF4IEluYw</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/RnVqaWZpbG1AQ2xpbWF4IEluYw</guid>
+<pubDate>Wed, 30 Dec 2026 09:24:16 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[Climax Inc가 global.fujifilm.com 대상 17.5GB 탈취를 주장하며 2027년 1월 6일 공개를 예고함(공격 추정 12월 23일). 공식 확인 없음.]]></description>
+</item>
 <item>
 <title>🇰🇷 🏭 [후속] 삼성그룹 1TB 탈취 주장 ‘하이플록’, 한 달 만에 일부 자료 공개 주장</title>
 <link>https://www.dailysecu.com/news/articleView.html?idxno=210593</link>
@@ -93,14 +101,6 @@
 <pubDate>Wed, 30 Dec 2026 02:39:19 +0900</pubDate>
 <category>Ransomware.live</category>
 <description><![CDATA[랜섬웨어 그룹 Rhysida가 미 워싱턴주 Quinault Indian Nation의 파일 71만여 개(1.25TB) 탈취를 주장했다. 법원 사건·재무·치과 진료·경찰 바디캠·SSN 포함 주장이 담겼으며 공개 시한은 1월 5일이다.]]></description>
-</item>
-<item>
-<title>🌐 💻 [후속] PaperCut NG·MF 긴급 패치 배포…CVSS 9.2 연쇄 RCE 취약점 공개</title>
-<link>https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/</link>
-<guid isPermaLink="false">https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/</guid>
-<pubDate>Wed, 30 Dec 2026 01:09:31 +0900</pubDate>
-<category>PaperCut</category>
-<description><![CDATA[실제 표적 공격이 확인된 PaperCut NG·MF의 보안 패치(26.0.8·25.0.15)가 배포됐다. CVE-2026-160619·160620(CVSS 9.2) 등 취약점 7건이 공개됐으며 24.x 이하는 26.0.8로 업그레이드해야 한다.]]></description>
 </item>
 </channel>
 </rss>
