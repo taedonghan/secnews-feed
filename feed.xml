@@ -4,8 +4,32 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Thu, 31 Dec 2026 00:09:45 +0900</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 00:39:48 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇺🇸 💻 [후속] SonicWall SMA 1000 인증 우회 취약점 실제 악용 확인…CISA 긴급 패치 시한 지정</title>
+<link>https://www.waterisac.org/tlpclear-vulnerability-notification-sonicwall-sma-1000-actively-exploited</link>
+<guid isPermaLink="false">https://www.waterisac.org/tlpclear-vulnerability-notification-sonicwall-sma-1000-actively-exploited</guid>
+<pubDate>Thu, 31 Dec 2026 00:39:50 +0900</pubDate>
+<category>WaterISAC</category>
+<description><![CDATA[CVE-2026-152654(CVSS 9.8) 실제 악용이 확인돼 CISA가 12월 31일까지 패치 시한 지정. 12.4.3-04052 업데이트 및 관리 인터페이스 외부 차단 권고.]]></description>
+</item>
+<item>
+<title>🌐 💻 Ubiquiti UniFi OS 치명적 인증 우회·정보 노출 취약점 10건 패치</title>
+<link>https://thehackernews.com/2026/12/ubiquiti-patches-critical.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2026/12/ubiquiti-patches-critical.html</guid>
+<pubDate>Thu, 31 Dec 2026 00:39:49 +0900</pubDate>
+<category>The Hacker News</category>
+<description><![CDATA[라우터·게이트웨이·방화벽 등 UniFi OS에서 CVE-2026-162355/162356(CVSS 9.6)·162357(9.0) 등 수정. 6.1.13 이상 업데이트 권고.]]></description>
+</item>
+<item>
+<title>🌐 💻 Citrix NetScaler 인증 우회 취약점 대규모 악용…8초 만에 94개 세션 탈취</title>
+<link>https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html</guid>
+<pubDate>Thu, 31 Dec 2026 00:39:48 +0900</pubDate>
+<category>The Hacker News</category>
+<description><![CDATA[69개국 9,337개 장비 스캔 중 한국 포함 94개에서 CVE-2026-19490(CVSS 9.3)으로 무인증 세션 확보. AI 에이전트 개입 정황, 패치 확인 필요.]]></description>
+</item>
 <item>
 <title>🇺🇸 🏛️ ‘Rhysida’, 美 월러 카운티 보안관실 해킹·대량 정보 탈취 주장(미확인)</title>
 <link>https://www.ransomware.live/id/V2FsbGVyIENvdW50eSBTaGVyaWZmIE9mZmljZUByaHlzaWRh</link>
@@ -77,30 +101,6 @@
 <pubDate>Wed, 30 Dec 2026 18:12:34 +0900</pubDate>
 <category>CNA</category>
 <description><![CDATA[지난주 110만 명 CRM 유출에 이어 추가 조사 결과, 약 24만6,000명의 혈압·혈당·콜레스테롤 등 검진 결과와 백신 접종 정보까지 접근 확인. 해외 IP가 협력사 세션키를 악용했으며 진료기록·결제정보는 무영향.]]></description>
-</item>
-<item>
-<title>🇰🇷 🎬 [후속] 티빙 CI 1,323만 건 유출…방미통위 과태료 1,125만 원 의결</title>
-<link>https://www.khan.co.kr/article/202612301746001</link>
-<guid isPermaLink="false">https://www.khan.co.kr/article/202612301746001</guid>
-<pubDate>Wed, 30 Dec 2026 17:54:26 +0900</pubDate>
-<category>경향신문</category>
-<description><![CDATA[연계정보(CI) 관리·대응 내부규정조차 없던 사실 확인돼 과태료 50% 가중 및 시정명령 의결. 개인정보위 별도 제재는 내년 1분기 예정.]]></description>
-</item>
-<item>
-<title>🌐 📱 아이폰 수천 대 감염 ‘P7’ 악성코드, 브랜드 로고에 C2 서버 은닉</title>
-<link>https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html</link>
-<guid isPermaLink="false">https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html</guid>
-<pubDate>Wed, 30 Dec 2026 17:24:43 +0900</pubDate>
-<category>The Hacker News</category>
-<description><![CDATA[90개국 이상 아이폰이 DarkSword 기반 P7에 감염돼 키체인·지갑·위챗 DB 탈취. Nike·FB·Telegram 로고 이미지에 C2 숨겨 탐지 회피(iOS 27.3.1/18.7.13 권고).]]></description>
-</item>
-<item>
-<title>🇰🇷 💳 [후속] 케이뱅크도 한국신용카드결제 해킹 여파…고객 카드번호 유출</title>
-<link>https://www.fnnews.com/news/202612301621026399</link>
-<guid isPermaLink="false">https://www.fnnews.com/news/202612301621026399</guid>
-<pubDate>Wed, 30 Dec 2026 17:24:42 +0900</pubDate>
-<category>파이낸셜뉴스</category>
-<description><![CDATA[지난 12일 한국신용카드결제 '스마트RPA' 해킹으로 신한카드에 이어 케이뱅크 고객 카드번호도 유출 확인. 24시간 FDS 가동·카드 정지 및 무료 재발급 권고.]]></description>
 </item>
 </channel>
 </rss>
