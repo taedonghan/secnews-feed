@@ -4,8 +4,24 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Thu, 31 Dec 2026 05:09:20 +0900</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 05:54:49 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇺🇸 🏭 ‘Rhysida’, 美 US Conec 4.3TB·ITAR 자료 탈취 주장(미확인)</title>
+<link>https://www.ransomware.live/id/VVMgQ29uZWNAcmh5c2lkYQ</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/VVMgQ29uZWNAcmh5c2lkYQ</guid>
+<pubDate>Thu, 31 Dec 2026 05:54:50 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[미국 광학 커넥터 업체 US Conec의 임직원 SSN·여권·의료정보·고객·재무·ITAR 수출통제 자료 등 378만 건(4.3TB) 탈취 주장. 공식 미확인, 1월 6일 공개 예고.]]></description>
+</item>
+<item>
+<title>🇮🇹 🏦 이탈리아 금융 IT 위탁사 ‘엑스체인징’ 해킹…금융사 30곳 영향 추정</title>
+<link>https://www.dailysecu.com/news/articleView.html?idxno=210621</link>
+<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210621</guid>
+<pubDate>Thu, 31 Dec 2026 05:54:49 +0900</pubDate>
+<category>데일리시큐</category>
+<description><![CDATA[감독보고 문서 교환 시스템이 9월 말~10월 초 침입돼 삭소 SIM·유리존 등 금융사 약 30곳의 전·현 고객 이름·생년월일·신분증 정보 등이 노출됐을 우려가 있다.]]></description>
+</item>
 <item>
 <title>🇰🇷 🎓 이공계 취업교육 플랫폼 ‘렛유인’ 해킹…회원 이름·아이디·휴대전화 유출</title>
 <link>https://www.dailysecu.com/news/articleView.html?idxno=210611</link>
@@ -85,22 +101,6 @@
 <pubDate>Wed, 30 Dec 2026 20:54:34 +0900</pubDate>
 <category>The Hacker News</category>
 <description><![CDATA[ClickFix curl 명령과 서명(애플 폐기)으로 유입돼 키체인·지갑·Claude/Codex 자격증명을 탈취하고 HVNC로 세션을 원격 조작.]]></description>
-</item>
-<item>
-<title>🇰🇭 🏛️ ‘Kodot’, 캄보디아 내무부·교통부 대량 정보 탈취 주장(미확인)</title>
-<link>https://www.ransomware.live/id/bXB3dC5nb3Yua2hAS29kb3Q</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/bXB3dC5nb3Yua2hAS29kb3Q</guid>
-<pubDate>Wed, 30 Dec 2026 20:09:19 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[내무부 공무원·경찰 1만280명 인사·신분증 문서, 교통부 240만 명 차량·410만 건 검사기록 탈취 주장(1만 달러 요구). 공식 확인 없음.]]></description>
-</item>
-<item>
-<title>🌐 💊 신흥 랜섬웨어 ‘Red John’, 아스트라제네카·사노피·다케다 등 글로벌 제약사 연쇄 등재(미확인)</title>
-<link>https://www.ransomware.live/id/QXN0cmFaZW5lY2FAUmVkIEpvaG4</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/QXN0cmFaZW5lY2FAUmVkIEpvaG4</guid>
-<pubDate>Wed, 30 Dec 2026 19:09:48 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[Sanofi(직원·병원 38만여 건)·Takeda(의사 10.6만 건)·AstraZeneca 등 CRM·영업 데이터 탈취 주장. 공개 시한 2027-01-28 UTC, 공식 확인 없음.]]></description>
 </item>
 </channel>
 </rss>
