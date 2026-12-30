@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Wed, 30 Dec 2026 22:09:24 +0900</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 00:09:45 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇺🇸 🏛️ ‘Rhysida’, 美 월러 카운티 보안관실 해킹·대량 정보 탈취 주장(미확인)</title>
+<link>https://www.ransomware.live/id/V2FsbGVyIENvdW50eSBTaGVyaWZmIE9mZmljZUByaHlzaWRh</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/V2FsbGVyIENvdW50eSBTaGVyaWZmIE9mZmljZUByaHlzaWRh</guid>
+<pubDate>Thu, 31 Dec 2026 00:09:45 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[수용자·체포·911·교통단속 기록과 SSN 5,735건, 직원 161명 주소, GPS 2.1억 건, 카드 CVV 등 탈취 주장(1/6 공개 예고).]]></description>
+</item>
 <item>
 <title>🇰🇷 💊 삼진제약 웹서비스 SQL 인젝션 공격…이메일 정보 유출 가능성</title>
 <link>https://biz.newdaily.co.kr/site/data/html/2026/12/30/2026123050423.html</link>
@@ -93,14 +101,6 @@
 <pubDate>Wed, 30 Dec 2026 17:24:42 +0900</pubDate>
 <category>파이낸셜뉴스</category>
 <description><![CDATA[지난 12일 한국신용카드결제 '스마트RPA' 해킹으로 신한카드에 이어 케이뱅크 고객 카드번호도 유출 확인. 24시간 FDS 가동·카드 정지 및 무료 재발급 권고.]]></description>
-</item>
-<item>
-<title>🇸🇬 🏥 싱가포르 NTUC Health 방문객 관리 시스템 침해…4,000명 정보 노출 가능성</title>
-<link>https://www.channelnewsasia.com/singapore/ntuc-health-nursing-homes-data-breach-cybersecurity-6742681</link>
-<guid isPermaLink="false">https://www.channelnewsasia.com/singapore/ntuc-health-nursing-homes-data-breach-cybersecurity-6742681</guid>
-<pubDate>Wed, 30 Dec 2026 17:09:22 +0900</pubDate>
-<category>CNA</category>
-<description><![CDATA[요양원 6곳 VMS 무단 접근으로 고객·방문객·직원 약 4,000명의 성명·NRIC·전화번호·생년월일 노출 가능성. 진료·재무 기록은 별도 시스템이라 무영향.]]></description>
 </item>
 </channel>
 </rss>
