@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Wed, 30 Dec 2026 18:12:34 +0900</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 18:24:26 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🏦 하나은행 인니법인, 14억 원 비정상이체 발생…해킹 가능성 조사</title>
+<link>https://www.yna.co.kr/view/AKR20261230166300002</link>
+<guid isPermaLink="false">https://www.yna.co.kr/view/AKR20261230166300002</guid>
+<pubDate>Wed, 30 Dec 2026 18:24:26 +0900</pubDate>
+<category>연합뉴스</category>
+<description><![CDATA[지난 13일 비대면 뱅킹 시스템서 외부 비정상 접근 추정 14억 원 이체 확인(30일 공시). 즉시 거래정지·접근 차단으로 금전 피해는 없다고 밝힘.]]></description>
+</item>
 <item>
 <title>🇸🇬 🏥 [후속] 싱가포르 NHG Health 해킹, 24만6천 명 건강검진·접종 정보도 노출</title>
 <link>https://www.channelnewsasia.com/singapore/nhg-health-cybersecurity-incident-data-breach-6742701</link>
@@ -93,14 +101,6 @@
 <pubDate>Wed, 30 Dec 2026 14:39:40 +0900</pubDate>
 <category>The Hacker News</category>
 <description><![CDATA[Teclib GLPI(2종)·CAREL boss·Nu.Validator(CVSS 9.8, W3C 침해 악용) 실제 악용 확인, 2027-01-01까지 패치 권고.]]></description>
-</item>
-<item>
-<title>🇰🇷 🛒 골프 플랫폼 ‘골마켓’ 해킹…ID·암호화 비밀번호 등 유출</title>
-<link>https://www.dailysecu.com/news/articleView.html?idxno=210603</link>
-<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210603</guid>
-<pubDate>Wed, 30 Dec 2026 14:39:39 +0900</pubDate>
-<category>데일리시큐</category>
-<description><![CDATA[27일 약 3시간 35분 비정상 접근으로 가입일·이메일·휴대폰·ID·암호화 비밀번호 유출. KISA·개보위 신고, 피해 인원 미공개.]]></description>
 </item>
 </channel>
 </rss>
