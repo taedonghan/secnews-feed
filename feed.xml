@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Wed, 30 Dec 2026 14:39:39 +0900</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 15:40:03 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🚢 국내 운반선에 해외 해커 침입 의심 정황…해경 승선 조사</title>
+<link>https://www.yna.co.kr/view/AKR20261230131400051</link>
+<guid isPermaLink="false">https://www.yna.co.kr/view/AKR20261230131400051</guid>
+<pubDate>Wed, 30 Dec 2026 15:40:03 +0900</pubDate>
+<category>연합뉴스</category>
+<description><![CDATA[남해해경청이 경남 묘박지 정박 국내 선사 운반선 A호에 승선해 해외 해커 침입 추정 접속 기록·피해 규모를 조사 중.]]></description>
+</item>
 <item>
 <title>🇺🇸 🏥 美 의료체계 CommonSpirit, ‘Obsoft’ 124만 환자 정보 탈취 주장(미확인)</title>
 <link>https://www.ransomware.live/id/Q29tbW9uU3Bpcml0QE9CU09GVA</link>
@@ -93,14 +101,6 @@
 <pubDate>Wed, 30 Dec 2026 11:24:20 +0900</pubDate>
 <category>이투데이</category>
 <description><![CDATA[25일 외부 침입 시도를 확인해 영상수어상담을 선제 중단하고 29일 공지. 고객정보 유출은 없어 금융당국 미보고, 이메일·채팅 상담은 정상 운영.]]></description>
-</item>
-<item>
-<title>🇰🇷 💳 [후속] 토스 ‘나이트폴’ 해킹, 계약 두 달 만에 발생…구글 일부 파일 접근 정황</title>
-<link>https://biz.chosun.com/stock/finance/2026/12/30/WC7VVCA5FZDKNDXCEFFEFDAKUY/?utm_source=naver&amp;utm_medium=original&amp;utm_campaign=biz</link>
-<guid isPermaLink="false">https://biz.chosun.com/stock/finance/2026/12/30/WC7VVCA5FZDKNDXCEFFEFDAKUY/?utm_source=naver&amp;utm_medium=original&amp;utm_campaign=biz</guid>
-<pubDate>Wed, 30 Dec 2026 10:54:13 +0900</pubDate>
-<category>조선비즈</category>
-<description><![CDATA[토스가 10월 말 도입한 美 보안업체 나이트폴이 56일 만에 해킹돼 24일 탈취 키로 슬랙·구글 일부 파일에 접근한 정황이 전해짐. 권한 범위·파일 내용은 미공개.]]></description>
 </item>
 </channel>
 </rss>
