@@ -4,8 +4,24 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Wed, 30 Dec 2026 11:54:18 +0900</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 12:39:25 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🌐 💻 아파치 SW 재단, Syncope 공개 데모 통해 내부 시스템·백업 침해</title>
+<link>https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html</guid>
+<pubDate>Wed, 30 Dec 2026 12:39:26 +0900</pubDate>
+<category>The Hacker News</category>
+<description><![CDATA[관리자 계정이 노출된 Syncope 데모와 CVE-2026-149407(CVSS 7.2) 악용으로 백업·자격증명 노출. 소스코드 미영향 추정, 4.1.5·4.2.0 업그레이드 권고.]]></description>
+</item>
+<item>
+<title>🇰🇷 🏭 KG스틸 업무시스템 3곳 해킹…주민번호·계좌번호 등 유출</title>
+<link>https://www.dailysecu.com/news/articleView.html?idxno=210598</link>
+<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210598</guid>
+<pubDate>Wed, 30 Dec 2026 12:39:25 +0900</pubDate>
+<category>데일리시큐</category>
+<description><![CDATA[12-24 비즈플라자·전자구매·안전보건시스템 침해로 고객·협력사 주민등록번호·계좌번호·비밀번호 등 유출 확인. 접속 차단 및 개보위 신고·개별 통지 진행.]]></description>
+</item>
 <item>
 <title>🇰🇷 🏛️ [후속] 노란우산 해킹, 주민번호·여권번호 등 추가 유출 확인</title>
 <link>https://www.yna.co.kr/view/AKR20261230091051030</link>
@@ -85,22 +101,6 @@
 <pubDate>Wed, 30 Dec 2026 09:24:16 +0900</pubDate>
 <category>Ransomware.live</category>
 <description><![CDATA[Climax Inc가 global.fujifilm.com 대상 17.5GB 탈취를 주장하며 2027년 1월 6일 공개를 예고함(공격 추정 12월 23일). 공식 확인 없음.]]></description>
-</item>
-<item>
-<title>🇰🇷 🏭 [후속] 삼성그룹 1TB 탈취 주장 ‘하이플록’, 한 달 만에 일부 자료 공개 주장</title>
-<link>https://www.dailysecu.com/news/articleView.html?idxno=210593</link>
-<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210593</guid>
-<pubDate>Wed, 30 Dec 2026 08:24:20 +0900</pubDate>
-<category>데일리시큐</category>
-<description><![CDATA[하이플록이 29일 다크웹에 삼성 관련 일부 자료 공개 게시물을 올리고 협상 요구(해외 8개국 언급). 실제 데이터 진위와 피해 범위는 미확인.]]></description>
-</item>
-<item>
-<title>🇹🇼 🏭 [후속] 어드밴텍, 한국 고객 개인정보 실제 유출 확인</title>
-<link>https://www.epnc.co.kr/news/articleView.html?idxno=411936</link>
-<guid isPermaLink="false">https://www.epnc.co.kr/news/articleView.html?idxno=411936</guid>
-<pubDate>Wed, 30 Dec 2026 08:10:13 +0900</pubDate>
-<category>테크월드</category>
-<description><![CDATA[17일 본사 CRM 침해로 국내 고객 성명·이메일·사업자등록증 정보·주문 내역 유출. 23일 본사 인정 후 27일 통지로 열흘 지연 논란.]]></description>
 </item>
 </channel>
 </rss>
