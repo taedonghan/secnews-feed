@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Wed, 30 Dec 2026 21:11:39 +0900</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 22:09:24 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 💊 삼진제약 웹서비스 SQL 인젝션 공격…이메일 정보 유출 가능성</title>
+<link>https://biz.newdaily.co.kr/site/data/html/2026/12/30/2026123050423.html</link>
+<guid isPermaLink="false">https://biz.newdaily.co.kr/site/data/html/2026/12/30/2026123050423.html</guid>
+<pubDate>Wed, 30 Dec 2026 22:09:24 +0900</pubDate>
+<category>뉴데일리</category>
+<description><![CDATA[27일 외부 공격으로 DB 무단 접근 파악, IP 차단·관계기관 신고. 실제 유출 여부는 조사 중.]]></description>
+</item>
 <item>
 <title>🇺🇸 🏦 ‘Nullset’, 美 세무업체 N.A.B 265GB·SSN 41만 건 탈취 주장(미확인)</title>
 <link>https://www.ransomware.live/id/Ti5BLkIgQWNjb3VudGluZyBhbmQgVGF4IFNlcnZpY2VzQE51bGxTZXQ</link>
@@ -93,14 +101,6 @@
 <pubDate>Wed, 30 Dec 2026 17:09:22 +0900</pubDate>
 <category>CNA</category>
 <description><![CDATA[요양원 6곳 VMS 무단 접근으로 고객·방문객·직원 약 4,000명의 성명·NRIC·전화번호·생년월일 노출 가능성. 진료·재무 기록은 별도 시스템이라 무영향.]]></description>
-</item>
-<item>
-<title>🇰🇷 📧 [후속] 국내 5개사 랜섬웨어 주장, 다우오피스 연동 임직원 메일 백업 공개</title>
-<link>https://www.boannews.com/news/articleView.html?idxno=148367</link>
-<guid isPermaLink="false">https://www.boannews.com/news/articleView.html?idxno=148367</guid>
-<pubDate>Wed, 30 Dec 2026 16:39:39 +0900</pubDate>
-<category>보안뉴스</category>
-<description><![CDATA[MetaEncryptor가 한싹·KCC정보통신·아이커머·두원정공·신우ENG 5곳의 직원 1인 메일 백업 압축파일을 공개. 5곳 모두 다우오피스 메일 호스팅(동일 IP) 사용 확인.]]></description>
 </item>
 </channel>
 </rss>
