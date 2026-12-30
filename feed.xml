@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Wed, 30 Dec 2026 20:54:34 +0900</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 21:11:39 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇺🇸 🏦 ‘Nullset’, 美 세무업체 N.A.B 265GB·SSN 41만 건 탈취 주장(미확인)</title>
+<link>https://www.ransomware.live/id/Ti5BLkIgQWNjb3VudGluZyBhbmQgVGF4IFNlcnZpY2VzQE51bGxTZXQ</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/Ti5BLkIgQWNjb3VudGluZyBhbmQgVGF4IFNlcnZpY2VzQE51bGxTZXQ</guid>
+<pubDate>Wed, 30 Dec 2026 21:11:39 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[신흥 그룹이 텍사스 세무·회계사 침해 및 W-2·은행 계좌 등 유출을 주장. 1월 5일 공개 예고, 노출 신호 0건·공식 미확인.]]></description>
+</item>
 <item>
 <title>🌐 💻 신종 macOS 악성코드 ‘RPG Stealer’, 크롬 업데이트 위장해 비밀번호·AI 도구 계정 탈취</title>
 <link>https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html</link>
@@ -93,14 +101,6 @@
 <pubDate>Wed, 30 Dec 2026 16:39:39 +0900</pubDate>
 <category>보안뉴스</category>
 <description><![CDATA[MetaEncryptor가 한싹·KCC정보통신·아이커머·두원정공·신우ENG 5곳의 직원 1인 메일 백업 압축파일을 공개. 5곳 모두 다우오피스 메일 호스팅(동일 IP) 사용 확인.]]></description>
-</item>
-<item>
-<title>🇰🇷 📱 SKT, 해외 IP 해킹 시도 증가에 ‘문자보내기·문자매니저’ 해외 접속 차단</title>
-<link>https://www.inews24.com/view/9993657</link>
-<guid isPermaLink="false">https://www.inews24.com/view/9993657</guid>
-<pubDate>Wed, 30 Dec 2026 16:24:24 +0900</pubDate>
-<category>아이뉴스24</category>
-<description><![CDATA[SK텔레콤이 30일부터 별도 공지 시까지 T월드 문자보내기·문자매니저 해외 접속을 차단(해킹 시도 규모·침해 여부 미공개).]]></description>
 </item>
 </channel>
 </rss>
