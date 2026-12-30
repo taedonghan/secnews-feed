@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Wed, 30 Dec 2026 19:09:48 +0900</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 20:09:19 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇭 🏛️ ‘Kodot’, 캄보디아 내무부·교통부 대량 정보 탈취 주장(미확인)</title>
+<link>https://www.ransomware.live/id/bXB3dC5nb3Yua2hAS29kb3Q</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/bXB3dC5nb3Yua2hAS29kb3Q</guid>
+<pubDate>Wed, 30 Dec 2026 20:09:19 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[내무부 공무원·경찰 1만280명 인사·신분증 문서, 교통부 240만 명 차량·410만 건 검사기록 탈취 주장(1만 달러 요구). 공식 확인 없음.]]></description>
+</item>
 <item>
 <title>🌐 💊 신흥 랜섬웨어 ‘Red John’, 아스트라제네카·사노피·다케다 등 글로벌 제약사 연쇄 등재(미확인)</title>
 <link>https://www.ransomware.live/id/QXN0cmFaZW5lY2FAUmVkIEpvaG4</link>
@@ -93,14 +101,6 @@
 <pubDate>Wed, 30 Dec 2026 16:09:44 +0900</pubDate>
 <category>연합뉴스</category>
 <description><![CDATA[미즈호은행이 2027년 1월 1일 02시~3일 08시 인터넷·모바일·텔레폰 뱅킹을 예방 차원으로 중단(실제 침해 피해 없음, ATM은 정상).]]></description>
-</item>
-<item>
-<title>🇰🇷 🚢 국내 운반선에 해외 해커 침입 의심 정황…해경 승선 조사</title>
-<link>https://www.yna.co.kr/view/AKR20261230131400051</link>
-<guid isPermaLink="false">https://www.yna.co.kr/view/AKR20261230131400051</guid>
-<pubDate>Wed, 30 Dec 2026 15:40:03 +0900</pubDate>
-<category>연합뉴스</category>
-<description><![CDATA[남해해경청이 경남 묘박지 정박 국내 선사 운반선 A호에 승선해 해외 해커 침입 추정 접속 기록·피해 규모를 조사 중.]]></description>
 </item>
 </channel>
 </rss>
