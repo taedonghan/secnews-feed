@@ -4,8 +4,24 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Thu, 31 Dec 2026 17:09:34 +0900</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 17:39:48 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇯🇵 🏭 BrainCipher, 日 전자부품사 TDK 피해 등재(미확인)</title>
+<link>https://www.ransomware.live/id/dGRrLmNvbUBCcmFpbkNpcGhlcg</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/dGRrLmNvbUBCcmFpbkNpcGhlcg</guid>
+<pubDate>Thu, 31 Dec 2026 17:39:49 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[랜섬웨어 그룹 BrainCipher가 일본 글로벌 전자부품 기업 TDK(tdk.com)를 유출 사이트에 등재하고 2027년 1월 20일을 공개 시한으로 예고했다. 실제 침해·탈취 규모는 미확인이다.]]></description>
+</item>
+<item>
+<title>🇰🇷 💳 세금환급 플랫폼 ‘덧셈’ 개인정보 유출…일부 계좌·결제정보 포함</title>
+<link>https://www.cnbnews.com/news/articleView.html?idxno=1030873</link>
+<guid isPermaLink="false">https://www.cnbnews.com/news/articleView.html?idxno=1030873</guid>
+<pubDate>Thu, 31 Dec 2026 17:39:48 +0900</pubDate>
+<category>CNB뉴스</category>
+<description><![CDATA[12월 16·22일 두 차례 외부 비인가 접속으로 이름·전화번호·환급 내역과 일부 고객 계좌번호·결제정보·신청서 파일이 유출됐다. 28일 인지·차단 후 관계기관에 신고하고 29일부터 개별 통지 중이다(규모 비공개).]]></description>
+</item>
 <item>
 <title>🇰🇷 🎮 액토즈소프트 ‘파이널판타지14’, 위탁사 해킹으로 이메일·ID 유출 가능성</title>
 <link>https://www.ff14.co.kr/news/notice/view/3189</link>
@@ -85,22 +101,6 @@
 <pubDate>Thu, 31 Dec 2026 14:24:29 +0900</pubDate>
 <category>IT조선</category>
 <description><![CDATA[이달 8~30일 호주·뉴질랜드 식료품과 BIG W 등 약 10억 호주달러 매출 피해를 공시했다. ERP·WMS 복구를 마쳐 내년 1월 말 정상화 계획이다.]]></description>
-</item>
-<item>
-<title>🌐 💻 Zoho, 직원 계정 2곳 침해로 고객 데이터 탈취 확인</title>
-<link>https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html</link>
-<guid isPermaLink="false">https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html</guid>
-<pubDate>Thu, 31 Dec 2026 11:39:18 +0900</pubDate>
-<category>The Hacker News</category>
-<description><![CDATA[사회공학으로 직원 계정 2곳을 탈취해 고객 연락처·구독·청구서 정보 등을 복사했다. 비밀번호·결제카드·앱 내 고객 업무 데이터는 미노출.]]></description>
-</item>
-<item>
-<title>🇪🇸 🏢 스페인축구협회(RFEF), 사이버공격 피해…선수 등록 플랫폼 차질</title>
-<link>https://www.yna.co.kr/view/AKR20261231072900007</link>
-<guid isPermaLink="false">https://www.yna.co.kr/view/AKR20261231072900007</guid>
-<pubDate>Thu, 31 Dec 2026 11:39:17 +0900</pubDate>
-<category>연합뉴스</category>
-<description><![CDATA[선수 라이선스·가입 관리 플랫폼 '페닉스'가 사이버공격을 받아 개인정보보호 당국에 신고하고 점진 복구 중이며 업무가 지연되고 있다.]]></description>
 </item>
 </channel>
 </rss>
