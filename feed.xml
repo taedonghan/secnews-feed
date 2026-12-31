@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Thu, 31 Dec 2026 21:39:45 +0900</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 00:09:46 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🌐 💻 해커 그룹, iOS 취약점 결합 익스플로잇 ‘d0wnp0ur’ 무기화 가속</title>
+<link>https://www.channelnewsasia.com/business/hackers-race-weaponize-recently-discovered-ios-vulnerabilities-researchers-say-6745016</link>
+<guid isPermaLink="false">https://www.channelnewsasia.com/business/hackers-race-weaponize-recently-discovered-ios-vulnerabilities-researchers-say-6745016</guid>
+<pubDate>Fri, 01 Jan 2027 00:09:46 +0900</pubDate>
+<category>CNA</category>
+<description><![CDATA[iOS 27.3 미적용 아이폰 최대 3.5억 대 영향 가능. 변조 웹 방문만으로 웹 트래픽 탈취·계정 침해 우려.]]></description>
+</item>
 <item>
 <title>🇺🇸 💻 GitHub, Actions 워크플로우 결함 긴급 패치</title>
 <link>https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html</link>
@@ -93,14 +101,6 @@
 <pubDate>Thu, 31 Dec 2026 17:39:48 +0900</pubDate>
 <category>CNB뉴스</category>
 <description><![CDATA[12월 16·22일 두 차례 외부 비인가 접속으로 이름·전화번호·환급 내역과 일부 고객 계좌번호·결제정보·신청서 파일이 유출됐다. 28일 인지·차단 후 관계기관에 신고하고 29일부터 개별 통지 중이다(규모 비공개).]]></description>
-</item>
-<item>
-<title>🇰🇷 🎮 액토즈소프트 ‘파이널판타지14’, 위탁사 해킹으로 이메일·ID 유출 가능성</title>
-<link>https://www.ff14.co.kr/news/notice/view/3189</link>
-<guid isPermaLink="false">https://www.ff14.co.kr/news/notice/view/3189</guid>
-<pubDate>Thu, 31 Dec 2026 17:09:34 +0900</pubDate>
-<category>파이널판타지14 공지</category>
-<description><![CDATA[메일 발송 위탁사 ㈜처음소프트(마이메일러)가 12월 25일 외부 불법 접근을 당해 이용자 이메일·계정명(ID) 유출 가능성이 제기됐다. 서버 격리·발송 중단 후 실제 유출 여부와 규모를 조사 중이다.]]></description>
 </item>
 </channel>
 </rss>
