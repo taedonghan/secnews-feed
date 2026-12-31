@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Thu, 31 Dec 2026 20:39:34 +0900</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 21:09:40 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 💻 [후속] LG CNS 등 4개 계열사, 입사지원자 개인정보 유출 가능성</title>
+<link>https://www.donga.com/news/Economy/article/all/20261231/135300421/1</link>
+<guid isPermaLink="false">https://www.donga.com/news/Economy/article/all/20261231/135300421/1</guid>
+<pubDate>Thu, 31 Dec 2026 21:09:40 +0900</pubDate>
+<category>동아일보</category>
+<description><![CDATA[6일 클라우드PC 침해 조사 중 LG CNS·엔솔·전자·화학 일부 입사지원자 이름·생년월일 유출 가능성이 추가 확인돼 28일부터 통지 중.]]></description>
+</item>
 <item>
 <title>🇰🇷 🏭 [단독] 현대차·기아 협력사 신영 다크웹 등재…5.3TB 탈취 주장</title>
 <link>https://www.dailysecu.com/news/articleView.html?idxno=210638</link>
@@ -93,14 +101,6 @@
 <pubDate>Thu, 31 Dec 2026 16:39:36 +0900</pubDate>
 <category>매일경제</category>
 <description><![CDATA[KFC코리아가 12월 26~28일 사내 그룹웨어 무단 접속으로 전·현직 임직원 급여·계좌·주민번호 일부와 협력사 연락처가 유출됐다. 계정·관리자 접근을 차단하고 KISA에 신고했으며 유출 인원은 미공개다.]]></description>
-</item>
-<item>
-<title>🇰🇷 💻 [단독] 구글 클라우드 국내 총판 에이클런 해킹…포털 접속 전면 제한</title>
-<link>https://www.dailysecu.com/news/articleView.html?idxno=210635</link>
-<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210635</guid>
-<pubDate>Thu, 31 Dec 2026 16:39:35 +0900</pubDate>
-<category>데일리시큐</category>
-<description><![CDATA[구글 클라우드 국내 공식 총판 에이클런(AICLRUN) 파트너 포털이 해킹돼 파트너사 담당자 성명·이메일·전화번호가 유출됐다. 구글 클라우드 자체 침해는 없으며 포털 접속을 전면 제한하고 사칭 주의를 당부했다.]]></description>
 </item>
 </channel>
 </rss>
