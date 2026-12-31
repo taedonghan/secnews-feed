@@ -4,8 +4,32 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Thu, 31 Dec 2026 15:39:29 +0900</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 16:24:33 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🏨 소노인터내셔널, 고객 개인정보 유출…내부 설정 오류</title>
+<link>https://www.yna.co.kr/view/AKR20261231124400030</link>
+<guid isPermaLink="false">https://www.yna.co.kr/view/AKR20261231124400030</guid>
+<pubDate>Thu, 31 Dec 2026 16:24:35 +0900</pubDate>
+<category>연합뉴스</category>
+<description><![CDATA[소노호텔앤리조트 내부 권한 설정 오류(해킹 아님)로 고객 이름·입퇴실일자·호텔명·일부 차량번호와 회원번호가 유출됐다. 28일 인지·차단 후 개인정보위에 신고했으며 피해 규모와 기간은 미공개다.]]></description>
+</item>
+<item>
+<title>🇰🇷 🏢 [단독] 세아그룹 보안 포털 해킹…임직원 모의훈련 결과 유출</title>
+<link>https://www.dailysecu.com/news/articleView.html?idxno=210633</link>
+<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210633</guid>
+<pubDate>Thu, 31 Dec 2026 16:24:34 +0900</pubDate>
+<category>데일리시큐</category>
+<description><![CDATA[세아그룹 보안 포털 ‘시큐센터’가 외부에 공개된 개발 서버 인증정보 악용으로 12월 24~25일 침해됐다. 재직자 악성메일 모의훈련 결과와 퇴직자 PC IP·최종 로그인·미사용 USB 현황 등이 유출됐으며 피해 인원은 미공개다.]]></description>
+</item>
+<item>
+<title>🇰🇷 🤖 [후속] LG AI연구원도 LG CNS 해킹 피해…연봉·진료기록 유출</title>
+<link>https://www.dailysecu.com/news/articleView.html?idxno=210634</link>
+<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210634</guid>
+<pubDate>Thu, 31 Dec 2026 16:24:33 +0900</pubDate>
+<category>데일리시큐</category>
+<description><![CDATA[LG CNS 인사시스템 기술지원(G-CSS) 침해로 전·현직 임직원의 주민등록번호·연봉·계좌·건강·임신·진료기록까지 유출됐다. 연구원 측은 AI 연구자료 유출은 미확인이며 전체 피해 규모는 공개되지 않았다.]]></description>
+</item>
 <item>
 <title>🇺🇸 💻 CISA, 트렐릭스·페이퍼컷·VM웨어 결함 8건 KEV 등재</title>
 <link>https://www.boannews.com/news/articleView.html?idxno=148370</link>
@@ -77,30 +101,6 @@
 <pubDate>Thu, 31 Dec 2026 09:09:37 +0900</pubDate>
 <category>데일리시큐</category>
 <description><![CDATA[토스·싱가포르 엔다우어스 유출을 부른 DLP 업체 나이트폴이 30일 운영 인프라 침해 및 고객사 연동 인증정보 노출을 공식 인정했습니다. 외부 전문기업과 조사 중.]]></description>
-</item>
-<item>
-<title>🇰🇷 🎮 웹젠 글로벌 ‘썬 클래식’ 해킹…이용자 아이디·이메일 유출</title>
-<link>https://www.dailysecu.com/news/articleView.html?idxno=210623</link>
-<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210623</guid>
-<pubDate>Thu, 31 Dec 2026 08:54:25 +0900</pubDate>
-<category>데일리시큐</category>
-<description><![CDATA[12월 초 비인가 접근으로 일부 이용자 계정 ID·이메일이 유출됐습니다(비밀번호·결제정보 미노출). 25일 확인·28일 공지, 비밀번호 변경 권고.]]></description>
-</item>
-<item>
-<title>🇰🇷 🛒 [후속] 동대문엽기떡볶이 해킹, MS IIS ‘네메시스’ 취약점 악용 확인</title>
-<link>https://www.dailysecu.com/news/articleView.html?idxno=210624</link>
-<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210624</guid>
-<pubDate>Thu, 31 Dec 2026 08:54:24 +0900</pubDate>
-<category>데일리시큐</category>
-<description><![CDATA[핫시즈너 웹서버 침해 원인이 CVSS 9.8 RCE 취약점 네메시스(CVE-2026-142748) 악용으로 확인됐습니다. 주민번호·계좌번호 유출 가능성 조사 중.]]></description>
-</item>
-<item>
-<title>🇰🇷 🛒 농축수산물 거래 플랫폼 ‘비굿’ 해킹…계좌·계약·통장 사본 유출</title>
-<link>https://www.dailysecu.com/news/articleView.html?idxno=210625</link>
-<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210625</guid>
-<pubDate>Thu, 31 Dec 2026 08:54:23 +0900</pubDate>
-<category>데일리시큐</category>
-<description><![CDATA[에스앤이컴퍼니에 한 달 넘게(11/22~12/24) 무단 접근해 거래처 계좌번호·계약정보·통장/사업자등록증 사본이 유출됐습니다. 서비스 중단 및 신고 완료.]]></description>
 </item>
 </channel>
 </rss>
