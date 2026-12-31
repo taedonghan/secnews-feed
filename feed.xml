@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Thu, 31 Dec 2026 14:24:29 +0900</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 14:39:18 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🌐 💻 🇰🇷 🎓 [후속] 연세대 총장 공식 사과…새해 나흘간 주요 시스템 중단</title>
+<link>https://news.tvchosun.com/site/data/html_dir/2026/12/31/2026123190161.html</link>
+<guid isPermaLink="false">https://news.tvchosun.com/site/data/html_dir/2026/12/31/2026123190161.html</guid>
+<pubDate>Thu, 31 Dec 2026 14:39:18 +0900</pubDate>
+<category>TV조선</category>
+<description><![CDATA[24일 대표 홈페이지·연세포털 침해로 주민번호·계좌번호 등이 유출돼 1월 1일 0시~4일 오전 8시 일부 주요 정보시스템 운영을 중단한다.]]></description>
+</item>
 <item>
 <title>🌐 💻 🇦🇺 🛒 [후속] 호주 울워스 해킹 누적 매출 피해 8,620억 원으로 확대</title>
 <link>https://it.chosun.com/news/articleView.html?idxno=3000000004598</link>
@@ -93,14 +101,6 @@
 <pubDate>Thu, 31 Dec 2026 05:54:50 +0900</pubDate>
 <category>Ransomware.live</category>
 <description><![CDATA[미국 광학 커넥터 업체 US Conec의 임직원 SSN·여권·의료정보·고객·재무·ITAR 수출통제 자료 등 378만 건(4.3TB) 탈취 주장. 공식 미확인, 1월 6일 공개 예고.]]></description>
-</item>
-<item>
-<title>🇮🇹 🏦 이탈리아 금융 IT 위탁사 ‘엑스체인징’ 해킹…금융사 30곳 영향 추정</title>
-<link>https://www.dailysecu.com/news/articleView.html?idxno=210621</link>
-<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210621</guid>
-<pubDate>Thu, 31 Dec 2026 05:54:49 +0900</pubDate>
-<category>데일리시큐</category>
-<description><![CDATA[감독보고 문서 교환 시스템이 9월 말~10월 초 침입돼 삭소 SIM·유리존 등 금융사 약 30곳의 전·현 고객 이름·생년월일·신분증 정보 등이 노출됐을 우려가 있다.]]></description>
 </item>
 </channel>
 </rss>
