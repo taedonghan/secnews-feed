@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Fri, 01 Jan 2027 01:09:33 +0900</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 02:09:17 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇧🇷 🎓 Kodot, 브라질 의학교육 플랫폼 MedSimple DB 탈취 주장(미확인)</title>
+<link>https://www.ransomware.live/id/bWVkc2ltcGxlLmNvbUBLb2RvdA</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/bWVkc2ltcGxlLmNvbUBLb2RvdA</guid>
+<pubDate>Fri, 01 Jan 2027 02:09:17 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[회원 4.78만 명 프로필·2FA 비밀키·결제 7.7만 건·채팅 35.4만 건 유출 주장(몸값 $9,800). 신흥 그룹 주장으로 검증 필요.]]></description>
+</item>
 <item>
 <title>🇫🇷 🏛️ 프랑스 신분증 발급기관(ANTS), 데이터 유출로 서비스 중단</title>
 <link>https://www.channelnewsasia.com/business/frances-id-agency-suspends-services-after-data-breach-6745061</link>
@@ -93,14 +101,6 @@
 <pubDate>Thu, 31 Dec 2026 19:24:28 +0900</pubDate>
 <category>세계타임즈</category>
 <description><![CDATA[운영 지원 용역업체의 네이버클라우드 사용 중 사이버 침해가 발생해 참여자 개인정보가 유출됐다. 30일 저녁 유출이 최종 확인돼 31일 문자 안내와 개인정보위 신고, 전체 위탁기관 긴급 점검에 들어갔다.]]></description>
-</item>
-<item>
-<title>🇰🇷 🥛 hy 전자서명 시스템 해킹…임직원·매니저 2만4,000명 유출</title>
-<link>https://www.newsis.com/view/NISX20261231_0003931838</link>
-<guid isPermaLink="false">https://www.newsis.com/view/NISX20261231_0003931838</guid>
-<pubDate>Thu, 31 Dec 2026 18:09:24 +0900</pubDate>
-<category>뉴시스</category>
-<description><![CDATA[지난달 14~15일 외부 비정상 접근으로 사번·매니저 코드·암호화된 비밀번호·이름 등 내부 인원 2만4,000명 정보가 유출됐다. 접속 경로 차단과 KISA 신고를 마치고 31일 문자 안내·사과했다.]]></description>
 </item>
 </channel>
 </rss>
