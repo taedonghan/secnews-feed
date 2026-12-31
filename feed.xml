@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Thu, 31 Dec 2026 09:09:37 +0900</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 10:24:16 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🌐 🤖 [후속] AI 에이전트, Halo2Shell 공개 24일 전부터 HaloPSA API 악용 확인</title>
+<link>https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html</guid>
+<pubDate>Thu, 31 Dec 2026 10:24:16 +0900</pubDate>
+<category>The Hacker News</category>
+<description><![CDATA[러시아어권 AI 공격 도구 ‘Numa’가 12월 3일 공개 OpenAPI 명세를 훑어 HaloPSA 익명 티켓 API를 사전 탐색한 사실이 확인됐습니다. 별도 그룹은 HaloPSA·PaperCut·ActiveMQ를 연계 악용해 채굴기를 배포 중.]]></description>
+</item>
 <item>
 <title>🇺🇸 💻 [후속] 美 보안기업 나이트폴 CEO, 인프라 침해·연동 키 노출 공식 인정</title>
 <link>https://www.dailysecu.com/news/articleView.html?idxno=210627</link>
@@ -93,14 +101,6 @@
 <pubDate>Thu, 31 Dec 2026 00:39:50 +0900</pubDate>
 <category>WaterISAC</category>
 <description><![CDATA[CVE-2026-152654(CVSS 9.8) 실제 악용이 확인돼 CISA가 12월 31일까지 패치 시한 지정. 12.4.3-04052 업데이트 및 관리 인터페이스 외부 차단 권고.]]></description>
-</item>
-<item>
-<title>🌐 💻 Ubiquiti UniFi OS 치명적 인증 우회·정보 노출 취약점 10건 패치</title>
-<link>https://thehackernews.com/2026/12/ubiquiti-patches-critical.html</link>
-<guid isPermaLink="false">https://thehackernews.com/2026/12/ubiquiti-patches-critical.html</guid>
-<pubDate>Thu, 31 Dec 2026 00:39:49 +0900</pubDate>
-<category>The Hacker News</category>
-<description><![CDATA[라우터·게이트웨이·방화벽 등 UniFi OS에서 CVE-2026-162355/162356(CVSS 9.6)·162357(9.0) 등 수정. 6.1.13 이상 업데이트 권고.]]></description>
 </item>
 </channel>
 </rss>
