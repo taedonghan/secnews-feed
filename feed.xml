@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Thu, 31 Dec 2026 16:39:35 +0900</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 17:09:34 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🎮 액토즈소프트 ‘파이널판타지14’, 위탁사 해킹으로 이메일·ID 유출 가능성</title>
+<link>https://www.ff14.co.kr/news/notice/view/3189</link>
+<guid isPermaLink="false">https://www.ff14.co.kr/news/notice/view/3189</guid>
+<pubDate>Thu, 31 Dec 2026 17:09:34 +0900</pubDate>
+<category>파이널판타지14 공지</category>
+<description><![CDATA[메일 발송 위탁사 ㈜처음소프트(마이메일러)가 12월 25일 외부 불법 접근을 당해 이용자 이메일·계정명(ID) 유출 가능성이 제기됐다. 서버 격리·발송 중단 후 실제 유출 여부와 규모를 조사 중이다.]]></description>
+</item>
 <item>
 <title>🇰🇷 🍔 [단독] KFC코리아, 임직원 급여·계좌번호 등 유출</title>
 <link>https://www.mk.co.kr/article/12247075</link>
@@ -93,14 +101,6 @@
 <pubDate>Thu, 31 Dec 2026 11:39:17 +0900</pubDate>
 <category>연합뉴스</category>
 <description><![CDATA[선수 라이선스·가입 관리 플랫폼 '페닉스'가 사이버공격을 받아 개인정보보호 당국에 신고하고 점진 복구 중이며 업무가 지연되고 있다.]]></description>
-</item>
-<item>
-<title>🇯🇵 💻 [후속] 日 GMO 해킹 접촉 X 계정, 北 ‘IT 노동자’ 연결 흔적 확인</title>
-<link>https://www.yna.co.kr/view/AKR20261231066800073</link>
-<guid isPermaLink="false">https://www.yna.co.kr/view/AKR20261231066800073</guid>
-<pubDate>Thu, 31 Dec 2026 11:24:22 +0900</pubDate>
-<category>연합뉴스</category>
-<description><![CDATA[교도통신 분석 결과 GMO 해킹 당시 접촉·협박 URL을 유포한 X 계정이 북한 ‘워터플럼’ 수법과 일치하며 관련 깃허브 연결 흔적이 확인됐다.]]></description>
 </item>
 </channel>
 </rss>
