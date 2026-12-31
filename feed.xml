@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Thu, 31 Dec 2026 10:24:16 +0900</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 11:24:22 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇯🇵 💻 [후속] 日 GMO 해킹 접촉 X 계정, 北 ‘IT 노동자’ 연결 흔적 확인</title>
+<link>https://www.yna.co.kr/view/AKR20261231066800073</link>
+<guid isPermaLink="false">https://www.yna.co.kr/view/AKR20261231066800073</guid>
+<pubDate>Thu, 31 Dec 2026 11:24:22 +0900</pubDate>
+<category>연합뉴스</category>
+<description><![CDATA[교도통신 분석 결과 GMO 해킹 당시 접촉·협박 URL을 유포한 X 계정이 북한 ‘워터플럼’ 수법과 일치하며 관련 깃허브 연결 흔적이 확인됐다.]]></description>
+</item>
 <item>
 <title>🌐 🤖 [후속] AI 에이전트, Halo2Shell 공개 24일 전부터 HaloPSA API 악용 확인</title>
 <link>https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html</link>
@@ -93,14 +101,6 @@
 <pubDate>Thu, 31 Dec 2026 03:09:29 +0900</pubDate>
 <category>Ransomware.live</category>
 <description><![CDATA[2017~2026년 주문 85만5,855건(591.7MB, 입금·수신·환불 주소 및 거래 ID 등) 유출 주장. Exposure signals 0건·공식 미확인.]]></description>
-</item>
-<item>
-<title>🇺🇸 💻 [후속] SonicWall SMA 1000 인증 우회 취약점 실제 악용 확인…CISA 긴급 패치 시한 지정</title>
-<link>https://www.waterisac.org/tlpclear-vulnerability-notification-sonicwall-sma-1000-actively-exploited</link>
-<guid isPermaLink="false">https://www.waterisac.org/tlpclear-vulnerability-notification-sonicwall-sma-1000-actively-exploited</guid>
-<pubDate>Thu, 31 Dec 2026 00:39:50 +0900</pubDate>
-<category>WaterISAC</category>
-<description><![CDATA[CVE-2026-152654(CVSS 9.8) 실제 악용이 확인돼 CISA가 12월 31일까지 패치 시한 지정. 12.4.3-04052 업데이트 및 관리 인터페이스 외부 차단 권고.]]></description>
 </item>
 </channel>
 </rss>
