@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Thu, 31 Dec 2026 20:09:39 +0900</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 20:24:33 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🏥 한국MSD, 글로벌 임상 플랫폼 해킹으로 계정·보안질문 유출</title>
+<link>https://biz.newdaily.co.kr/site/data/html/2026/12/31/2026123150294.html</link>
+<guid isPermaLink="false">https://biz.newdaily.co.kr/site/data/html/2026/12/31/2026123150294.html</guid>
+<pubDate>Thu, 31 Dec 2026 20:24:33 +0900</pubDate>
+<category>뉴데일리</category>
+<description><![CDATA[11월 6일 美 AG MedNet ‘주디’ 구형 서버 악용으로 이름·이메일·해시 비번·보안질문 등 유출. 서버 차단·비번 초기화(규모 비공개).]]></description>
+</item>
 <item>
 <title>🇰🇷 🏛️ [단독] 시흥산업진흥원 옛 그룹웨어 해킹…이메일 3개 계정 유출</title>
 <link>https://www.kyeonggi.com/article/20261231580253</link>
@@ -93,14 +101,6 @@
 <pubDate>Thu, 31 Dec 2026 16:24:35 +0900</pubDate>
 <category>연합뉴스</category>
 <description><![CDATA[소노호텔앤리조트 내부 권한 설정 오류(해킹 아님)로 고객 이름·입퇴실일자·호텔명·일부 차량번호와 회원번호가 유출됐다. 28일 인지·차단 후 개인정보위에 신고했으며 피해 규모와 기간은 미공개다.]]></description>
-</item>
-<item>
-<title>🇰🇷 🏢 [단독] 세아그룹 보안 포털 해킹…임직원 모의훈련 결과 유출</title>
-<link>https://www.dailysecu.com/news/articleView.html?idxno=210633</link>
-<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210633</guid>
-<pubDate>Thu, 31 Dec 2026 16:24:34 +0900</pubDate>
-<category>데일리시큐</category>
-<description><![CDATA[세아그룹 보안 포털 ‘시큐센터’가 외부에 공개된 개발 서버 인증정보 악용으로 12월 24~25일 침해됐다. 재직자 악성메일 모의훈련 결과와 퇴직자 PC IP·최종 로그인·미사용 USB 현황 등이 유출됐으며 피해 인원은 미공개다.]]></description>
 </item>
 </channel>
 </rss>
