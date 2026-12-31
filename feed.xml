@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Thu, 31 Dec 2026 15:24:29 +0900</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 15:39:29 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇺🇸 💻 CISA, 트렐릭스·페이퍼컷·VM웨어 결함 8건 KEV 등재</title>
+<link>https://www.boannews.com/news/articleView.html?idxno=148370</link>
+<guid isPermaLink="false">https://www.boannews.com/news/articleView.html?idxno=148370</guid>
+<pubDate>Thu, 31 Dec 2026 15:39:29 +0900</pubDate>
+<category>보안뉴스</category>
+<description><![CDATA[실제 공격에 악용된 트렐릭스 HX 3건·페이퍼컷 4건·VM웨어 v센터 1건을 추가했다. 미 연방기관은 6건을 1월 2일, 2건을 1월 13일까지 조치해야 한다.]]></description>
+</item>
 <item>
 <title>🇸🇬 🏥 [후속] 싱가포르 Action for AIDS, 2,100명 식별 가능 정보 노출 우려</title>
 <link>https://www.channelnewsasia.com/singapore/action-aids-singapore-suspected-data-breach-6744336</link>
@@ -93,14 +101,6 @@
 <pubDate>Thu, 31 Dec 2026 08:54:23 +0900</pubDate>
 <category>데일리시큐</category>
 <description><![CDATA[에스앤이컴퍼니에 한 달 넘게(11/22~12/24) 무단 접근해 거래처 계좌번호·계약정보·통장/사업자등록증 사본이 유출됐습니다. 서비스 중단 및 신고 완료.]]></description>
-</item>
-<item>
-<title>🇬🇧 🏛️ ‘Cuckleaks’, 경매사 소더비(Sotheby's) 고객 DB 공개 주장(미확인)</title>
-<link>https://www.ransomware.live/id/U290aGVieSdzQEN1Y2tMZWFrcw</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/U290aGVieSdzQEN1Y2tMZWFrcw</guid>
-<pubDate>Thu, 31 Dec 2026 07:39:25 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[신흥 그룹 Cuckleaks가 협상 결렬을 이유로 세계적 경매사 소더비의 왕족·자산가 포함 고객 DB 공개와 고객 개별 협박 이메일 발송을 주장. 공식 미확인.]]></description>
 </item>
 </channel>
 </rss>
