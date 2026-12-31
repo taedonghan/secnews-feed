@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Thu, 31 Dec 2026 14:39:18 +0900</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 15:24:29 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇸🇬 🏥 [후속] 싱가포르 Action for AIDS, 2,100명 식별 가능 정보 노출 우려</title>
+<link>https://www.channelnewsasia.com/singapore/action-aids-singapore-suspected-data-breach-6744336</link>
+<guid isPermaLink="false">https://www.channelnewsasia.com/singapore/action-aids-singapore-suspected-data-breach-6744336</guid>
+<pubDate>Thu, 31 Dec 2026 15:24:29 +0900</pubDate>
+<category>CNA</category>
+<description><![CDATA[침해 의심 시스템에 약 2,100명의 휴대전화·이메일과 HIV·STI 검사 결과 등이 담긴 것으로 예비 조사됐다. 연락처 수집을 일시 중단하고 경찰과 조사 중이다.]]></description>
+</item>
 <item>
 <title>🌐 💻 🇰🇷 🎓 [후속] 연세대 총장 공식 사과…새해 나흘간 주요 시스템 중단</title>
 <link>https://news.tvchosun.com/site/data/html_dir/2026/12/31/2026123190161.html</link>
@@ -93,14 +101,6 @@
 <pubDate>Thu, 31 Dec 2026 07:39:25 +0900</pubDate>
 <category>Ransomware.live</category>
 <description><![CDATA[신흥 그룹 Cuckleaks가 협상 결렬을 이유로 세계적 경매사 소더비의 왕족·자산가 포함 고객 DB 공개와 고객 개별 협박 이메일 발송을 주장. 공식 미확인.]]></description>
-</item>
-<item>
-<title>🇺🇸 🏭 ‘Rhysida’, 美 US Conec 4.3TB·ITAR 자료 탈취 주장(미확인)</title>
-<link>https://www.ransomware.live/id/VVMgQ29uZWNAcmh5c2lkYQ</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/VVMgQ29uZWNAcmh5c2lkYQ</guid>
-<pubDate>Thu, 31 Dec 2026 05:54:50 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[미국 광학 커넥터 업체 US Conec의 임직원 SSN·여권·의료정보·고객·재무·ITAR 수출통제 자료 등 378만 건(4.3TB) 탈취 주장. 공식 미확인, 1월 6일 공개 예고.]]></description>
 </item>
 </channel>
 </rss>
