@@ -4,8 +4,24 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Fri, 01 Jan 2027 00:09:46 +0900</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 01:09:33 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇫🇷 🏛️ 프랑스 신분증 발급기관(ANTS), 데이터 유출로 서비스 중단</title>
+<link>https://www.channelnewsasia.com/business/frances-id-agency-suspends-services-after-data-breach-6745061</link>
+<guid isPermaLink="false">https://www.channelnewsasia.com/business/frances-id-agency-suspends-services-after-data-breach-6745061</guid>
+<pubDate>Fri, 01 Jan 2027 01:09:34 +0900</pubDate>
+<category>CNA</category>
+<description><![CDATA[신분증·여권·면허 정보를 보관하는 ANTS가 침해 확인 후 31일 운영 중단·조사 착수. 올해 두 번째 유출 사고.]]></description>
+</item>
+<item>
+<title>🇺🇸 💻 ZeroTier, 제로데이 의심 침해 사고 공개…네트워크 재생성 권고</title>
+<link>https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html</guid>
+<pubDate>Fri, 01 Jan 2027 01:09:33 +0900</pubDate>
+<category>The Hacker News</category>
+<description><![CDATA[12월 18~22일 Legacy Central 무단 접근으로 DB·결제정보·컨트롤러 키 노출 우려. 패치·키 교체 후 MFA 재설정 권고.]]></description>
+</item>
 <item>
 <title>🌐 💻 해커 그룹, iOS 취약점 결합 익스플로잇 ‘d0wnp0ur’ 무기화 가속</title>
 <link>https://www.channelnewsasia.com/business/hackers-race-weaponize-recently-discovered-ios-vulnerabilities-researchers-say-6745016</link>
@@ -85,22 +101,6 @@
 <pubDate>Thu, 31 Dec 2026 18:09:24 +0900</pubDate>
 <category>뉴시스</category>
 <description><![CDATA[지난달 14~15일 외부 비정상 접근으로 사번·매니저 코드·암호화된 비밀번호·이름 등 내부 인원 2만4,000명 정보가 유출됐다. 접속 경로 차단과 KISA 신고를 마치고 31일 문자 안내·사과했다.]]></description>
-</item>
-<item>
-<title>🇯🇵 🏭 BrainCipher, 日 전자부품사 TDK 피해 등재(미확인)</title>
-<link>https://www.ransomware.live/id/dGRrLmNvbUBCcmFpbkNpcGhlcg</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/dGRrLmNvbUBCcmFpbkNpcGhlcg</guid>
-<pubDate>Thu, 31 Dec 2026 17:39:49 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[랜섬웨어 그룹 BrainCipher가 일본 글로벌 전자부품 기업 TDK(tdk.com)를 유출 사이트에 등재하고 2027년 1월 20일을 공개 시한으로 예고했다. 실제 침해·탈취 규모는 미확인이다.]]></description>
-</item>
-<item>
-<title>🇰🇷 💳 세금환급 플랫폼 ‘덧셈’ 개인정보 유출…일부 계좌·결제정보 포함</title>
-<link>https://www.cnbnews.com/news/articleView.html?idxno=1030873</link>
-<guid isPermaLink="false">https://www.cnbnews.com/news/articleView.html?idxno=1030873</guid>
-<pubDate>Thu, 31 Dec 2026 17:39:48 +0900</pubDate>
-<category>CNB뉴스</category>
-<description><![CDATA[12월 16·22일 두 차례 외부 비인가 접속으로 이름·전화번호·환급 내역과 일부 고객 계좌번호·결제정보·신청서 파일이 유출됐다. 28일 인지·차단 후 관계기관에 신고하고 29일부터 개별 통지 중이다(규모 비공개).]]></description>
 </item>
 </channel>
 </rss>
