@@ -4,8 +4,32 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Thu, 31 Dec 2026 19:24:28 +0900</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 20:09:39 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🏛️ [단독] 시흥산업진흥원 옛 그룹웨어 해킹…이메일 3개 계정 유출</title>
+<link>https://www.kyeonggi.com/article/20261231580253</link>
+<guid isPermaLink="false">https://www.kyeonggi.com/article/20261231580253</guid>
+<pubDate>Thu, 31 Dec 2026 20:09:41 +0900</pubDate>
+<category>경기일보</category>
+<description><![CDATA[16일 외부 접속 포착, 30일 유출 통보·31일 KISA 신고. 직원 3명 이메일 내 성명·연락처·사업자번호 등 유출 추정(주민번호 가능성).]]></description>
+</item>
+<item>
+<title>🇰🇷 🛒 ‘퀸잇’ 운영사 라포랩스, 입점사 정보 유출…계좌번호 포함</title>
+<link>https://www.dt.co.kr/article/12103366</link>
+<guid isPermaLink="false">https://www.dt.co.kr/article/12103366</guid>
+<pubDate>Thu, 31 Dec 2026 20:09:40 +0900</pubDate>
+<category>디지털타임즈</category>
+<description><![CDATA[27일 비인가 접근으로 입점사 사업자 계좌번호·수수료율·담당자 연락처 등 유출(고객 정보 미유출). 계정·IP 차단 및 KISA 신고.]]></description>
+</item>
+<item>
+<title>🇰🇷 🏭 [단독] 볼보차코리아 DMS 해킹…고객 이름·연락처 유출 가능성</title>
+<link>https://www.mt.co.kr/industry/2026/12/31/2026123119480969084</link>
+<guid isPermaLink="false">https://www.mt.co.kr/industry/2026/12/31/2026123119480969084</guid>
+<pubDate>Thu, 31 Dec 2026 20:09:39 +0900</pubDate>
+<category>머니투데이</category>
+<description><![CDATA[30일 딜러관리시스템 외부 비인가 접근으로 성명·이메일·전화번호·생년월일 등 유출 가능성. 경로 차단·조사 중이며 사칭 주의 안내.]]></description>
+</item>
 <item>
 <title>🇰🇷 🏛️ 경기도 장애인기회소득 참여자 개인정보 유출…위탁사 클라우드 침해</title>
 <link>https://www.thesegye.com/news/view/1065607734048165</link>
@@ -77,30 +101,6 @@
 <pubDate>Thu, 31 Dec 2026 16:24:34 +0900</pubDate>
 <category>데일리시큐</category>
 <description><![CDATA[세아그룹 보안 포털 ‘시큐센터’가 외부에 공개된 개발 서버 인증정보 악용으로 12월 24~25일 침해됐다. 재직자 악성메일 모의훈련 결과와 퇴직자 PC IP·최종 로그인·미사용 USB 현황 등이 유출됐으며 피해 인원은 미공개다.]]></description>
-</item>
-<item>
-<title>🇰🇷 🤖 [후속] LG AI연구원도 LG CNS 해킹 피해…연봉·진료기록 유출</title>
-<link>https://www.dailysecu.com/news/articleView.html?idxno=210634</link>
-<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210634</guid>
-<pubDate>Thu, 31 Dec 2026 16:24:33 +0900</pubDate>
-<category>데일리시큐</category>
-<description><![CDATA[LG CNS 인사시스템 기술지원(G-CSS) 침해로 전·현직 임직원의 주민등록번호·연봉·계좌·건강·임신·진료기록까지 유출됐다. 연구원 측은 AI 연구자료 유출은 미확인이며 전체 피해 규모는 공개되지 않았다.]]></description>
-</item>
-<item>
-<title>🇺🇸 💻 CISA, 트렐릭스·페이퍼컷·VM웨어 결함 8건 KEV 등재</title>
-<link>https://www.boannews.com/news/articleView.html?idxno=148370</link>
-<guid isPermaLink="false">https://www.boannews.com/news/articleView.html?idxno=148370</guid>
-<pubDate>Thu, 31 Dec 2026 15:39:29 +0900</pubDate>
-<category>보안뉴스</category>
-<description><![CDATA[실제 공격에 악용된 트렐릭스 HX 3건·페이퍼컷 4건·VM웨어 v센터 1건을 추가했다. 미 연방기관은 6건을 1월 2일, 2건을 1월 13일까지 조치해야 한다.]]></description>
-</item>
-<item>
-<title>🇸🇬 🏥 [후속] 싱가포르 Action for AIDS, 2,100명 식별 가능 정보 노출 우려</title>
-<link>https://www.channelnewsasia.com/singapore/action-aids-singapore-suspected-data-breach-6744336</link>
-<guid isPermaLink="false">https://www.channelnewsasia.com/singapore/action-aids-singapore-suspected-data-breach-6744336</guid>
-<pubDate>Thu, 31 Dec 2026 15:24:29 +0900</pubDate>
-<category>CNA</category>
-<description><![CDATA[침해 의심 시스템에 약 2,100명의 휴대전화·이메일과 HIV·STI 검사 결과 등이 담긴 것으로 예비 조사됐다. 연락처 수집을 일시 중단하고 경찰과 조사 중이다.]]></description>
 </item>
 </channel>
 </rss>
