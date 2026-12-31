@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Thu, 31 Dec 2026 21:09:40 +0900</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 21:39:45 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇺🇸 💻 GitHub, Actions 워크플로우 결함 긴급 패치</title>
+<link>https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html</guid>
+<pubDate>Thu, 31 Dec 2026 21:39:45 +0900</pubDate>
+<category>The Hacker News</category>
+<description><![CDATA[CI/CD 제어 평면 결함으로 30일 두 차례 장애를 겪으며 긴급 조치 완료. 사용자 조치는 불필요하며 상세 보고서는 추후 공개 예정.]]></description>
+</item>
 <item>
 <title>🇰🇷 💻 [후속] LG CNS 등 4개 계열사, 입사지원자 개인정보 유출 가능성</title>
 <link>https://www.donga.com/news/Economy/article/all/20261231/135300421/1</link>
@@ -93,14 +101,6 @@
 <pubDate>Thu, 31 Dec 2026 17:09:34 +0900</pubDate>
 <category>파이널판타지14 공지</category>
 <description><![CDATA[메일 발송 위탁사 ㈜처음소프트(마이메일러)가 12월 25일 외부 불법 접근을 당해 이용자 이메일·계정명(ID) 유출 가능성이 제기됐다. 서버 격리·발송 중단 후 실제 유출 여부와 규모를 조사 중이다.]]></description>
-</item>
-<item>
-<title>🇰🇷 🍔 [단독] KFC코리아, 임직원 급여·계좌번호 등 유출</title>
-<link>https://www.mk.co.kr/article/12247075</link>
-<guid isPermaLink="false">https://www.mk.co.kr/article/12247075</guid>
-<pubDate>Thu, 31 Dec 2026 16:39:36 +0900</pubDate>
-<category>매일경제</category>
-<description><![CDATA[KFC코리아가 12월 26~28일 사내 그룹웨어 무단 접속으로 전·현직 임직원 급여·계좌·주민번호 일부와 협력사 연락처가 유출됐다. 계정·관리자 접근을 차단하고 KISA에 신고했으며 유출 인원은 미공개다.]]></description>
 </item>
 </channel>
 </rss>
