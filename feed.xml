@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Thu, 31 Dec 2026 20:24:33 +0900</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 20:39:34 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🏭 [단독] 현대차·기아 협력사 신영 다크웹 등재…5.3TB 탈취 주장</title>
+<link>https://www.dailysecu.com/news/articleView.html?idxno=210638</link>
+<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210638</guid>
+<pubDate>Thu, 31 Dec 2026 20:39:34 +0900</pubDate>
+<category>데일리시큐</category>
+<description><![CDATA[EXFS Team이 26일(UTC) 차체 부품사 신영 5.3TB 탈취 주장. 실제 침해·기술자료 유출 및 KISA 신고 여부 미확인.]]></description>
+</item>
 <item>
 <title>🇰🇷 🏥 한국MSD, 글로벌 임상 플랫폼 해킹으로 계정·보안질문 유출</title>
 <link>https://biz.newdaily.co.kr/site/data/html/2026/12/31/2026123150294.html</link>
@@ -93,14 +101,6 @@
 <pubDate>Thu, 31 Dec 2026 16:39:35 +0900</pubDate>
 <category>데일리시큐</category>
 <description><![CDATA[구글 클라우드 국내 공식 총판 에이클런(AICLRUN) 파트너 포털이 해킹돼 파트너사 담당자 성명·이메일·전화번호가 유출됐다. 구글 클라우드 자체 침해는 없으며 포털 접속을 전면 제한하고 사칭 주의를 당부했다.]]></description>
-</item>
-<item>
-<title>🇰🇷 🏨 소노인터내셔널, 고객 개인정보 유출…내부 설정 오류</title>
-<link>https://www.yna.co.kr/view/AKR20261231124400030</link>
-<guid isPermaLink="false">https://www.yna.co.kr/view/AKR20261231124400030</guid>
-<pubDate>Thu, 31 Dec 2026 16:24:35 +0900</pubDate>
-<category>연합뉴스</category>
-<description><![CDATA[소노호텔앤리조트 내부 권한 설정 오류(해킹 아님)로 고객 이름·입퇴실일자·호텔명·일부 차량번호와 회원번호가 유출됐다. 28일 인지·차단 후 개인정보위에 신고했으며 피해 규모와 기간은 미공개다.]]></description>
 </item>
 </channel>
 </rss>
