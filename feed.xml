@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Fri, 01 Jan 2027 17:54:31 +0900</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 18:24:28 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇺🇸 🏥 Wasp, 美 의료 SaaS API Healthcare 등재 주장(미확인)</title>
+<link>https://www.ransomware.live/id/QVBJIEhlYWx0aGNhcmUgKFN5bXBscilAV2FzcA</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/QVBJIEhlYWx0aGNhcmUgKFN5bXBscilAV2FzcA</guid>
+<pubDate>Fri, 01 Jan 2027 18:24:28 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[신흥 랜섬웨어 그룹 Wasp가 symplr 계열 의료 인력관리 SaaS 기업을 피해 목록에 등재(공개 시한 1월 15일). 유출 항목·규모 미공개, 외부 검증 전.]]></description>
+</item>
 <item>
 <title>🇰🇷 🎓 서울대, 학생 1,974명 학적정보 깃허브에 23개월 노출</title>
 <link>https://www.hankyung.com/article/2027010152861</link>
@@ -93,14 +101,6 @@
 <pubDate>Fri, 01 Jan 2027 11:24:35 +0900</pubDate>
 <category>CEO Economy</category>
 <description><![CDATA[텍사스 최대 비영리 병원 시스템 침해(11/7~11)로 이름·생년월일·주소·SSN 노출. 전자의무기록·진료 차질은 없음.]]></description>
-</item>
-<item>
-<title>🇰🇷 🏨 소노호텔앤리조트, 시스템 설정 오류로 투숙객 개인정보 유출</title>
-<link>https://www.munhwa.com/article/11642676?ref=naver</link>
-<guid isPermaLink="false">https://www.munhwa.com/article/11642676?ref=naver</guid>
-<pubDate>Fri, 01 Jan 2027 11:24:34 +0900</pubDate>
-<category>문화일보</category>
-<description><![CDATA[권한 설정 오류로 이름·입퇴실일·일부 차량번호·회원번호 조회 가능 상태 발생(12/28 차단). 규모 비공개, 비밀번호는 미유출.]]></description>
 </item>
 </channel>
 </rss>
