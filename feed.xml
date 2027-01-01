@@ -4,8 +4,24 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Fri, 01 Jan 2027 15:39:21 +0900</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 16:10:09 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇺🇸 💻 Zapier 고객 정보·설정 유출…API 키 노출 가능성</title>
+<link>https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html</guid>
+<pubDate>Fri, 01 Jan 2027 16:10:09 +0900</pubDate>
+<category>The Hacker News</category>
+<description><![CDATA[직원 계정으로 분석툴 Looker에 접근해 고객 정보와 Zap 설정 조회. 스텝에 평문 입력한 API 키·토큰 재발급·폐기 권고(공식 앱 연동 영향 없음).]]></description>
+</item>
+<item>
+<title>🇺🇸 💻 Foxit 관리자 콘솔 해킹…Entra ID 앱 시크릿 폐기 권고</title>
+<link>https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html</guid>
+<pubDate>Fri, 01 Jan 2027 16:10:08 +0900</pubDate>
+<category>The Hacker News</category>
+<description><![CDATA[권한 취약점 악용으로 고객 연동 자격증명 접근, 100개 테넌트 비인가 로그인 시도 확인. 핫픽스 적용했으나 기존 시크릿 폐기·동기화 중지 필요.]]></description>
+</item>
 <item>
 <title>🇰🇷 💻 메가존소프트, 고객사 정산 담당자 개인정보 유출</title>
 <link>https://news-s.kr/view.html?id=L270101153151de1b</link>
@@ -85,22 +101,6 @@
 <pubDate>Fri, 01 Jan 2027 10:39:18 +0900</pubDate>
 <category>한국경제</category>
 <description><![CDATA[에쓰비씨테크놀러지 관리 연동 정보가 악용돼 구글 워크스페이스 전체 사용자 목록(이름·소속·이메일) 유출. 인원 미확인, 권한 회수·차단 완료.]]></description>
-</item>
-<item>
-<title>🌐 🏢 Blackledger, 글로벌 물류 CEVA·Dachser·EasyShip 등 연쇄 등재(미확인)</title>
-<link>https://www.ransomware.live/id/Q0VWQSBMb2dpc3RpY3NAQmxhY2tsZWRnZXI</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/Q0VWQSBMb2dpc3RpY3NAQmxhY2tsZWRnZXI</guid>
-<pubDate>Fri, 01 Jan 2027 10:10:00 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[신흥 그룹이 CEVA Logistics(10.3GB·756만행), EasyShip(20.76GB), Dachser(2.2GB), ShopWeDo(3.32GB) 대량 탈취 주장(1/5 시한).]]></description>
-</item>
-<item>
-<title>🇨🇦 📡 Blackledger, 캐나다 통신사 Rogers 400만 건 탈취 주장(미확인)</title>
-<link>https://www.ransomware.live/id/Um9nZXJzQEJsYWNrbGVkZ2Vy</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/Um9nZXJzQEJsYWNrbGVkZ2Vy</guid>
-<pubDate>Fri, 01 Jan 2027 10:09:59 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[신흥 그룹이 20.9GB(고객·직원 정보, 인증·세션·거래기록) 유출 주장 및 12/31 공개. 공식 확인 전.]]></description>
 </item>
 </channel>
 </rss>
