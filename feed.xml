@@ -4,8 +4,32 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Fri, 01 Jan 2027 09:54:22 +0900</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 10:09:58 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🌐 🏢 Blackledger, 글로벌 물류 CEVA·Dachser·EasyShip 등 연쇄 등재(미확인)</title>
+<link>https://www.ransomware.live/id/Q0VWQSBMb2dpc3RpY3NAQmxhY2tsZWRnZXI</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/Q0VWQSBMb2dpc3RpY3NAQmxhY2tsZWRnZXI</guid>
+<pubDate>Fri, 01 Jan 2027 10:10:00 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[신흥 그룹이 CEVA Logistics(10.3GB·756만행), EasyShip(20.76GB), Dachser(2.2GB), ShopWeDo(3.32GB) 대량 탈취 주장(1/5 시한).]]></description>
+</item>
+<item>
+<title>🇨🇦 📡 Blackledger, 캐나다 통신사 Rogers 400만 건 탈취 주장(미확인)</title>
+<link>https://www.ransomware.live/id/Um9nZXJzQEJsYWNrbGVkZ2Vy</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/Um9nZXJzQEJsYWNrbGVkZ2Vy</guid>
+<pubDate>Fri, 01 Jan 2027 10:09:59 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[신흥 그룹이 20.9GB(고객·직원 정보, 인증·세션·거래기록) 유출 주장 및 12/31 공개. 공식 확인 전.]]></description>
+</item>
+<item>
+<title>🇪🇺 🏦 [후속] 유럽 6개국 은행 18곳 서비스 제한…ECB 사이버사고 2배</title>
+<link>https://www.etnews.com/20270101000037</link>
+<guid isPermaLink="false">https://www.etnews.com/20270101000037</guid>
+<pubDate>Fri, 01 Jan 2027 10:09:58 +0900</pubDate>
+<category>전자신문</category>
+<description><![CDATA[네덜란드 BNG은행 사고로 지자체 복지급여 현금 지급 차질, 이탈리아 CSE 500만명 영향. ECB 신고 건수 전년 대비 2배(90건) 급증.]]></description>
+</item>
 <item>
 <title>🇫🇷 🏛️ [후속] 프랑스 검찰, 하원·지적·신분증·입시 4건 동일범 통합 수사</title>
 <link>https://zdnet.co.kr/view/?no=20270101094029</link>
@@ -77,30 +101,6 @@
 <pubDate>Fri, 01 Jan 2027 01:09:34 +0900</pubDate>
 <category>CNA</category>
 <description><![CDATA[신분증·여권·면허 정보를 보관하는 ANTS가 침해 확인 후 31일 운영 중단·조사 착수. 올해 두 번째 유출 사고.]]></description>
-</item>
-<item>
-<title>🇺🇸 💻 ZeroTier, 제로데이 의심 침해 사고 공개…네트워크 재생성 권고</title>
-<link>https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html</link>
-<guid isPermaLink="false">https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html</guid>
-<pubDate>Fri, 01 Jan 2027 01:09:33 +0900</pubDate>
-<category>The Hacker News</category>
-<description><![CDATA[12월 18~22일 Legacy Central 무단 접근으로 DB·결제정보·컨트롤러 키 노출 우려. 패치·키 교체 후 MFA 재설정 권고.]]></description>
-</item>
-<item>
-<title>🌐 💻 해커 그룹, iOS 취약점 결합 익스플로잇 ‘d0wnp0ur’ 무기화 가속</title>
-<link>https://www.channelnewsasia.com/business/hackers-race-weaponize-recently-discovered-ios-vulnerabilities-researchers-say-6745016</link>
-<guid isPermaLink="false">https://www.channelnewsasia.com/business/hackers-race-weaponize-recently-discovered-ios-vulnerabilities-researchers-say-6745016</guid>
-<pubDate>Fri, 01 Jan 2027 00:09:46 +0900</pubDate>
-<category>CNA</category>
-<description><![CDATA[iOS 27.3 미적용 아이폰 최대 3.5억 대 영향 가능. 변조 웹 방문만으로 웹 트래픽 탈취·계정 침해 우려.]]></description>
-</item>
-<item>
-<title>🇺🇸 💻 GitHub, Actions 워크플로우 결함 긴급 패치</title>
-<link>https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html</link>
-<guid isPermaLink="false">https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html</guid>
-<pubDate>Thu, 31 Dec 2026 21:39:45 +0900</pubDate>
-<category>The Hacker News</category>
-<description><![CDATA[CI/CD 제어 평면 결함으로 30일 두 차례 장애를 겪으며 긴급 조치 완료. 사용자 조치는 불필요하며 상세 보고서는 추후 공개 예정.]]></description>
 </item>
 </channel>
 </rss>
