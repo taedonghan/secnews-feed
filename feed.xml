@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Fri, 01 Jan 2027 15:26:50 +0900</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 15:39:21 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 💻 메가존소프트, 고객사 정산 담당자 개인정보 유출</title>
+<link>https://news-s.kr/view.html?id=L270101153151de1b</link>
+<guid isPermaLink="false">https://news-s.kr/view.html?id=L270101153151de1b</guid>
+<pubDate>Fri, 01 Jan 2027 15:39:21 +0900</pubDate>
+<category>뉴스S</category>
+<description><![CDATA[이용 내역서 발송 시스템 비정상 접근으로 회사명·사업자번호·수신자 이메일 등 유출. 11/30~12/1 추정, 12/29 인지·신고 완료.]]></description>
+</item>
 <item>
 <title>🇺🇸 💻 [후속] CISA, HaloPSA ‘Halo2Shell’ 패치 명령</title>
 <link>https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html</link>
@@ -93,14 +101,6 @@
 <pubDate>Fri, 01 Jan 2027 10:09:59 +0900</pubDate>
 <category>Ransomware.live</category>
 <description><![CDATA[신흥 그룹이 20.9GB(고객·직원 정보, 인증·세션·거래기록) 유출 주장 및 12/31 공개. 공식 확인 전.]]></description>
-</item>
-<item>
-<title>🇪🇺 🏦 [후속] 유럽 6개국 은행 18곳 서비스 제한…ECB 사이버사고 2배</title>
-<link>https://www.etnews.com/20270101000037</link>
-<guid isPermaLink="false">https://www.etnews.com/20270101000037</guid>
-<pubDate>Fri, 01 Jan 2027 10:09:58 +0900</pubDate>
-<category>전자신문</category>
-<description><![CDATA[네덜란드 BNG은행 사고로 지자체 복지급여 현금 지급 차질, 이탈리아 CSE 500만명 영향. ECB 신고 건수 전년 대비 2배(90건) 급증.]]></description>
 </item>
 </channel>
 </rss>
