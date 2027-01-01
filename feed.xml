@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Fri, 01 Jan 2027 14:10:06 +0900</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 15:26:50 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇺🇸 💻 [후속] CISA, HaloPSA ‘Halo2Shell’ 패치 명령</title>
+<link>https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html</guid>
+<pubDate>Fri, 01 Jan 2027 15:26:50 +0900</pubDate>
+<category>The Hacker News</category>
+<description><![CDATA[CVE-2026-160777(CVSS 9.3) KEV 등재, 연방기관 1/3까지 패치. 인증 우회·SQL 실행 악용 중.]]></description>
+</item>
 <item>
 <title>🇰🇷 🏛️ [후속] 경기도 장애인기회소득 1만5,888명 유출…통장 사본·장애 내용 포함</title>
 <link>https://www.yna.co.kr/view/AKR20270101044700061?input=1195m</link>
@@ -93,14 +101,6 @@
 <pubDate>Fri, 01 Jan 2027 10:09:58 +0900</pubDate>
 <category>전자신문</category>
 <description><![CDATA[네덜란드 BNG은행 사고로 지자체 복지급여 현금 지급 차질, 이탈리아 CSE 500만명 영향. ECB 신고 건수 전년 대비 2배(90건) 급증.]]></description>
-</item>
-<item>
-<title>🇫🇷 🏛️ [후속] 프랑스 검찰, 하원·지적·신분증·입시 4건 동일범 통합 수사</title>
-<link>https://zdnet.co.kr/view/?no=20270101094029</link>
-<guid isPermaLink="false">https://zdnet.co.kr/view/?no=20270101094029</guid>
-<pubDate>Fri, 01 Jan 2027 09:54:22 +0900</pubDate>
-<category>지디넷코리아</category>
-<description><![CDATA[파리 검찰청이 4개 공공망 해킹을 '0xRuby' 동일범 의심 통합 수사. 입시 플랫폼 Parcoursup도 200만건+ 노출, 해커는 부처 2곳 추가 침투 주장.]]></description>
 </item>
 </channel>
 </rss>
