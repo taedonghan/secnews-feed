@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Sat, 02 Jan 2027 08:10:00 +0900</lastBuildDate>
+<lastBuildDate>Sat, 02 Jan 2027 08:39:47 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇺🇸 💳 Whitearmor, 글로벌 세무 SW 기업 Sovos 2,650만 건 탈취 주장(미확인)</title>
+<link>https://www.ransomware.live/id/U292b3NAV2hpdGVhcm1vcg</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/U292b3NAV2hpdGVhcm1vcg</guid>
+<pubDate>Sat, 02 Jan 2027 08:39:47 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[약 200개국 세무·전자세금계산서 플랫폼 Sovos에서 납세자ID 포함 개인정보 2,440만 건·API 키 등 탈취 주장(1/22 공개 예고).]]></description>
+</item>
 <item>
 <title>🇺🇸 🏢 Paradox, 美 로펌 Chartwell Law 98GB 탈취 주장(미확인)</title>
 <link>https://www.ransomware.live/id/Q2hhcnR3ZWxsIExhd0BQYXJhZG94</link>
@@ -93,14 +101,6 @@
 <pubDate>Fri, 01 Jan 2027 19:54:35 +0900</pubDate>
 <category>Ransomware.live</category>
 <description><![CDATA[Whitearmor가 세계 최대 비상장 보험중개사 Lockton에서 자동차보험 ID 카드 701건·임직원 프로필 1,512건·재무 및 이사회 문서 등 30GB를 탈취했다고 주장하며 1,500만 달러를 요구했습니다. 실제 침해 여부는 미확인입니다.]]></description>
-</item>
-<item>
-<title>🇺🇸 🏥 Whitearmor, 美 의료기기 Stryker 19GB 탈취 주장(미확인)</title>
-<link>https://www.ransomware.live/id/U3RyeWtlckBXaGl0ZWFybW9y</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/U3RyeWtlckBXaGl0ZWFybW9y</guid>
-<pubDate>Fri, 01 Jan 2027 19:54:34 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[랜섬웨어 그룹 Whitearmor가 포춘500 의료기기 기업 Stryker에서 중환자실 기기 기록 6.2만 건·임직원 정보·운영 자격증명 등 19GB를 탈취했다고 주장하며 1,500만 달러를 요구했습니다. 실제 침해 여부는 미확인입니다.]]></description>
 </item>
 </channel>
 </rss>
