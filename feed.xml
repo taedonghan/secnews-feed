@@ -4,8 +4,40 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Fri, 01 Jan 2027 19:24:41 +0900</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 19:54:34 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇳🇴 🏥 Whitearmor, 노르웨이 병원 Klinikk Hausken 3.8만 건 유출 주장(미확인)</title>
+<link>https://www.ransomware.live/id/S2xpbmlrayBIYXVza2VuQFdoaXRlYXJtb3I</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/S2xpbmlrayBIYXVza2VuQFdoaXRlYXJtb3I</guid>
+<pubDate>Fri, 01 Jan 2027 19:54:37 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[Whitearmor가 노르웨이 난임·여성건강 전문 병원 Klinikk Hausken에서 사회보장번호·연락처·주소·신체정보 등 환자 데이터 3만8,000행을 탈취했다고 주장하며 50만 달러를 요구했습니다. 실제 침해 여부는 미확인입니다.]]></description>
+</item>
+<item>
+<title>🇺🇸 💻 Whitearmor, 게이밍 기어 Thrustmaster 34GB 탈취 주장(미확인)</title>
+<link>https://www.ransomware.live/id/VGhydXN0bWFzdGVyQFdoaXRlYXJtb3I</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/VGhydXN0bWFzdGVyQFdoaXRlYXJtb3I</guid>
+<pubDate>Fri, 01 Jan 2027 19:54:36 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[Whitearmor가 게이밍 컨트롤러 제조사 Thrustmaster에서 고객 계정 6.7만 건·JWT 서명키·Azure/SendGrid 키·Jira 이슈 등 34GB를 탈취했다고 주장하며 200만 달러를 요구했습니다. 실제 침해 여부는 미확인입니다.]]></description>
+</item>
+<item>
+<title>🇺🇸 💳 Whitearmor, 글로벌 보험중개사 Lockton 30GB 탈취 주장(미확인)</title>
+<link>https://www.ransomware.live/id/TG9ja3RvbkBXaGl0ZWFybW9y</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/TG9ja3RvbkBXaGl0ZWFybW9y</guid>
+<pubDate>Fri, 01 Jan 2027 19:54:35 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[Whitearmor가 세계 최대 비상장 보험중개사 Lockton에서 자동차보험 ID 카드 701건·임직원 프로필 1,512건·재무 및 이사회 문서 등 30GB를 탈취했다고 주장하며 1,500만 달러를 요구했습니다. 실제 침해 여부는 미확인입니다.]]></description>
+</item>
+<item>
+<title>🇺🇸 🏥 Whitearmor, 美 의료기기 Stryker 19GB 탈취 주장(미확인)</title>
+<link>https://www.ransomware.live/id/U3RyeWtlckBXaGl0ZWFybW9y</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/U3RyeWtlckBXaGl0ZWFybW9y</guid>
+<pubDate>Fri, 01 Jan 2027 19:54:34 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[랜섬웨어 그룹 Whitearmor가 포춘500 의료기기 기업 Stryker에서 중환자실 기기 기록 6.2만 건·임직원 정보·운영 자격증명 등 19GB를 탈취했다고 주장하며 1,500만 달러를 요구했습니다. 실제 침해 여부는 미확인입니다.]]></description>
+</item>
 <item>
 <title>🇰🇷 🏥 사랑의장기기증운동본부, 수탁사 해킹으로 개인정보 유출 가능성</title>
 <link>https://www.donor.or.kr/home/board/boardView.asp?bcfIdx=1&amp;menuId=commu&amp;searchCondition=&amp;searchKeyword=&amp;searchCfgCatePc=&amp;searchJibu=&amp;pageIndex=1&amp;bbsIdx=27584</link>
@@ -69,38 +101,6 @@
 <pubDate>Fri, 01 Jan 2027 15:39:21 +0900</pubDate>
 <category>뉴스S</category>
 <description><![CDATA[이용 내역서 발송 시스템 비정상 접근으로 회사명·사업자번호·수신자 이메일 등 유출. 11/30~12/1 추정, 12/29 인지·신고 완료.]]></description>
-</item>
-<item>
-<title>🇺🇸 💻 [후속] CISA, HaloPSA ‘Halo2Shell’ 패치 명령</title>
-<link>https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html</link>
-<guid isPermaLink="false">https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html</guid>
-<pubDate>Fri, 01 Jan 2027 15:26:50 +0900</pubDate>
-<category>The Hacker News</category>
-<description><![CDATA[CVE-2026-160777(CVSS 9.3) KEV 등재, 연방기관 1/3까지 패치. 인증 우회·SQL 실행 악용 중.]]></description>
-</item>
-<item>
-<title>🇰🇷 🏛️ [후속] 경기도 장애인기회소득 1만5,888명 유출…통장 사본·장애 내용 포함</title>
-<link>https://www.yna.co.kr/view/AKR20270101044700061?input=1195m</link>
-<guid isPermaLink="false">https://www.yna.co.kr/view/AKR20270101044700061?input=1195m</guid>
-<pubDate>Fri, 01 Jan 2027 14:10:07 +0900</pubDate>
-<category>연합뉴스</category>
-<description><![CDATA[위탁사 네이버클라우드 침해(12/19~20·27)로 이름·계좌·통장 사본·장애 유형·상담 내용 등 유출 확인. 앱 비번 변경·피해 신고 안내 중.]]></description>
-</item>
-<item>
-<title>🇮🇹 💳 [후속] 삭소SIM·유리존, 외부 업체 침해로 고객 정보 유출</title>
-<link>https://www.boannews.com/news/articleView.html?idxno=148373</link>
-<guid isPermaLink="false">https://www.boannews.com/news/articleView.html?idxno=148373</guid>
-<pubDate>Fri, 01 Jan 2027 14:10:06 +0900</pubDate>
-<category>보안뉴스</category>
-<description><![CDATA[DXC 산하 엑스체인징 이탈리아 침해로 삭소SIM 고객 주소·사회보장번호가, 유리존 하도급 침해로 펀드 보유 정보가 유출. 계좌·로그인은 무사.]]></description>
-</item>
-<item>
-<title>🇰🇷 🎓 [후속] 연세대 미래캠퍼스도 해킹…주민번호·학적정보 유출</title>
-<link>https://www.dailysecu.com/news/articleView.html?idxno=210651</link>
-<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210651</guid>
-<pubDate>Fri, 01 Jan 2027 13:09:27 +0900</pubDate>
-<category>데일리시큐</category>
-<description><![CDATA[12/29 교내 홈페이지 불법 접근(기존 12/24 사고와 별개 시점). 주민번호·학번 등 9개 항목 유출, 1/5부터 개별 조회 가능.]]></description>
 </item>
 </channel>
 </rss>
