@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Fri, 01 Jan 2027 05:54:35 +0900</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 09:24:24 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🏨 [후속] 파르나스호텔, 객실 예약·결제·환불 내역까지 유출 확대</title>
+<link>https://www.dailysecu.com/news/articleView.html?idxno=210640</link>
+<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210640</guid>
+<pubDate>Fri, 01 Jan 2027 09:24:24 +0900</pubDate>
+<category>데일리시큐</category>
+<description><![CDATA[식음 예약 해킹 정밀조사 결과 객실 예약·이용, 결제·환불 내역, 회원 등급까지 유출 확인(규모 비공개). 사칭 피싱·환불 사기 주의.]]></description>
+</item>
 <item>
 <title>🇺🇸 💻 [후속] Datadog “직원 계정 유출로 소수 파트너만 영향…조치 완료”</title>
 <link>https://www.channelnewsasia.com/business/datadog-says-partner-network-issue-resolved-after-leak-employees-credentials-6745171</link>
@@ -93,14 +101,6 @@
 <pubDate>Thu, 31 Dec 2026 20:24:33 +0900</pubDate>
 <category>뉴데일리</category>
 <description><![CDATA[11월 6일 美 AG MedNet ‘주디’ 구형 서버 악용으로 이름·이메일·해시 비번·보안질문 등 유출. 서버 차단·비번 초기화(규모 비공개).]]></description>
-</item>
-<item>
-<title>🇰🇷 🏛️ [단독] 시흥산업진흥원 옛 그룹웨어 해킹…이메일 3개 계정 유출</title>
-<link>https://www.kyeonggi.com/article/20261231580253</link>
-<guid isPermaLink="false">https://www.kyeonggi.com/article/20261231580253</guid>
-<pubDate>Thu, 31 Dec 2026 20:09:41 +0900</pubDate>
-<category>경기일보</category>
-<description><![CDATA[16일 외부 접속 포착, 30일 유출 통보·31일 KISA 신고. 직원 3명 이메일 내 성명·연락처·사업자번호 등 유출 추정(주민번호 가능성).]]></description>
 </item>
 </channel>
 </rss>
