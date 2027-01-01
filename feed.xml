@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Sat, 02 Jan 2027 03:24:44 +0900</lastBuildDate>
+<lastBuildDate>Sat, 02 Jan 2027 04:09:40 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇨🇦 🏦 캐나다 'AI 해킹 공포'에 현금 인출 쇄도…당국, 불안 진화 나서</title>
+<link>https://www.yna.co.kr/view/AKR20270102003400072</link>
+<guid isPermaLink="false">https://www.yna.co.kr/view/AKR20270102003400072</guid>
+<pubDate>Sat, 02 Jan 2027 04:09:40 +0900</pubDate>
+<category>연합뉴스</category>
+<description><![CDATA[정부의 AI 해킹 대비 현금 확보 권고 뒤 12월 23일까지 지폐 유통액 47억 CAD(약 4조3천억 원) 급증해 Y2K 이후 최대폭을 기록, 당국이 '임박한 공격 경고 아님' 진화에 나섬.]]></description>
+</item>
 <item>
 <title>🇩🇪 💳 Termite, 독일 항공금융 AFG 200GB 탈취 주장(미확인)</title>
 <link>https://www.ransomware.live/id/QWlyY3JhZnQgRmluYW5jZSBHZXJtYW55QHRlcm1pdGU</link>
@@ -93,14 +101,6 @@
 <pubDate>Fri, 01 Jan 2027 18:54:25 +0900</pubDate>
 <category>StepSecurity</category>
 <description><![CDATA[48시간 새 MCP 서버를 위장한 2개 캠페인이 악성 패키지 23종을 올려 walletstealer 배포·지갑 파일·SSH·클라우드 키 탈취 시도. 현재 삭제됐으나 기설치 기기 점검 필요.]]></description>
-</item>
-<item>
-<title>🇸🇬 🏥 싱가포르 상담센터, Mindlistic 해킹으로 상담 기록·평문 비밀번호 유출</title>
-<link>https://www.channelnewsasia.com/singapore/singapore-counselling-centre-data-breach-mindlistic-incident-ransom-6745726</link>
-<guid isPermaLink="false">https://www.channelnewsasia.com/singapore/singapore-counselling-centre-data-breach-mindlistic-incident-ransom-6745726</guid>
-<pubDate>Fri, 01 Jan 2027 18:39:45 +0900</pubDate>
-<category>CNA</category>
-<description><![CDATA[12월 28일 상담 플랫폼 Mindlistic 무단 접근으로 이메일·연락처·상담 기록·평문 비밀번호 일부가 유출되고 5만 달러 몸값 요구. 핵심 시스템 영향 없음.]]></description>
 </item>
 </channel>
 </rss>
