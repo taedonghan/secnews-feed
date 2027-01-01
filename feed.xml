@@ -4,8 +4,24 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Sat, 02 Jan 2027 02:54:46 +0900</lastBuildDate>
+<lastBuildDate>Sat, 02 Jan 2027 03:24:44 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇩🇪 💳 Termite, 독일 항공금융 AFG 200GB 탈취 주장(미확인)</title>
+<link>https://www.ransomware.live/id/QWlyY3JhZnQgRmluYW5jZSBHZXJtYW55QHRlcm1pdGU</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/QWlyY3JhZnQgRmluYW5jZSBHZXJtYW55QHRlcm1pdGU</guid>
+<pubDate>Sat, 02 Jan 2027 03:24:45 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[랜섬웨어 그룹 Termite가 독일 항공기 금융사 Aircraft Finance Germany에서 200GB 탈취를 주장. 노출 신호 2건, 세부 항목 미공개.]]></description>
+</item>
+<item>
+<title>🇨🇦 🏭 Securotrop, 화장품 제조사 Crystal Claire 3.46TB 탈취 주장(미확인)</title>
+<link>https://www.ransomware.live/id/Q3J5c3RhbCBDbGFpcmUgQ29zbWV0aWNzQHNlY3Vyb3Ryb3A</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/Q3J5c3RhbCBDbGFpcmUgQ29zbWV0aWNzQHNlY3Vyb3Ryb3A</guid>
+<pubDate>Sat, 02 Jan 2027 03:24:44 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[랜섬웨어 그룹 Securotrop이 북미 화장품 제조사 Crystal Claire Cosmetics에서 3,460GB 탈취를 주장. 노출 신호 2건, 세부 항목 미공개.]]></description>
+</item>
 <item>
 <title>🇮🇳 🏛️ BlueWhale, 인도 보건재단 PFI 125GB 탈취 주장(미확인)</title>
 <link>https://www.ransomware.live/id/UG9wdWxhdGlvbiBGb3VuZGF0aW9uIG9mIEluZGlhIChQRkkpIG5yaG1jb21tdW5pdHlhY3Rpb24ub3JnQEJsdWVXaGFsZQ</link>
@@ -85,22 +101,6 @@
 <pubDate>Fri, 01 Jan 2027 18:39:45 +0900</pubDate>
 <category>CNA</category>
 <description><![CDATA[12월 28일 상담 플랫폼 Mindlistic 무단 접근으로 이메일·연락처·상담 기록·평문 비밀번호 일부가 유출되고 5만 달러 몸값 요구. 핵심 시스템 영향 없음.]]></description>
-</item>
-<item>
-<title>🇺🇸 🏥 Wasp, 美 의료 SaaS API Healthcare 등재 주장(미확인)</title>
-<link>https://www.ransomware.live/id/QVBJIEhlYWx0aGNhcmUgKFN5bXBscilAV2FzcA</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/QVBJIEhlYWx0aGNhcmUgKFN5bXBscilAV2FzcA</guid>
-<pubDate>Fri, 01 Jan 2027 18:24:28 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[신흥 랜섬웨어 그룹 Wasp가 symplr 계열 의료 인력관리 SaaS 기업을 피해 목록에 등재(공개 시한 1월 15일). 유출 항목·규모 미공개, 외부 검증 전.]]></description>
-</item>
-<item>
-<title>🇰🇷 🎓 서울대, 학생 1,974명 학적정보 깃허브에 23개월 노출</title>
-<link>https://www.hankyung.com/article/2027010152861</link>
-<guid isPermaLink="false">https://www.hankyung.com/article/2027010152861</guid>
-<pubDate>Fri, 01 Jan 2027 17:54:31 +0900</pubDate>
-<category>한국경제</category>
-<description><![CDATA[자유전공학부 지도교수가 웹 프로그램 개발 중 이름·학번·전공 선택·휴학 사유를 깃허브에 게시해 2025년 1월~2026년 12월 17일 방치. 12월 31일 공지.]]></description>
 </item>
 </channel>
 </rss>
