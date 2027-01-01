@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Sat, 02 Jan 2027 01:24:43 +0900</lastBuildDate>
+<lastBuildDate>Sat, 02 Jan 2027 02:54:46 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇮🇳 🏛️ BlueWhale, 인도 보건재단 PFI 125GB 탈취 주장(미확인)</title>
+<link>https://www.ransomware.live/id/UG9wdWxhdGlvbiBGb3VuZGF0aW9uIG9mIEluZGlhIChQRkkpIG5yaG1jb21tdW5pdHlhY3Rpb24ub3JnQEJsdWVXaGFsZQ</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/UG9wdWxhdGlvbiBGb3VuZGF0aW9uIG9mIEluZGlhIChQRkkpIG5yaG1jb21tdW5pdHlhY3Rpb24ub3JnQEJsdWVXaGFsZQ</guid>
+<pubDate>Sat, 02 Jan 2027 02:54:46 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[인도 공공보건 재단(PFI) 사이트(nrhmcommunityaction.org)에서 125GB 탈취 및 750만 달러 요구 주장. 노출 신호 2건, 11월 공격 추정.]]></description>
+</item>
 <item>
 <title>🇮🇹 🏛️ Lockbit5, 이탈리아 우체국 Poste Italiane 등재 주장(미확인)</title>
 <link>https://www.ransomware.live/id/cG9zdGVpdGFsaWFuZS5pdEBsb2NrYml0NQ</link>
@@ -93,14 +101,6 @@
 <pubDate>Fri, 01 Jan 2027 17:54:31 +0900</pubDate>
 <category>한국경제</category>
 <description><![CDATA[자유전공학부 지도교수가 웹 프로그램 개발 중 이름·학번·전공 선택·휴학 사유를 깃허브에 게시해 2025년 1월~2026년 12월 17일 방치. 12월 31일 공지.]]></description>
-</item>
-<item>
-<title>🇺🇸 💻 Zapier 고객 정보·설정 유출…API 키 노출 가능성</title>
-<link>https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html</link>
-<guid isPermaLink="false">https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html</guid>
-<pubDate>Fri, 01 Jan 2027 16:10:09 +0900</pubDate>
-<category>The Hacker News</category>
-<description><![CDATA[직원 계정으로 분석툴 Looker에 접근해 고객 정보와 Zap 설정 조회. 스텝에 평문 입력한 API 키·토큰 재발급·폐기 권고(공식 앱 연동 영향 없음).]]></description>
 </item>
 </channel>
 </rss>
