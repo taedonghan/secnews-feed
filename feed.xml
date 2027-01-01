@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Fri, 01 Jan 2027 18:24:28 +0900</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 18:39:45 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇸🇬 🏥 싱가포르 상담센터, Mindlistic 해킹으로 상담 기록·평문 비밀번호 유출</title>
+<link>https://www.channelnewsasia.com/singapore/singapore-counselling-centre-data-breach-mindlistic-incident-ransom-6745726</link>
+<guid isPermaLink="false">https://www.channelnewsasia.com/singapore/singapore-counselling-centre-data-breach-mindlistic-incident-ransom-6745726</guid>
+<pubDate>Fri, 01 Jan 2027 18:39:45 +0900</pubDate>
+<category>CNA</category>
+<description><![CDATA[12월 28일 상담 플랫폼 Mindlistic 무단 접근으로 이메일·연락처·상담 기록·평문 비밀번호 일부가 유출되고 5만 달러 몸값 요구. 핵심 시스템 영향 없음.]]></description>
+</item>
 <item>
 <title>🇺🇸 🏥 Wasp, 美 의료 SaaS API Healthcare 등재 주장(미확인)</title>
 <link>https://www.ransomware.live/id/QVBJIEhlYWx0aGNhcmUgKFN5bXBscilAV2FzcA</link>
@@ -93,14 +101,6 @@
 <pubDate>Fri, 01 Jan 2027 13:09:25 +0900</pubDate>
 <category>데일리시큐</category>
 <description><![CDATA[누적회원 124만 명·거래액 2조 원 플랫폼. 12/28 침해 추정, 계좌·자산정보와 로그인 인증 토큰 등 유출 가능성. KISA 신고·수사 의뢰.]]></description>
-</item>
-<item>
-<title>🇺🇸 🏥 美 베일러 스콧앤화이트 헬스, 877만 명 사회보장번호 등 유출</title>
-<link>https://ceoeconomy.com/kr/article/baylor-scott-white-health-breach-exposes-social-security-numbers-of-8-78-million</link>
-<guid isPermaLink="false">https://ceoeconomy.com/kr/article/baylor-scott-white-health-breach-exposes-social-security-numbers-of-8-78-million</guid>
-<pubDate>Fri, 01 Jan 2027 11:24:35 +0900</pubDate>
-<category>CEO Economy</category>
-<description><![CDATA[텍사스 최대 비영리 병원 시스템 침해(11/7~11)로 이름·생년월일·주소·SSN 노출. 전자의무기록·진료 차질은 없음.]]></description>
 </item>
 </channel>
 </rss>
