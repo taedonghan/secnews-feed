@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Fri, 01 Jan 2027 20:09:24 +0900</lastBuildDate>
+<lastBuildDate>Sat, 02 Jan 2027 01:24:43 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇮🇹 🏛️ Lockbit5, 이탈리아 우체국 Poste Italiane 등재 주장(미확인)</title>
+<link>https://www.ransomware.live/id/cG9zdGVpdGFsaWFuZS5pdEBsb2NrYml0NQ</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/cG9zdGVpdGFsaWFuZS5pdEBsb2NrYml0NQ</guid>
+<pubDate>Sat, 02 Jan 2027 01:24:43 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[랜섬웨어 그룹 Lockbit5가 이탈리아 국영 우체국·금융 플랫폼을 유출 사이트에 등재. 유출 규모·항목은 미공개(외부 노출 신호 2건).]]></description>
+</item>
 <item>
 <title>🇰🇷 🎓 [후속] 옵소프트, 연세대 420.86GB 게시물 ‘공개’ 전환</title>
 <link>https://www.dailysecu.com/news/articleView.html?idxno=210655</link>
@@ -93,14 +101,6 @@
 <pubDate>Fri, 01 Jan 2027 16:10:09 +0900</pubDate>
 <category>The Hacker News</category>
 <description><![CDATA[직원 계정으로 분석툴 Looker에 접근해 고객 정보와 Zap 설정 조회. 스텝에 평문 입력한 API 키·토큰 재발급·폐기 권고(공식 앱 연동 영향 없음).]]></description>
-</item>
-<item>
-<title>🇺🇸 💻 Foxit 관리자 콘솔 해킹…Entra ID 앱 시크릿 폐기 권고</title>
-<link>https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html</link>
-<guid isPermaLink="false">https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html</guid>
-<pubDate>Fri, 01 Jan 2027 16:10:08 +0900</pubDate>
-<category>The Hacker News</category>
-<description><![CDATA[권한 취약점 악용으로 고객 연동 자격증명 접근, 100개 테넌트 비인가 로그인 시도 확인. 핫픽스 적용했으나 기존 시크릿 폐기·동기화 중지 필요.]]></description>
 </item>
 </channel>
 </rss>
