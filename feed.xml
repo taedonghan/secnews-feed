@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Fri, 01 Jan 2027 19:54:34 +0900</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 20:09:24 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🎓 [후속] 옵소프트, 연세대 420.86GB 게시물 ‘공개’ 전환</title>
+<link>https://www.dailysecu.com/news/articleView.html?idxno=210655</link>
+<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210655</guid>
+<pubDate>Fri, 01 Jan 2027 20:09:24 +0900</pubDate>
+<category>데일리시큐</category>
+<description><![CDATA[연세대 420.86GB 탈취를 주장한 랜섬웨어 그룹 옵소프트(OBSOFT)의 다크웹 게시물이 12월 30일 밤 ‘공개’ 상태로 전환되고 카운트다운이 제거됐습니다. 파일 수(7,033개)가 수차례 변동됐으나 전체 데이터 실제 공개 여부는 미확인입니다.]]></description>
+</item>
 <item>
 <title>🇳🇴 🏥 Whitearmor, 노르웨이 병원 Klinikk Hausken 3.8만 건 유출 주장(미확인)</title>
 <link>https://www.ransomware.live/id/S2xpbmlrayBIYXVza2VuQFdoaXRlYXJtb3I</link>
@@ -93,14 +101,6 @@
 <pubDate>Fri, 01 Jan 2027 16:10:08 +0900</pubDate>
 <category>The Hacker News</category>
 <description><![CDATA[권한 취약점 악용으로 고객 연동 자격증명 접근, 100개 테넌트 비인가 로그인 시도 확인. 핫픽스 적용했으나 기존 시크릿 폐기·동기화 중지 필요.]]></description>
-</item>
-<item>
-<title>🇰🇷 💻 메가존소프트, 고객사 정산 담당자 개인정보 유출</title>
-<link>https://news-s.kr/view.html?id=L270101153151de1b</link>
-<guid isPermaLink="false">https://news-s.kr/view.html?id=L270101153151de1b</guid>
-<pubDate>Fri, 01 Jan 2027 15:39:21 +0900</pubDate>
-<category>뉴스S</category>
-<description><![CDATA[이용 내역서 발송 시스템 비정상 접근으로 회사명·사업자번호·수신자 이메일 등 유출. 11/30~12/1 추정, 12/29 인지·신고 완료.]]></description>
 </item>
 </channel>
 </rss>
