@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Sat, 02 Jan 2027 04:09:40 +0900</lastBuildDate>
+<lastBuildDate>Sat, 02 Jan 2027 04:54:29 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇭 🎓 Kodot, 캄보디아 프놈펜왕립대(RUPP) 학생 64.5만 건 탈취 주장(미확인)</title>
+<link>https://www.ransomware.live/id/cnVwcC5lZHUua2hAS29kb3Q</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/cnVwcC5lZHUua2hAS29kb3Q</guid>
+<pubDate>Sat, 02 Jan 2027 04:54:29 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[캄보디아 최대 국립대 RUPP의 전국 998개교 학생 기록 64.5만 건·계정 18.3만 건(연락처·성적 등) 탈취 주장. 신흥 그룹 주장이므로 미확인 상태.]]></description>
+</item>
 <item>
 <title>🇨🇦 🏦 캐나다 'AI 해킹 공포'에 현금 인출 쇄도…당국, 불안 진화 나서</title>
 <link>https://www.yna.co.kr/view/AKR20270102003400072</link>
@@ -93,14 +101,6 @@
 <pubDate>Fri, 01 Jan 2027 19:24:41 +0900</pubDate>
 <category>사랑의장기기증운동본부</category>
 <description><![CDATA[이메일 발송 수탁사 ㈜처음소프트 서버에 2026년 12월 24일 이전부터 외부 불법 접근 정황이 12월 30일 확인됐습니다. 이름·이메일·회원번호 유출 가능성이 있으나 실제 유출은 아직 미확인이며, 서버 격리·관계기관 신고 후 조사 중입니다.]]></description>
-</item>
-<item>
-<title>🌐 💻 PyPI·npm서 MCP 위장 악성 패키지 23종 적발…지갑·개발자 키 탈취</title>
-<link>https://www.stepsecurity.io/blog/malicious-mcp-packages-pypi-two-wallet-stealer-campaigns</link>
-<guid isPermaLink="false">https://www.stepsecurity.io/blog/malicious-mcp-packages-pypi-two-wallet-stealer-campaigns</guid>
-<pubDate>Fri, 01 Jan 2027 18:54:25 +0900</pubDate>
-<category>StepSecurity</category>
-<description><![CDATA[48시간 새 MCP 서버를 위장한 2개 캠페인이 악성 패키지 23종을 올려 walletstealer 배포·지갑 파일·SSH·클라우드 키 탈취 시도. 현재 삭제됐으나 기설치 기기 점검 필요.]]></description>
 </item>
 </channel>
 </rss>
