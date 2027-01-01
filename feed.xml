@@ -4,8 +4,24 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Fri, 01 Jan 2027 09:24:24 +0900</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 09:39:28 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇦🇺 🏥 Wasp, 호주 병원 Cabrini Health 등재 주장(미확인)</title>
+<link>https://www.ransomware.live/id/Q2FicmluaSBIZWFsdGhAV2FzcA</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/Q2FicmluaSBIZWFsdGhAV2FzcA</guid>
+<pubDate>Fri, 01 Jan 2027 09:39:29 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[신흥 랜섬웨어 그룹이 멜버른 비영리 민간 병원 등재(1/15 공개 시한, 유출 규모 미공개). 외부 노출 신호 2건·유출 계정 1,110건 확인.]]></description>
+</item>
+<item>
+<title>🇺🇸 🏛️ AI 해킹에 뚫린 美 복지·실업급여망…5개 주 비상사태 선포</title>
+<link>https://www.etnews.com/20270101000033</link>
+<guid isPermaLink="false">https://www.etnews.com/20270101000033</guid>
+<pubDate>Fri, 01 Jan 2027 09:39:28 +0900</pubDate>
+<category>전자신문</category>
+<description><![CDATA[버지니아주 45일 비상사태(5번째 주)·주방위군 투입. 12개+ 주 실업급여 시스템 침해·중단, 정부기관 약 80곳 피해.]]></description>
+</item>
 <item>
 <title>🇰🇷 🏨 [후속] 파르나스호텔, 객실 예약·결제·환불 내역까지 유출 확대</title>
 <link>https://www.dailysecu.com/news/articleView.html?idxno=210640</link>
@@ -85,22 +101,6 @@
 <pubDate>Thu, 31 Dec 2026 21:09:40 +0900</pubDate>
 <category>동아일보</category>
 <description><![CDATA[6일 클라우드PC 침해 조사 중 LG CNS·엔솔·전자·화학 일부 입사지원자 이름·생년월일 유출 가능성이 추가 확인돼 28일부터 통지 중.]]></description>
-</item>
-<item>
-<title>🇰🇷 🏭 [단독] 현대차·기아 협력사 신영 다크웹 등재…5.3TB 탈취 주장</title>
-<link>https://www.dailysecu.com/news/articleView.html?idxno=210638</link>
-<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210638</guid>
-<pubDate>Thu, 31 Dec 2026 20:39:34 +0900</pubDate>
-<category>데일리시큐</category>
-<description><![CDATA[EXFS Team이 26일(UTC) 차체 부품사 신영 5.3TB 탈취 주장. 실제 침해·기술자료 유출 및 KISA 신고 여부 미확인.]]></description>
-</item>
-<item>
-<title>🇰🇷 🏥 한국MSD, 글로벌 임상 플랫폼 해킹으로 계정·보안질문 유출</title>
-<link>https://biz.newdaily.co.kr/site/data/html/2026/12/31/2026123150294.html</link>
-<guid isPermaLink="false">https://biz.newdaily.co.kr/site/data/html/2026/12/31/2026123150294.html</guid>
-<pubDate>Thu, 31 Dec 2026 20:24:33 +0900</pubDate>
-<category>뉴데일리</category>
-<description><![CDATA[11월 6일 美 AG MedNet ‘주디’ 구형 서버 악용으로 이름·이메일·해시 비번·보안질문 등 유출. 서버 차단·비번 초기화(규모 비공개).]]></description>
 </item>
 </channel>
 </rss>
