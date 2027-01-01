@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Sat, 02 Jan 2027 04:54:29 +0900</lastBuildDate>
+<lastBuildDate>Sat, 02 Jan 2027 08:10:00 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇺🇸 🏢 Paradox, 美 로펌 Chartwell Law 98GB 탈취 주장(미확인)</title>
+<link>https://www.ransomware.live/id/Q2hhcnR3ZWxsIExhd0BQYXJhZG94</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/Q2hhcnR3ZWxsIExhd0BQYXJhZG94</guid>
+<pubDate>Sat, 02 Jan 2027 08:10:00 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[신흥 그룹 Paradox가 소송·의료 기록과 보험사 고객 문서, 메일·Entra 계정 등 5.8만 개 파일(97.97GB)을 공개했다고 주장했어요.]]></description>
+</item>
 <item>
 <title>🇰🇭 🎓 Kodot, 캄보디아 프놈펜왕립대(RUPP) 학생 64.5만 건 탈취 주장(미확인)</title>
 <link>https://www.ransomware.live/id/cnVwcC5lZHUua2hAS29kb3Q</link>
@@ -93,14 +101,6 @@
 <pubDate>Fri, 01 Jan 2027 19:54:34 +0900</pubDate>
 <category>Ransomware.live</category>
 <description><![CDATA[랜섬웨어 그룹 Whitearmor가 포춘500 의료기기 기업 Stryker에서 중환자실 기기 기록 6.2만 건·임직원 정보·운영 자격증명 등 19GB를 탈취했다고 주장하며 1,500만 달러를 요구했습니다. 실제 침해 여부는 미확인입니다.]]></description>
-</item>
-<item>
-<title>🇰🇷 🏥 사랑의장기기증운동본부, 수탁사 해킹으로 개인정보 유출 가능성</title>
-<link>https://www.donor.or.kr/home/board/boardView.asp?bcfIdx=1&amp;menuId=commu&amp;searchCondition=&amp;searchKeyword=&amp;searchCfgCatePc=&amp;searchJibu=&amp;pageIndex=1&amp;bbsIdx=27584</link>
-<guid isPermaLink="false">https://www.donor.or.kr/home/board/boardView.asp?bcfIdx=1&amp;menuId=commu&amp;searchCondition=&amp;searchKeyword=&amp;searchCfgCatePc=&amp;searchJibu=&amp;pageIndex=1&amp;bbsIdx=27584</guid>
-<pubDate>Fri, 01 Jan 2027 19:24:41 +0900</pubDate>
-<category>사랑의장기기증운동본부</category>
-<description><![CDATA[이메일 발송 수탁사 ㈜처음소프트 서버에 2026년 12월 24일 이전부터 외부 불법 접근 정황이 12월 30일 확인됐습니다. 이름·이메일·회원번호 유출 가능성이 있으나 실제 유출은 아직 미확인이며, 서버 격리·관계기관 신고 후 조사 중입니다.]]></description>
 </item>
 </channel>
 </rss>
