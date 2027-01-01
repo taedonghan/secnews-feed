@@ -4,8 +4,24 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Fri, 01 Jan 2027 10:39:18 +0900</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 11:24:34 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇺🇸 🏥 美 베일러 스콧앤화이트 헬스, 877만 명 사회보장번호 등 유출</title>
+<link>https://ceoeconomy.com/kr/article/baylor-scott-white-health-breach-exposes-social-security-numbers-of-8-78-million</link>
+<guid isPermaLink="false">https://ceoeconomy.com/kr/article/baylor-scott-white-health-breach-exposes-social-security-numbers-of-8-78-million</guid>
+<pubDate>Fri, 01 Jan 2027 11:24:35 +0900</pubDate>
+<category>CEO Economy</category>
+<description><![CDATA[텍사스 최대 비영리 병원 시스템 침해(11/7~11)로 이름·생년월일·주소·SSN 노출. 전자의무기록·진료 차질은 없음.]]></description>
+</item>
+<item>
+<title>🇰🇷 🏨 소노호텔앤리조트, 시스템 설정 오류로 투숙객 개인정보 유출</title>
+<link>https://www.munhwa.com/article/11642676?ref=naver</link>
+<guid isPermaLink="false">https://www.munhwa.com/article/11642676?ref=naver</guid>
+<pubDate>Fri, 01 Jan 2027 11:24:34 +0900</pubDate>
+<category>문화일보</category>
+<description><![CDATA[권한 설정 오류로 이름·입퇴실일·일부 차량번호·회원번호 조회 가능 상태 발생(12/28 차단). 규모 비공개, 비밀번호는 미유출.]]></description>
+</item>
 <item>
 <title>🇰🇷 🎓 서울대, 이메일 유지보수 업체 해킹으로 구글메일 이용자 정보 유출</title>
 <link>https://www.hankyung.com/article/202701014767i</link>
@@ -85,22 +101,6 @@
 <pubDate>Fri, 01 Jan 2027 03:10:06 +0900</pubDate>
 <category>CNA</category>
 <description><![CDATA[저장된 앱 키로 파트너사 API 키·조직 설정·이름/이메일 접근. 보도로 주가 3% 이상 하락(공식 입장 미확인).]]></description>
-</item>
-<item>
-<title>🇳🇱 🏦 네덜란드 은행들도 해킹 우려에 비상…서비스 제한 잇따라</title>
-<link>https://www.yna.co.kr/view/AKR20270101004300098</link>
-<guid isPermaLink="false">https://www.yna.co.kr/view/AKR20270101004300098</guid>
-<pubDate>Fri, 01 Jan 2027 03:10:05 +0900</pubDate>
-<category>연합뉴스</category>
-<description><![CDATA[국영 ASN 은행 신규 가입 중단, NIBC·BNG 등도 온라인 제한. 중앙은행은 AI발 보안사고 급증을 경고.]]></description>
-</item>
-<item>
-<title>🇧🇷 🎓 Kodot, 브라질 의학교육 플랫폼 MedSimple DB 탈취 주장(미확인)</title>
-<link>https://www.ransomware.live/id/bWVkc2ltcGxlLmNvbUBLb2RvdA</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/bWVkc2ltcGxlLmNvbUBLb2RvdA</guid>
-<pubDate>Fri, 01 Jan 2027 02:09:17 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[회원 4.78만 명 프로필·2FA 비밀키·결제 7.7만 건·채팅 35.4만 건 유출 주장(몸값 $9,800). 신흥 그룹 주장으로 검증 필요.]]></description>
 </item>
 </channel>
 </rss>
