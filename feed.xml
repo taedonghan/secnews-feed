@@ -4,8 +4,32 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Fri, 01 Jan 2027 11:24:34 +0900</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 13:09:25 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🎓 [후속] 연세대 미래캠퍼스도 해킹…주민번호·학적정보 유출</title>
+<link>https://www.dailysecu.com/news/articleView.html?idxno=210651</link>
+<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210651</guid>
+<pubDate>Fri, 01 Jan 2027 13:09:27 +0900</pubDate>
+<category>데일리시큐</category>
+<description><![CDATA[12/29 교내 홈페이지 불법 접근(기존 12/24 사고와 별개 시점). 주민번호·학번 등 9개 항목 유출, 1/5부터 개별 조회 가능.]]></description>
+</item>
+<item>
+<title>🇰🇷 🏢 [후속] 웅진 해킹, 임직원 WPMS 계정 비밀번호도 유출</title>
+<link>https://www.dailysecu.com/news/articleView.html?idxno=210652</link>
+<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210652</guid>
+<pubDate>Fri, 01 Jan 2027 13:09:26 +0900</pubDate>
+<category>데일리시큐</category>
+<description><![CDATA[12/10 사고 추가 확인 공지(12/31). 이름·사번 외 WPMS 암호화 비밀번호 유출 확인, 12/30 전체 비밀번호 초기화.]]></description>
+</item>
+<item>
+<title>🇰🇷 💳 디지털 상품거래 ‘비단’ 해킹 정황…계좌·자산정보 유출 가능성</title>
+<link>https://www.dailysecu.com/news/articleView.html?idxno=210653</link>
+<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210653</guid>
+<pubDate>Fri, 01 Jan 2027 13:09:25 +0900</pubDate>
+<category>데일리시큐</category>
+<description><![CDATA[누적회원 124만 명·거래액 2조 원 플랫폼. 12/28 침해 추정, 계좌·자산정보와 로그인 인증 토큰 등 유출 가능성. KISA 신고·수사 의뢰.]]></description>
+</item>
 <item>
 <title>🇺🇸 🏥 美 베일러 스콧앤화이트 헬스, 877만 명 사회보장번호 등 유출</title>
 <link>https://ceoeconomy.com/kr/article/baylor-scott-white-health-breach-exposes-social-security-numbers-of-8-78-million</link>
@@ -77,30 +101,6 @@
 <pubDate>Fri, 01 Jan 2027 09:39:28 +0900</pubDate>
 <category>전자신문</category>
 <description><![CDATA[버지니아주 45일 비상사태(5번째 주)·주방위군 투입. 12개+ 주 실업급여 시스템 침해·중단, 정부기관 약 80곳 피해.]]></description>
-</item>
-<item>
-<title>🇰🇷 🏨 [후속] 파르나스호텔, 객실 예약·결제·환불 내역까지 유출 확대</title>
-<link>https://www.dailysecu.com/news/articleView.html?idxno=210640</link>
-<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210640</guid>
-<pubDate>Fri, 01 Jan 2027 09:24:24 +0900</pubDate>
-<category>데일리시큐</category>
-<description><![CDATA[식음 예약 해킹 정밀조사 결과 객실 예약·이용, 결제·환불 내역, 회원 등급까지 유출 확인(규모 비공개). 사칭 피싱·환불 사기 주의.]]></description>
-</item>
-<item>
-<title>🇺🇸 💻 [후속] Datadog “직원 계정 유출로 소수 파트너만 영향…조치 완료”</title>
-<link>https://www.channelnewsasia.com/business/datadog-says-partner-network-issue-resolved-after-leak-employees-credentials-6745171</link>
-<guid isPermaLink="false">https://www.channelnewsasia.com/business/datadog-says-partner-network-issue-resolved-after-leak-employees-credentials-6745171</guid>
-<pubDate>Fri, 01 Jan 2027 05:54:35 +0900</pubDate>
-<category>CNA</category>
-<description><![CDATA[직원 자격증명 유출이 원인으로, 소수 파트너사에 통지했고 다른 시스템과 일반 고객은 영향 없다고 밝혔다.]]></description>
-</item>
-<item>
-<title>🇺🇸 💻 Datadog 시스템 해킹…파트너 API 키·연락처 접근</title>
-<link>https://www.channelnewsasia.com/business/hackers-breached-datadog-system-and-accessed-partner-data-information-reports-6745171</link>
-<guid isPermaLink="false">https://www.channelnewsasia.com/business/hackers-breached-datadog-system-and-accessed-partner-data-information-reports-6745171</guid>
-<pubDate>Fri, 01 Jan 2027 03:10:06 +0900</pubDate>
-<category>CNA</category>
-<description><![CDATA[저장된 앱 키로 파트너사 API 키·조직 설정·이름/이메일 접근. 보도로 주가 3% 이상 하락(공식 입장 미확인).]]></description>
 </item>
 </channel>
 </rss>
