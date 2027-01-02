@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Sat, 02 Jan 2027 12:09:36 +0900</lastBuildDate>
+<lastBuildDate>Sat, 02 Jan 2027 12:24:16 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🏥 세븐일렉 ‘헬스앤유’ 해킹…건강 측정·AI 상담·탈퇴 회원 정보 유출</title>
+<link>https://www.dailysecu.com/news/articleView.html?idxno=210665</link>
+<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210665</guid>
+<pubDate>Sat, 02 Jan 2027 12:24:16 +0900</pubDate>
+<category>데일리시큐</category>
+<description><![CDATA[탈취된 접근 키로 12월 침입이 발생해 회원·보호자·탈퇴 회원 정보와 혈압·혈당·AI 코치 대화, 로그인 토큰이 유출됐다. 피해 규모는 미공개며 키 교체 및 KISA 신고를 마쳤다.]]></description>
+</item>
 <item>
 <title>🇰🇷 💻 [후속] 처음소프트 해킹 여파…사랑의장기기증운동본부·액토즈소프트 연쇄 피해</title>
 <link>https://www.dailysecu.com/news/articleView.html?idxno=210664</link>
@@ -93,14 +101,6 @@
 <pubDate>Sat, 02 Jan 2027 03:24:44 +0900</pubDate>
 <category>Ransomware.live</category>
 <description><![CDATA[랜섬웨어 그룹 Securotrop이 북미 화장품 제조사 Crystal Claire Cosmetics에서 3,460GB 탈취를 주장. 노출 신호 2건, 세부 항목 미공개.]]></description>
-</item>
-<item>
-<title>🇮🇳 🏛️ BlueWhale, 인도 보건재단 PFI 125GB 탈취 주장(미확인)</title>
-<link>https://www.ransomware.live/id/UG9wdWxhdGlvbiBGb3VuZGF0aW9uIG9mIEluZGlhIChQRkkpIG5yaG1jb21tdW5pdHlhY3Rpb24ub3JnQEJsdWVXaGFsZQ</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/UG9wdWxhdGlvbiBGb3VuZGF0aW9uIG9mIEluZGlhIChQRkkpIG5yaG1jb21tdW5pdHlhY3Rpb24ub3JnQEJsdWVXaGFsZQ</guid>
-<pubDate>Sat, 02 Jan 2027 02:54:46 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[인도 공공보건 재단(PFI) 사이트(nrhmcommunityaction.org)에서 125GB 탈취 및 750만 달러 요구 주장. 노출 신호 2건, 11월 공격 추정.]]></description>
 </item>
 </channel>
 </rss>
