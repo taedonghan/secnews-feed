@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Sat, 02 Jan 2027 15:54:33 +0900</lastBuildDate>
+<lastBuildDate>Sat, 02 Jan 2027 16:39:27 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇱🇹 🏛️ 리투아니아 전자정부 포털 해킹…290만 명·법인 정보 유출</title>
+<link>https://www.boannews.com/news/articleView.html?idxno=148392</link>
+<guid isPermaLink="false">https://www.boannews.com/news/articleView.html?idxno=148392</guid>
+<pubDate>Sat, 02 Jan 2027 16:39:27 +0900</pubDate>
+<category>보안뉴스</category>
+<description><![CDATA[지질조사국 연계망 우회 침투로 30분 만에 290만 건 유출. AI 도구 악용 의심·국가안보위 긴급 소집.]]></description>
+</item>
 <item>
 <title>🇰🇷 💻 [후속] 웅진, 임직원 WPMS 암호화 비밀번호도 추가 유출 확인</title>
 <link>https://www.woongjin.com/customer/media/notice/ko/630</link>
@@ -93,14 +101,6 @@
 <pubDate>Sat, 02 Jan 2027 08:39:47 +0900</pubDate>
 <category>Ransomware.live</category>
 <description><![CDATA[약 200개국 세무·전자세금계산서 플랫폼 Sovos에서 납세자ID 포함 개인정보 2,440만 건·API 키 등 탈취 주장(1/22 공개 예고).]]></description>
-</item>
-<item>
-<title>🇺🇸 🏢 Paradox, 美 로펌 Chartwell Law 98GB 탈취 주장(미확인)</title>
-<link>https://www.ransomware.live/id/Q2hhcnR3ZWxsIExhd0BQYXJhZG94</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/Q2hhcnR3ZWxsIExhd0BQYXJhZG94</guid>
-<pubDate>Sat, 02 Jan 2027 08:10:00 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[신흥 그룹 Paradox가 소송·의료 기록과 보험사 고객 문서, 메일·Entra 계정 등 5.8만 개 파일(97.97GB)을 공개했다고 주장했어요.]]></description>
 </item>
 </channel>
 </rss>
