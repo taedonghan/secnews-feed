@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Sat, 02 Jan 2027 23:39:30 +0900</lastBuildDate>
+<lastBuildDate>Sun, 03 Jan 2027 00:09:31 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🌐 🏛️ 美-이란 전쟁에 사이버 비상경계…이란 적색경보·인터넷 2% 수준</title>
+<link>https://www.etnews.com/20270102000045</link>
+<guid isPermaLink="false">https://www.etnews.com/20270102000045</guid>
+<pubDate>Sun, 03 Jan 2027 00:09:31 +0900</pubDate>
+<category>전자신문</category>
+<description><![CDATA[이스라엘 국가사이버국 비상상황실 가동, 이란 AFTA 적색경보 발령 및 국제 인터넷 연결 2% 수준 차단. 친이란 조직 ‘한달라’는 미국 에너지 인프라 공격 주장(피해 미확인).]]></description>
+</item>
 <item>
 <title>🌐 💻 Dagster PyPI 패키지 16개 공급망 공격…자격증명 탈취</title>
 <link>https://www.stepsecurity.io/blog/dagster-supply-chain-attack</link>
@@ -93,14 +101,6 @@
 <pubDate>Sat, 02 Jan 2027 18:24:38 +0900</pubDate>
 <category>내외경제TV</category>
 <description><![CDATA[12-27 침해 후 12-30 외부 판매 추정 게시글로 인지. 협력사 계정·암호화 비밀번호·연락처 등 유출(규모 미공개), 서버 차단·KISA 신고.]]></description>
-</item>
-<item>
-<title>🇰🇷 🏥 의료 플랫폼 모비닥 해킹…의료진 면허번호·휴대전화번호 유출</title>
-<link>https://www.dailysecu.com/news/articleView.html?idxno=210670</link>
-<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210670</guid>
-<pubDate>Sat, 02 Jan 2027 18:24:37 +0900</pubDate>
-<category>데일리시큐</category>
-<description><![CDATA[12-19 로그인 연동 취약점 악용으로 일부 의료진 성명·면허번호·휴대전화번호 유출(규모 미공개). 당일 인증 강화·기관 신고, 환자정보 유출 미확인.]]></description>
 </item>
 </channel>
 </rss>
