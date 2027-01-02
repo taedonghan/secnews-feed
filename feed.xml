@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Sat, 02 Jan 2027 13:24:17 +0900</lastBuildDate>
+<lastBuildDate>Sat, 02 Jan 2027 13:54:31 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 💻 [후속] LG CNS 침해 여파 확산…GS엠비즈 전·현직 임직원 19종 정보 유출</title>
+<link>https://www.nbntv.co.kr/news/articleView.html?idxno=4030089</link>
+<guid isPermaLink="false">https://www.nbntv.co.kr/news/articleView.html?idxno=4030089</guid>
+<pubDate>Sat, 02 Jan 2027 13:54:31 +0900</pubDate>
+<category>내외경제TV</category>
+<description><![CDATA[LG CNS 인사시스템 지원창구(G-CSS) 침해(12/19)로 GS엠비즈 전·현직 임직원의 사번·연락처·주소와 일부 평가기록·연봉·급상여 등 19종이 유출됐다.]]></description>
+</item>
 <item>
 <title>🇰🇷 🏨 [후속] 파르나스호텔 해킹 경로는 협력사 방치 임시계정…홈페이지·앱 중단</title>
 <link>https://www.financialpost.co.kr/news/articleView.html?idxno=309990</link>
@@ -93,14 +101,6 @@
 <pubDate>Sat, 02 Jan 2027 04:54:29 +0900</pubDate>
 <category>Ransomware.live</category>
 <description><![CDATA[캄보디아 최대 국립대 RUPP의 전국 998개교 학생 기록 64.5만 건·계정 18.3만 건(연락처·성적 등) 탈취 주장. 신흥 그룹 주장이므로 미확인 상태.]]></description>
-</item>
-<item>
-<title>🇨🇦 🏦 캐나다 'AI 해킹 공포'에 현금 인출 쇄도…당국, 불안 진화 나서</title>
-<link>https://www.yna.co.kr/view/AKR20270102003400072</link>
-<guid isPermaLink="false">https://www.yna.co.kr/view/AKR20270102003400072</guid>
-<pubDate>Sat, 02 Jan 2027 04:09:40 +0900</pubDate>
-<category>연합뉴스</category>
-<description><![CDATA[정부의 AI 해킹 대비 현금 확보 권고 뒤 12월 23일까지 지폐 유통액 47억 CAD(약 4조3천억 원) 급증해 Y2K 이후 최대폭을 기록, 당국이 '임박한 공격 경고 아님' 진화에 나섬.]]></description>
 </item>
 </channel>
 </rss>
