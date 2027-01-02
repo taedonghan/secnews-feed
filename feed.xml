@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Sat, 02 Jan 2027 18:24:37 +0900</lastBuildDate>
+<lastBuildDate>Sat, 02 Jan 2027 19:24:43 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 💻 [후속] 세방익스프레스 CRM도 해킹…고객사 ID·성명·휴대폰번호 유출</title>
+<link>https://www.sebangexpress.com/</link>
+<guid isPermaLink="false">https://www.sebangexpress.com/</guid>
+<pubDate>Sat, 02 Jan 2027 19:24:43 +0900</pubDate>
+<category>세방익스프레스 공지</category>
+<description><![CDATA[세방리튬배터리에 이어 세방 자회사 세방익스프레스 CRM이 침해돼 이용자 ID·회사명·성명·직책·휴대폰번호가 유출됐다. 규모·시점은 미공개이며 CRM 중단 및 KISA 신고 완료.]]></description>
+</item>
 <item>
 <title>🇰🇷 💻 세방리튬배터리 협력사 시스템(SRM) 해킹…계정·연락처 6종 유출</title>
 <link>https://leakedtoday.com/breach/sebang-lithium-battery-srm-2026-12/</link>
@@ -93,14 +101,6 @@
 <pubDate>Sat, 02 Jan 2027 13:09:16 +0900</pubDate>
 <category>Ransomware.live</category>
 <description><![CDATA[랜섬웨어 그룹 Whitearmor가 직원 디렉터리·인사·조직도·컴플라이언스 등 직원 PII 1만5,444건 보유를 주장했다. 공개 기한은 1월 23일이며 노출 신호는 0건이다.]]></description>
-</item>
-<item>
-<title>🇰🇷 🏥 세븐일렉 ‘헬스앤유’ 해킹…건강 측정·AI 상담·탈퇴 회원 정보 유출</title>
-<link>https://www.dailysecu.com/news/articleView.html?idxno=210665</link>
-<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210665</guid>
-<pubDate>Sat, 02 Jan 2027 12:24:16 +0900</pubDate>
-<category>데일리시큐</category>
-<description><![CDATA[탈취된 접근 키로 12월 침입이 발생해 회원·보호자·탈퇴 회원 정보와 혈압·혈당·AI 코치 대화, 로그인 토큰이 유출됐다. 피해 규모는 미공개며 키 교체 및 KISA 신고를 마쳤다.]]></description>
 </item>
 </channel>
 </rss>
