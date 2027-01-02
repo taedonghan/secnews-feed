@@ -4,8 +4,24 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Sat, 02 Jan 2027 17:24:26 +0900</lastBuildDate>
+<lastBuildDate>Sat, 02 Jan 2027 18:24:37 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 💻 세방리튬배터리 협력사 시스템(SRM) 해킹…계정·연락처 6종 유출</title>
+<link>https://leakedtoday.com/breach/sebang-lithium-battery-srm-2026-12/</link>
+<guid isPermaLink="false">https://leakedtoday.com/breach/sebang-lithium-battery-srm-2026-12/</guid>
+<pubDate>Sat, 02 Jan 2027 18:24:38 +0900</pubDate>
+<category>내외경제TV</category>
+<description><![CDATA[12-27 침해 후 12-30 외부 판매 추정 게시글로 인지. 협력사 계정·암호화 비밀번호·연락처 등 유출(규모 미공개), 서버 차단·KISA 신고.]]></description>
+</item>
+<item>
+<title>🇰🇷 🏥 의료 플랫폼 모비닥 해킹…의료진 면허번호·휴대전화번호 유출</title>
+<link>https://www.dailysecu.com/news/articleView.html?idxno=210670</link>
+<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210670</guid>
+<pubDate>Sat, 02 Jan 2027 18:24:37 +0900</pubDate>
+<category>데일리시큐</category>
+<description><![CDATA[12-19 로그인 연동 취약점 악용으로 일부 의료진 성명·면허번호·휴대전화번호 유출(규모 미공개). 당일 인증 강화·기관 신고, 환자정보 유출 미확인.]]></description>
+</item>
 <item>
 <title>🇰🇷 📡 SKT T멤버십 ‘돈버는 설문’ 위탁사 에스씨컴즈 침해…파트너사 정보 유출</title>
 <link>https://www.dailysecu.com/news/articleView.html?idxno=210669</link>
@@ -85,22 +101,6 @@
 <pubDate>Sat, 02 Jan 2027 12:24:16 +0900</pubDate>
 <category>데일리시큐</category>
 <description><![CDATA[탈취된 접근 키로 12월 침입이 발생해 회원·보호자·탈퇴 회원 정보와 혈압·혈당·AI 코치 대화, 로그인 토큰이 유출됐다. 피해 규모는 미공개며 키 교체 및 KISA 신고를 마쳤다.]]></description>
-</item>
-<item>
-<title>🇰🇷 💻 [후속] 처음소프트 해킹 여파…사랑의장기기증운동본부·액토즈소프트 연쇄 피해</title>
-<link>https://www.dailysecu.com/news/articleView.html?idxno=210664</link>
-<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210664</guid>
-<pubDate>Sat, 02 Jan 2027 12:09:36 +0900</pubDate>
-<category>데일리시큐</category>
-<description><![CDATA[메일 발송 수탁사 처음소프트(마이메일러) 불법 접근으로 사랑의장기기증운동본부(이름·이메일·회원번호)와 파판14(이메일·ID)가 동시 피해를 입었다. 서버 격리·조사 중이다.]]></description>
-</item>
-<item>
-<title>🇮🇹 🏭 이탈리아 에너지기업 A2A, AI 동원 해킹으로 고객정보 유출·서비스 중단</title>
-<link>https://www.jemin.com/news/articleView.html?idxno=856874</link>
-<guid isPermaLink="false">https://www.jemin.com/news/articleView.html?idxno=856874</guid>
-<pubDate>Sat, 02 Jan 2027 11:39:22 +0900</pubDate>
-<category>제민일보</category>
-<description><![CDATA[12월 24일 AI를 동원한 전산망 침해로 고객 성명·납세자 식별번호·연락처가 유출되고 홈페이지·앱이 중단됐다. 피해 규모와 공격 주체는 비공개다.]]></description>
 </item>
 </channel>
 </rss>
