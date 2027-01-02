@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Sat, 02 Jan 2027 21:54:30 +0900</lastBuildDate>
+<lastBuildDate>Sat, 02 Jan 2027 23:09:27 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🏥 [단독] 랩지노믹스 해킹…환자 주민번호·검사정보 유출</title>
+<link>https://www.hankyung.com/article/202701026162i</link>
+<guid isPermaLink="false">https://www.hankyung.com/article/202701026162i</guid>
+<pubDate>Sat, 02 Jan 2027 23:09:27 +0900</pubDate>
+<category>한국경제</category>
+<description><![CDATA[12월 31일 검사 조회 시스템 침해로 환자 일부 주민번호·검사결과와 고객 개인정보 유출. IP 차단·API/FTP 중단 및 KISA·개보위 신고, 규모 조사 중.]]></description>
+</item>
 <item>
 <title>🌐 🐧 AlmaLinux 버그 트래커 해킹…MantisBT 제로데이 악용 추정</title>
 <link>https://thehackernews.com/2027/01/hackers-breach-almalinux-bug-tracker.html</link>
@@ -93,14 +101,6 @@
 <pubDate>Sat, 02 Jan 2027 17:24:26 +0900</pubDate>
 <category>데일리시큐</category>
 <description><![CDATA[외부 클라우드 침해로 12-29 파트너사 담당자 정보 조회 확인. 이메일·회사명·마스킹 이름·카드번호 유출, IP 차단·서비스 중단(일반 고객 유출 미확인).]]></description>
-</item>
-<item>
-<title>🇰🇷 🎓 도서출판 그린 해킹…교원·거래처 정보 유출 및 비밀번호 미암호화 확인</title>
-<link>https://www.dailysecu.com/news/articleView.html?idxno=210666</link>
-<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210666</guid>
-<pubDate>Sat, 02 Jan 2027 17:09:56 +0900</pubDate>
-<category>데일리시큐</category>
-<description><![CDATA[12-26 관리자 화면·사내 메일 무단 접속(12-29 인지·신고). 교원·거래처 정보 유출, 비밀번호 평문 저장 확인돼 홈페이지 중단(규모 미공개).]]></description>
 </item>
 </channel>
 </rss>
