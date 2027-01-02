@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Sat, 02 Jan 2027 13:09:16 +0900</lastBuildDate>
+<lastBuildDate>Sat, 02 Jan 2027 13:24:17 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🏨 [후속] 파르나스호텔 해킹 경로는 협력사 방치 임시계정…홈페이지·앱 중단</title>
+<link>https://www.financialpost.co.kr/news/articleView.html?idxno=309990</link>
+<guid isPermaLink="false">https://www.financialpost.co.kr/news/articleView.html?idxno=309990</guid>
+<pubDate>Sat, 02 Jan 2027 13:24:17 +0900</pubDate>
+<category>파이낸셜포스트</category>
+<description><![CDATA[협력사가 개발 후 미전달한 임시 계정이 뚫려 9월 점검에서도 걸러지지 않았다. 현재 객실·식음 온라인 예약·취소·가입이 중단됐으며 복구 일정은 미정이다.]]></description>
+</item>
 <item>
 <title>🇺🇸 🏗️ Whitearmor, 美 주택건설사 Clayton Homes 직원 1.5만 건 탈취 주장(미확인)</title>
 <link>https://www.ransomware.live/id/Q2xheXRvbiBIb21lc0BXaGl0ZWFybW9y</link>
@@ -93,14 +101,6 @@
 <pubDate>Sat, 02 Jan 2027 04:09:40 +0900</pubDate>
 <category>연합뉴스</category>
 <description><![CDATA[정부의 AI 해킹 대비 현금 확보 권고 뒤 12월 23일까지 지폐 유통액 47억 CAD(약 4조3천억 원) 급증해 Y2K 이후 최대폭을 기록, 당국이 '임박한 공격 경고 아님' 진화에 나섬.]]></description>
-</item>
-<item>
-<title>🇩🇪 💳 Termite, 독일 항공금융 AFG 200GB 탈취 주장(미확인)</title>
-<link>https://www.ransomware.live/id/QWlyY3JhZnQgRmluYW5jZSBHZXJtYW55QHRlcm1pdGU</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/QWlyY3JhZnQgRmluYW5jZSBHZXJtYW55QHRlcm1pdGU</guid>
-<pubDate>Sat, 02 Jan 2027 03:24:45 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[랜섬웨어 그룹 Termite가 독일 항공기 금융사 Aircraft Finance Germany에서 200GB 탈취를 주장. 노출 신호 2건, 세부 항목 미공개.]]></description>
 </item>
 </channel>
 </rss>
