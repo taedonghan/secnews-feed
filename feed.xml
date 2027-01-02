@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Sat, 02 Jan 2027 19:39:24 +0900</lastBuildDate>
+<lastBuildDate>Sat, 02 Jan 2027 19:54:24 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇺🇸 💳 Thegentlemen, 美 모기지사 Movement Mortgage 324GB 탈취 주장(미확인)</title>
+<link>https://www.ransomware.live/id/TW92ZW1lbnQgTW9ydGdhZ2VAdGhlZ2VudGxlbWVu</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/TW92ZW1lbnQgTW9ydGdhZ2VAdGhlZ2VudGxlbWVu</guid>
+<pubDate>Sat, 02 Jan 2027 19:54:24 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[랜섬웨어 그룹 Thegentlemen이 미국 10대 소매 모기지 대출사 Movement Mortgage(직원 3,500명+)의 24만여 개 파일·324GB 탈취를 주장했다. 실제 유출·회사 확인은 미확인.]]></description>
+</item>
 <item>
 <title>🇰🇷 🛒 [후속] 매트릭스클라우드 해킹 여파…티오더 고객센터 이용자 번호도 유출</title>
 <link>https://www.nbntv.co.kr/news/articleView.html?idxno=4030094</link>
@@ -93,14 +101,6 @@
 <pubDate>Sat, 02 Jan 2027 13:54:31 +0900</pubDate>
 <category>내외경제TV</category>
 <description><![CDATA[LG CNS 인사시스템 지원창구(G-CSS) 침해(12/19)로 GS엠비즈 전·현직 임직원의 사번·연락처·주소와 일부 평가기록·연봉·급상여 등 19종이 유출됐다.]]></description>
-</item>
-<item>
-<title>🇰🇷 🏨 [후속] 파르나스호텔 해킹 경로는 협력사 방치 임시계정…홈페이지·앱 중단</title>
-<link>https://www.financialpost.co.kr/news/articleView.html?idxno=309990</link>
-<guid isPermaLink="false">https://www.financialpost.co.kr/news/articleView.html?idxno=309990</guid>
-<pubDate>Sat, 02 Jan 2027 13:24:17 +0900</pubDate>
-<category>파이낸셜포스트</category>
-<description><![CDATA[협력사가 개발 후 미전달한 임시 계정이 뚫려 9월 점검에서도 걸러지지 않았다. 현재 객실·식음 온라인 예약·취소·가입이 중단됐으며 복구 일정은 미정이다.]]></description>
 </item>
 </channel>
 </rss>
