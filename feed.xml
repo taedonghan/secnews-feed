@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Sat, 02 Jan 2027 10:39:17 +0900</lastBuildDate>
+<lastBuildDate>Sat, 02 Jan 2027 11:39:22 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇮🇹 🏭 이탈리아 에너지기업 A2A, AI 동원 해킹으로 고객정보 유출·서비스 중단</title>
+<link>https://www.jemin.com/news/articleView.html?idxno=856874</link>
+<guid isPermaLink="false">https://www.jemin.com/news/articleView.html?idxno=856874</guid>
+<pubDate>Sat, 02 Jan 2027 11:39:22 +0900</pubDate>
+<category>제민일보</category>
+<description><![CDATA[12월 24일 AI를 동원한 전산망 침해로 고객 성명·납세자 식별번호·연락처가 유출되고 홈페이지·앱이 중단됐다. 피해 규모와 공격 주체는 비공개다.]]></description>
+</item>
 <item>
 <title>🇯🇵 🏭 마쓰다 인증 서버 침해…임직원·협력사 최대 1만831건 유출 가능성</title>
 <link>https://www.dailysecu.com/news/articleView.html?idxno=210662</link>
@@ -93,14 +101,6 @@
 <pubDate>Sat, 02 Jan 2027 01:24:43 +0900</pubDate>
 <category>Ransomware.live</category>
 <description><![CDATA[랜섬웨어 그룹 Lockbit5가 이탈리아 국영 우체국·금융 플랫폼을 유출 사이트에 등재. 유출 규모·항목은 미공개(외부 노출 신호 2건).]]></description>
-</item>
-<item>
-<title>🇰🇷 🎓 [후속] 옵소프트, 연세대 420.86GB 게시물 ‘공개’ 전환</title>
-<link>https://www.dailysecu.com/news/articleView.html?idxno=210655</link>
-<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210655</guid>
-<pubDate>Fri, 01 Jan 2027 20:09:24 +0900</pubDate>
-<category>데일리시큐</category>
-<description><![CDATA[연세대 420.86GB 탈취를 주장한 랜섬웨어 그룹 옵소프트(OBSOFT)의 다크웹 게시물이 12월 30일 밤 ‘공개’ 상태로 전환되고 카운트다운이 제거됐습니다. 파일 수(7,033개)가 수차례 변동됐으나 전체 데이터 실제 공개 여부는 미확인입니다.]]></description>
 </item>
 </channel>
 </rss>
