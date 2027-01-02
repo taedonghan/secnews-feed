@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Sat, 02 Jan 2027 19:24:43 +0900</lastBuildDate>
+<lastBuildDate>Sat, 02 Jan 2027 19:39:24 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🛒 [후속] 매트릭스클라우드 해킹 여파…티오더 고객센터 이용자 번호도 유출</title>
+<link>https://www.nbntv.co.kr/news/articleView.html?idxno=4030094</link>
+<guid isPermaLink="false">https://www.nbntv.co.kr/news/articleView.html?idxno=4030094</guid>
+<pubDate>Sat, 02 Jan 2027 19:39:24 +0900</pubDate>
+<category>내외경제TV</category>
+<description><![CDATA[동원F&B·오뚜기 등에 이어 티오더도 매트릭스클라우드 침해로 고객센터 이용자 전화번호·통화 날짜·식별번호가 유출됐다. 이름·녹음 음성은 미유출이며 12월 30일 개별 문자 안내 완료.]]></description>
+</item>
 <item>
 <title>🇰🇷 💻 [후속] 세방익스프레스 CRM도 해킹…고객사 ID·성명·휴대폰번호 유출</title>
 <link>https://www.sebangexpress.com/</link>
@@ -93,14 +101,6 @@
 <pubDate>Sat, 02 Jan 2027 13:24:17 +0900</pubDate>
 <category>파이낸셜포스트</category>
 <description><![CDATA[협력사가 개발 후 미전달한 임시 계정이 뚫려 9월 점검에서도 걸러지지 않았다. 현재 객실·식음 온라인 예약·취소·가입이 중단됐으며 복구 일정은 미정이다.]]></description>
-</item>
-<item>
-<title>🇺🇸 🏗️ Whitearmor, 美 주택건설사 Clayton Homes 직원 1.5만 건 탈취 주장(미확인)</title>
-<link>https://www.ransomware.live/id/Q2xheXRvbiBIb21lc0BXaGl0ZWFybW9y</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/Q2xheXRvbiBIb21lc0BXaGl0ZWFybW9y</guid>
-<pubDate>Sat, 02 Jan 2027 13:09:16 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[랜섬웨어 그룹 Whitearmor가 직원 디렉터리·인사·조직도·컴플라이언스 등 직원 PII 1만5,444건 보유를 주장했다. 공개 기한은 1월 23일이며 노출 신호는 0건이다.]]></description>
 </item>
 </channel>
 </rss>
