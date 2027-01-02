@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Sat, 02 Jan 2027 10:24:23 +0900</lastBuildDate>
+<lastBuildDate>Sat, 02 Jan 2027 10:39:17 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇯🇵 🏭 마쓰다 인증 서버 침해…임직원·협력사 최대 1만831건 유출 가능성</title>
+<link>https://www.dailysecu.com/news/articleView.html?idxno=210662</link>
+<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210662</guid>
+<pubDate>Sat, 02 Jan 2027 10:39:17 +0900</pubDate>
+<category>데일리시큐</category>
+<description><![CDATA[12월 24~25일 무단 접근으로 이름·이메일·ID·비밀번호 유출 우려. 구매 고객 정보는 미포함, 일부 시스템 중단.]]></description>
+</item>
 <item>
 <title>🇦🇺 🛒 호주 약국 체인 Chemist Warehouse, 고객 4,300명 정보 유출</title>
 <link>https://www.itnews.com.au/news/chemist-warehouse-finds-breach-of-declined-payments-dataset-631300</link>
@@ -93,14 +101,6 @@
 <pubDate>Fri, 01 Jan 2027 20:09:24 +0900</pubDate>
 <category>데일리시큐</category>
 <description><![CDATA[연세대 420.86GB 탈취를 주장한 랜섬웨어 그룹 옵소프트(OBSOFT)의 다크웹 게시물이 12월 30일 밤 ‘공개’ 상태로 전환되고 카운트다운이 제거됐습니다. 파일 수(7,033개)가 수차례 변동됐으나 전체 데이터 실제 공개 여부는 미확인입니다.]]></description>
-</item>
-<item>
-<title>🇳🇴 🏥 Whitearmor, 노르웨이 병원 Klinikk Hausken 3.8만 건 유출 주장(미확인)</title>
-<link>https://www.ransomware.live/id/S2xpbmlrayBIYXVza2VuQFdoaXRlYXJtb3I</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/S2xpbmlrayBIYXVza2VuQFdoaXRlYXJtb3I</guid>
-<pubDate>Fri, 01 Jan 2027 19:54:37 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[Whitearmor가 노르웨이 난임·여성건강 전문 병원 Klinikk Hausken에서 사회보장번호·연락처·주소·신체정보 등 환자 데이터 3만8,000행을 탈취했다고 주장하며 50만 달러를 요구했습니다. 실제 침해 여부는 미확인입니다.]]></description>
 </item>
 </channel>
 </rss>
