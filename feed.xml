@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Sat, 02 Jan 2027 08:39:47 +0900</lastBuildDate>
+<lastBuildDate>Sat, 02 Jan 2027 10:11:32 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🏛️ [후속] 서울시 통합건강증진사업지원단, 미사용 관리자 계정 악용 확인…회원제 폐지</title>
+<link>https://www.dailysecu.com/news/articleView.html?idxno=210657</link>
+<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210657</guid>
+<pubDate>Sat, 02 Jan 2027 10:11:32 +0900</pubDate>
+<category>데일리시큐</category>
+<description><![CDATA[12월 2,832명 유출은 미사용 관리자 계정 악용이 원인. 1/5 회원제 폐지 및 1/8 기존 회원 정보 전량 파기 예정.]]></description>
+</item>
 <item>
 <title>🇺🇸 💳 Whitearmor, 글로벌 세무 SW 기업 Sovos 2,650만 건 탈취 주장(미확인)</title>
 <link>https://www.ransomware.live/id/U292b3NAV2hpdGVhcm1vcg</link>
@@ -93,14 +101,6 @@
 <pubDate>Fri, 01 Jan 2027 19:54:36 +0900</pubDate>
 <category>Ransomware.live</category>
 <description><![CDATA[Whitearmor가 게이밍 컨트롤러 제조사 Thrustmaster에서 고객 계정 6.7만 건·JWT 서명키·Azure/SendGrid 키·Jira 이슈 등 34GB를 탈취했다고 주장하며 200만 달러를 요구했습니다. 실제 침해 여부는 미확인입니다.]]></description>
-</item>
-<item>
-<title>🇺🇸 💳 Whitearmor, 글로벌 보험중개사 Lockton 30GB 탈취 주장(미확인)</title>
-<link>https://www.ransomware.live/id/TG9ja3RvbkBXaGl0ZWFybW9y</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/TG9ja3RvbkBXaGl0ZWFybW9y</guid>
-<pubDate>Fri, 01 Jan 2027 19:54:35 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[Whitearmor가 세계 최대 비상장 보험중개사 Lockton에서 자동차보험 ID 카드 701건·임직원 프로필 1,512건·재무 및 이사회 문서 등 30GB를 탈취했다고 주장하며 1,500만 달러를 요구했습니다. 실제 침해 여부는 미확인입니다.]]></description>
 </item>
 </channel>
 </rss>
