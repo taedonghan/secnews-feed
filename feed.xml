@@ -4,8 +4,24 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Sat, 02 Jan 2027 21:39:31 +0900</lastBuildDate>
+<lastBuildDate>Sat, 02 Jan 2027 21:54:30 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🌐 🐧 AlmaLinux 버그 트래커 해킹…MantisBT 제로데이 악용 추정</title>
+<link>https://thehackernews.com/2027/01/hackers-breach-almalinux-bug-tracker.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2027/01/hackers-breach-almalinux-bug-tracker.html</guid>
+<pubDate>Sat, 02 Jan 2027 21:54:31 +0900</pubDate>
+<category>The Hacker News</category>
+<description><![CDATA[Anthropic 제보로 MantisBT 미공개 취약점(제로데이 추정·CVE 없음) 악용 침해를 확인했다. 로그인 이력 계정 전체 비밀번호를 초기화했으며 OS·패키지 영향은 없다.]]></description>
+</item>
+<item>
+<title>🌐 💬 WhatsApp Business 토큰 2.39만 개 탈취…은행·기관 사칭 메시지 발송 가능</title>
+<link>https://thehackernews.com/2027/01/hackers-harvest-23900-whatsapp-business.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2027/01/hackers-harvest-23900-whatsapp-business.html</guid>
+<pubDate>Sat, 02 Jan 2027 21:54:30 +0900</pubDate>
+<category>The Hacker News</category>
+<description><![CDATA[CloudSEK에 따르면 AI 에이전트가 메시징 대행사 90곳+를 겨냥해 Meta 액세스 토큰 2.39만 개와 번호 6만 개를 수집했다. 1.6만 개 조직 영향 가능성(진행 중, WhatsApp 본체 침해 아님).]]></description>
+</item>
 <item>
 <title>🇰🇷 🏥 [후속] LG CNS 침해 여파…KMI한국의학연구소 임직원 진료기록까지 유출</title>
 <link>https://cybertissue.ai/cases/lg-group-breach/</link>
@@ -85,22 +101,6 @@
 <pubDate>Sat, 02 Jan 2027 17:09:56 +0900</pubDate>
 <category>데일리시큐</category>
 <description><![CDATA[12-26 관리자 화면·사내 메일 무단 접속(12-29 인지·신고). 교원·거래처 정보 유출, 비밀번호 평문 저장 확인돼 홈페이지 중단(규모 미공개).]]></description>
-</item>
-<item>
-<title>🇰🇷 🛒 파스토로보틱스 두 차례 해킹…아이오트러스트 배송정보·상담내역 유출</title>
-<link>https://www.dailysecu.com/news/articleView.html?idxno=210667</link>
-<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210667</guid>
-<pubDate>Sat, 02 Jan 2027 17:09:55 +0900</pubDate>
-<category>데일리시큐</category>
-<description><![CDATA[11-08 AI 추정 자동 접근(위탁사 아이오트러스트 주문·배송정보 유출)·12-17 1:1 문의 침입. 관계기관 신고·차단 완료(규모 미공개).]]></description>
-</item>
-<item>
-<title>🇰🇷 🏥 의료기기 쇼핑몰 메디칼데포 해킹…휴면회원 비밀번호까지 유출</title>
-<link>https://www.dailysecu.com/news/articleView.html?idxno=210668</link>
-<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210668</guid>
-<pubDate>Sat, 02 Jan 2027 17:09:54 +0900</pubDate>
-<category>데일리시큐</category>
-<description><![CDATA[2026-12-23 취약점 악용 침입(12-31 인지·신고). 이름·연락처·근무처·생년월일 등 유출, 휴면회원 비밀번호 포함(규모·암호화 여부 미공개).]]></description>
 </item>
 </channel>
 </rss>
