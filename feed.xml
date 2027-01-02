@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Sat, 02 Jan 2027 17:09:54 +0900</lastBuildDate>
+<lastBuildDate>Sat, 02 Jan 2027 17:24:26 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 📡 SKT T멤버십 ‘돈버는 설문’ 위탁사 에스씨컴즈 침해…파트너사 정보 유출</title>
+<link>https://www.dailysecu.com/news/articleView.html?idxno=210669</link>
+<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210669</guid>
+<pubDate>Sat, 02 Jan 2027 17:24:26 +0900</pubDate>
+<category>데일리시큐</category>
+<description><![CDATA[외부 클라우드 침해로 12-29 파트너사 담당자 정보 조회 확인. 이메일·회사명·마스킹 이름·카드번호 유출, IP 차단·서비스 중단(일반 고객 유출 미확인).]]></description>
+</item>
 <item>
 <title>🇰🇷 🎓 도서출판 그린 해킹…교원·거래처 정보 유출 및 비밀번호 미암호화 확인</title>
 <link>https://www.dailysecu.com/news/articleView.html?idxno=210666</link>
@@ -93,14 +101,6 @@
 <pubDate>Sat, 02 Jan 2027 11:39:22 +0900</pubDate>
 <category>제민일보</category>
 <description><![CDATA[12월 24일 AI를 동원한 전산망 침해로 고객 성명·납세자 식별번호·연락처가 유출되고 홈페이지·앱이 중단됐다. 피해 규모와 공격 주체는 비공개다.]]></description>
-</item>
-<item>
-<title>🇯🇵 🏭 마쓰다 인증 서버 침해…임직원·협력사 최대 1만831건 유출 가능성</title>
-<link>https://www.dailysecu.com/news/articleView.html?idxno=210662</link>
-<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210662</guid>
-<pubDate>Sat, 02 Jan 2027 10:39:17 +0900</pubDate>
-<category>데일리시큐</category>
-<description><![CDATA[12월 24~25일 무단 접근으로 이름·이메일·ID·비밀번호 유출 우려. 구매 고객 정보는 미포함, 일부 시스템 중단.]]></description>
 </item>
 </channel>
 </rss>
