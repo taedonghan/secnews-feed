@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Sat, 02 Jan 2027 23:09:27 +0900</lastBuildDate>
+<lastBuildDate>Sat, 02 Jan 2027 23:39:30 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🌐 💻 Dagster PyPI 패키지 16개 공급망 공격…자격증명 탈취</title>
+<link>https://www.stepsecurity.io/blog/dagster-supply-chain-attack</link>
+<guid isPermaLink="false">https://www.stepsecurity.io/blog/dagster-supply-chain-attack</guid>
+<pubDate>Sat, 02 Jan 2027 23:39:30 +0900</pubDate>
+<category>StepSecurity</category>
+<description><![CDATA[1월 2일 배포된 1.13.36·0.29.36에 악성 .pth 포함, Python 실행 시 클라우드·SSH·K8s·OIDC 토큰 탈취 후 ntfy.sh 전송. 1.13.35/0.29.35 고정 및 키 교체 권고.]]></description>
+</item>
 <item>
 <title>🇰🇷 🏥 [단독] 랩지노믹스 해킹…환자 주민번호·검사정보 유출</title>
 <link>https://www.hankyung.com/article/202701026162i</link>
@@ -93,14 +101,6 @@
 <pubDate>Sat, 02 Jan 2027 18:24:37 +0900</pubDate>
 <category>데일리시큐</category>
 <description><![CDATA[12-19 로그인 연동 취약점 악용으로 일부 의료진 성명·면허번호·휴대전화번호 유출(규모 미공개). 당일 인증 강화·기관 신고, 환자정보 유출 미확인.]]></description>
-</item>
-<item>
-<title>🇰🇷 📡 SKT T멤버십 ‘돈버는 설문’ 위탁사 에스씨컴즈 침해…파트너사 정보 유출</title>
-<link>https://www.dailysecu.com/news/articleView.html?idxno=210669</link>
-<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210669</guid>
-<pubDate>Sat, 02 Jan 2027 17:24:26 +0900</pubDate>
-<category>데일리시큐</category>
-<description><![CDATA[외부 클라우드 침해로 12-29 파트너사 담당자 정보 조회 확인. 이메일·회사명·마스킹 이름·카드번호 유출, IP 차단·서비스 중단(일반 고객 유출 미확인).]]></description>
 </item>
 </channel>
 </rss>
