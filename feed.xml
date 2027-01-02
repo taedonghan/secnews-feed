@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Sat, 02 Jan 2027 20:09:35 +0900</lastBuildDate>
+<lastBuildDate>Sat, 02 Jan 2027 20:24:28 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🎓 [단독] 고려대 정보시스템 해킹…교수·강사·직원 주민번호·계좌번호 유출</title>
+<link>https://www.dailysecu.com/news/articleView.html?idxno=210671</link>
+<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210671</guid>
+<pubDate>Sat, 02 Jan 2027 20:24:28 +0900</pubDate>
+<category>데일리시큐</category>
+<description><![CDATA[12월 19일 구성원 계정과 업무용 SW 취약점이 악용돼 재직 교직원 주민등록번호·계좌번호·연락처 등 인사정보가 유출됐다(비밀번호·학생 미포함). 서버 격리 및 교육부·개보위 신고 완료.]]></description>
+</item>
 <item>
 <title>🇺🇸 🏢 Majinahanashi, 美 물류사 UNIS LLC 39.3GB 탈취 주장(미확인)</title>
 <link>https://www.ransomware.live/id/VU5JUyBMTENATWFqaW5haGFuYXNoaQ</link>
@@ -93,14 +101,6 @@
 <pubDate>Sat, 02 Jan 2027 16:39:27 +0900</pubDate>
 <category>보안뉴스</category>
 <description><![CDATA[지질조사국 연계망 우회 침투로 30분 만에 290만 건 유출. AI 도구 악용 의심·국가안보위 긴급 소집.]]></description>
-</item>
-<item>
-<title>🇰🇷 💻 [후속] 웅진, 임직원 WPMS 암호화 비밀번호도 추가 유출 확인</title>
-<link>https://www.woongjin.com/customer/media/notice/ko/630</link>
-<guid isPermaLink="false">https://www.woongjin.com/customer/media/notice/ko/630</guid>
-<pubDate>Sat, 02 Jan 2027 15:54:33 +0900</pubDate>
-<category>웅진 공지</category>
-<description><![CDATA[전·현직 임직원 성명·사번·이메일 외 WPMS 계정 암호화 비밀번호 유출이 추가 확인돼, 12월 30일 전 사용자 비밀번호를 초기화했습니다. (인원 미공개)]]></description>
 </item>
 </channel>
 </rss>
