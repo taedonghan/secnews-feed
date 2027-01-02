@@ -4,8 +4,32 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Sat, 02 Jan 2027 16:39:27 +0900</lastBuildDate>
+<lastBuildDate>Sat, 02 Jan 2027 17:09:54 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🎓 도서출판 그린 해킹…교원·거래처 정보 유출 및 비밀번호 미암호화 확인</title>
+<link>https://www.dailysecu.com/news/articleView.html?idxno=210666</link>
+<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210666</guid>
+<pubDate>Sat, 02 Jan 2027 17:09:56 +0900</pubDate>
+<category>데일리시큐</category>
+<description><![CDATA[12-26 관리자 화면·사내 메일 무단 접속(12-29 인지·신고). 교원·거래처 정보 유출, 비밀번호 평문 저장 확인돼 홈페이지 중단(규모 미공개).]]></description>
+</item>
+<item>
+<title>🇰🇷 🛒 파스토로보틱스 두 차례 해킹…아이오트러스트 배송정보·상담내역 유출</title>
+<link>https://www.dailysecu.com/news/articleView.html?idxno=210667</link>
+<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210667</guid>
+<pubDate>Sat, 02 Jan 2027 17:09:55 +0900</pubDate>
+<category>데일리시큐</category>
+<description><![CDATA[11-08 AI 추정 자동 접근(위탁사 아이오트러스트 주문·배송정보 유출)·12-17 1:1 문의 침입. 관계기관 신고·차단 완료(규모 미공개).]]></description>
+</item>
+<item>
+<title>🇰🇷 🏥 의료기기 쇼핑몰 메디칼데포 해킹…휴면회원 비밀번호까지 유출</title>
+<link>https://www.dailysecu.com/news/articleView.html?idxno=210668</link>
+<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210668</guid>
+<pubDate>Sat, 02 Jan 2027 17:09:54 +0900</pubDate>
+<category>데일리시큐</category>
+<description><![CDATA[2026-12-23 취약점 악용 침입(12-31 인지·신고). 이름·연락처·근무처·생년월일 등 유출, 휴면회원 비밀번호 포함(규모·암호화 여부 미공개).]]></description>
+</item>
 <item>
 <title>🇱🇹 🏛️ 리투아니아 전자정부 포털 해킹…290만 명·법인 정보 유출</title>
 <link>https://www.boannews.com/news/articleView.html?idxno=148392</link>
@@ -77,30 +101,6 @@
 <pubDate>Sat, 02 Jan 2027 10:39:17 +0900</pubDate>
 <category>데일리시큐</category>
 <description><![CDATA[12월 24~25일 무단 접근으로 이름·이메일·ID·비밀번호 유출 우려. 구매 고객 정보는 미포함, 일부 시스템 중단.]]></description>
-</item>
-<item>
-<title>🇦🇺 🛒 호주 약국 체인 Chemist Warehouse, 고객 4,300명 정보 유출</title>
-<link>https://www.itnews.com.au/news/chemist-warehouse-finds-breach-of-declined-payments-dataset-631300</link>
-<guid isPermaLink="false">https://www.itnews.com.au/news/chemist-warehouse-finds-breach-of-declined-payments-dataset-631300</guid>
-<pubDate>Sat, 02 Jan 2027 10:24:23 +0900</pubDate>
-<category>iTnews</category>
-<description><![CDATA[온라인 결제 거절 기록 침해로 호주·뉴질랜드 고객 개인정보 및 카드 끝 4자리·유효기간 유출. 웹사이트 일시 중단.]]></description>
-</item>
-<item>
-<title>🇰🇷 🏛️ [후속] 서울시 통합건강증진사업지원단, 미사용 관리자 계정 악용 확인…회원제 폐지</title>
-<link>https://www.dailysecu.com/news/articleView.html?idxno=210657</link>
-<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210657</guid>
-<pubDate>Sat, 02 Jan 2027 10:11:32 +0900</pubDate>
-<category>데일리시큐</category>
-<description><![CDATA[12월 2,832명 유출은 미사용 관리자 계정 악용이 원인. 1/5 회원제 폐지 및 1/8 기존 회원 정보 전량 파기 예정.]]></description>
-</item>
-<item>
-<title>🇺🇸 💳 Whitearmor, 글로벌 세무 SW 기업 Sovos 2,650만 건 탈취 주장(미확인)</title>
-<link>https://www.ransomware.live/id/U292b3NAV2hpdGVhcm1vcg</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/U292b3NAV2hpdGVhcm1vcg</guid>
-<pubDate>Sat, 02 Jan 2027 08:39:47 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[약 200개국 세무·전자세금계산서 플랫폼 Sovos에서 납세자ID 포함 개인정보 2,440만 건·API 키 등 탈취 주장(1/22 공개 예고).]]></description>
 </item>
 </channel>
 </rss>
