@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Sun, 03 Jan 2027 00:09:31 +0900</lastBuildDate>
+<lastBuildDate>Sun, 03 Jan 2027 00:24:35 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇸🇬 💳 싱가포르 SimplyGo 해킹 2건…할인카드 사진 1.26만 건·계정 10건 침해</title>
+<link>https://www.channelnewsasia.com/singapore/simplygo-cybersecurity-breach-nsf-consession-card-photos-6746916</link>
+<guid isPermaLink="false">https://www.channelnewsasia.com/singapore/simplygo-cybersecurity-breach-nsf-consession-card-photos-6746916</guid>
+<pubDate>Sun, 03 Jan 2027 00:24:35 +0900</pubDate>
+<category>CNA</category>
+<description><![CDATA[별도 시스템 2건에서 군복무자 할인카드 사진 약 1만 2,600건 무단 열람(이름·결제정보 미유출)과 계정 10건 무단 거래 시도(차단·금전 피해 없음) 발생. 당국 신고 및 기능 제거.]]></description>
+</item>
 <item>
 <title>🌐 🏛️ 美-이란 전쟁에 사이버 비상경계…이란 적색경보·인터넷 2% 수준</title>
 <link>https://www.etnews.com/20270102000045</link>
@@ -93,14 +101,6 @@
 <pubDate>Sat, 02 Jan 2027 19:24:43 +0900</pubDate>
 <category>세방익스프레스 공지</category>
 <description><![CDATA[세방리튬배터리에 이어 세방 자회사 세방익스프레스 CRM이 침해돼 이용자 ID·회사명·성명·직책·휴대폰번호가 유출됐다. 규모·시점은 미공개이며 CRM 중단 및 KISA 신고 완료.]]></description>
-</item>
-<item>
-<title>🇰🇷 💻 세방리튬배터리 협력사 시스템(SRM) 해킹…계정·연락처 6종 유출</title>
-<link>https://leakedtoday.com/breach/sebang-lithium-battery-srm-2026-12/</link>
-<guid isPermaLink="false">https://leakedtoday.com/breach/sebang-lithium-battery-srm-2026-12/</guid>
-<pubDate>Sat, 02 Jan 2027 18:24:38 +0900</pubDate>
-<category>내외경제TV</category>
-<description><![CDATA[12-27 침해 후 12-30 외부 판매 추정 게시글로 인지. 협력사 계정·암호화 비밀번호·연락처 등 유출(규모 미공개), 서버 차단·KISA 신고.]]></description>
 </item>
 </channel>
 </rss>
