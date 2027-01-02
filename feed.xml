@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Sat, 02 Jan 2027 11:39:22 +0900</lastBuildDate>
+<lastBuildDate>Sat, 02 Jan 2027 12:09:36 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 💻 [후속] 처음소프트 해킹 여파…사랑의장기기증운동본부·액토즈소프트 연쇄 피해</title>
+<link>https://www.dailysecu.com/news/articleView.html?idxno=210664</link>
+<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210664</guid>
+<pubDate>Sat, 02 Jan 2027 12:09:36 +0900</pubDate>
+<category>데일리시큐</category>
+<description><![CDATA[메일 발송 수탁사 처음소프트(마이메일러) 불법 접근으로 사랑의장기기증운동본부(이름·이메일·회원번호)와 파판14(이메일·ID)가 동시 피해를 입었다. 서버 격리·조사 중이다.]]></description>
+</item>
 <item>
 <title>🇮🇹 🏭 이탈리아 에너지기업 A2A, AI 동원 해킹으로 고객정보 유출·서비스 중단</title>
 <link>https://www.jemin.com/news/articleView.html?idxno=856874</link>
@@ -93,14 +101,6 @@
 <pubDate>Sat, 02 Jan 2027 02:54:46 +0900</pubDate>
 <category>Ransomware.live</category>
 <description><![CDATA[인도 공공보건 재단(PFI) 사이트(nrhmcommunityaction.org)에서 125GB 탈취 및 750만 달러 요구 주장. 노출 신호 2건, 11월 공격 추정.]]></description>
-</item>
-<item>
-<title>🇮🇹 🏛️ Lockbit5, 이탈리아 우체국 Poste Italiane 등재 주장(미확인)</title>
-<link>https://www.ransomware.live/id/cG9zdGVpdGFsaWFuZS5pdEBsb2NrYml0NQ</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/cG9zdGVpdGFsaWFuZS5pdEBsb2NrYml0NQ</guid>
-<pubDate>Sat, 02 Jan 2027 01:24:43 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[랜섬웨어 그룹 Lockbit5가 이탈리아 국영 우체국·금융 플랫폼을 유출 사이트에 등재. 유출 규모·항목은 미공개(외부 노출 신호 2건).]]></description>
 </item>
 </channel>
 </rss>
